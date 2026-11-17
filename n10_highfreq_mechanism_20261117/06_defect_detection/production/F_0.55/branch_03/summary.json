@@ -1,0 +1,11 @@
+{
+  "stage": "production",
+  "F": "0.55",
+  "branch": 3,
+  "frames": 2001,
+  "valid": 2001,
+  "four_defect": 1891,
+  "seconds": 70.62841200828552,
+  "detector_sha256": "007a55f94230b59ce66a0a0aef1fb75e5ea5aac3698c73964bb893c4c8d8b439",
+  "workers": 4
+}
