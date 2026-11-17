@@ -1,0 +1,5 @@
+F	frames	sparse_sampling_frames	near90_frames	failure_frames
+0.0	16008	21	11957	0
+0.55	16008	321	12676	0
+1.0	16008	15785	11090	0
+8.0	16008	4638	8151	0

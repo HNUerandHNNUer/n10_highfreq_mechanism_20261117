@@ -1,0 +1,5 @@
+F	status	reason	coefficients_fitted
+0	STOP_NO_VALIDATED_VELOCITY_WINDOW	No validated motion interval jointly clears spatial support, continuous identity, partner and polarity diagnostics	False
+0.55	STOP_NO_VALIDATED_VELOCITY_WINDOW	No validated motion interval jointly clears spatial support, continuous identity, partner and polarity diagnostics	False
+1	STOP_NO_VALIDATED_VELOCITY_WINDOW	No validated motion interval jointly clears spatial support, continuous identity, partner and polarity diagnostics	False
+8	STOP_NO_VALIDATED_VELOCITY_WINDOW	No validated motion interval jointly clears spatial support, continuous identity, partner and polarity diagnostics	False
