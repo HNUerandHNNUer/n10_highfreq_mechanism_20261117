@@ -1,0 +1,2002 @@
+F	branch_id	timestep	physical_time	matching_status	matching_relative_gap	partner_switch	positive_count_increase	positive_count_decrease	negative_count_increase	negative_count_decrease	detection_status	segment_id
+1	07	0	0	START		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	100	1	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	200	2	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	300	3	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	400	4	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	500	5	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	600	6	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	700	7	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	800	8	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	900	9	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	1000	10	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	1100	11	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	1200	12	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	1300	13	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	1400	14	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	1500	15	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	1600	16	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	1700	17	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	1800	18	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	0
+1	07	1900	19	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	2000	20	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	2100	21	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	1
+1	07	2200	22	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	2300	23	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	2400	24	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	2500	25	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	2600	26	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	2700	27	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	2800	28	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	2
+1	07	2900	29	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	3000	30	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	3100	31	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	3200	32	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	3300	33	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	3400	34	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	3500	35	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	3600	36	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	3700	37	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	3
+1	07	3800	38	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	3900	39	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	4
+1	07	4000	40	ACCEPTED	0.881418078545	0	0	0	0	0	topology_valid_with_warnings	4
+1	07	4100	41	ACCEPTED	0.883568461012	0	0	0	0	0	topology_valid_with_warnings	4
+1	07	4200	42	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	4300	43	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	5
+1	07	4400	44	ACCEPTED	0.838477686204	0	0	0	0	0	topology_valid_with_warnings	5
+1	07	4500	45	ACCEPTED	0.870065054147	0	0	0	0	0	topology_valid_with_warnings	5
+1	07	4600	46	ACCEPTED	0.831683237498	0	0	0	0	0	topology_valid_with_warnings	5
+1	07	4700	47	ACCEPTED	0.885691424965	0	0	0	0	0	topology_valid_with_warnings	5
+1	07	4800	48	ACCEPTED	0.926303157856	0	0	0	0	0	topology_valid_with_warnings	5
+1	07	4900	49	ACCEPTED	0.846454341726	0	0	0	0	0	topology_valid_with_warnings	5
+1	07	5000	50	ACCEPTED	0.885187468971	0	0	0	0	0	topology_valid_with_warnings	5
+1	07	5100	51	ACCEPTED	0.975009211991	0	0	0	0	0	topology_valid_with_warnings	5
+1	07	5200	52	ACCEPTED	0.925772492948	0	0	0	0	0	topology_valid_with_warnings	5
+1	07	5300	53	ACCEPTED	0.725766193992	0	0	0	0	0	topology_valid_with_warnings	5
+1	07	5400	54	ACCEPTED	0.865043065309	0	0	0	0	0	topology_valid_with_warnings	5
+1	07	5500	55	ACCEPTED	0.885839352568	0	0	0	0	0	topology_valid_with_warnings	5
+1	07	5600	56	ACCEPTED	0.926269498513	0	0	0	0	0	topology_valid_with_warnings	5
+1	07	5700	57	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	5800	58	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	5900	59	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	6
+1	07	6000	60	ACCEPTED	0.969618111316	0	0	0	0	0	topology_valid_with_warnings	6
+1	07	6100	61	ACCEPTED	0.876769269222	0	0	0	0	0	topology_valid_with_warnings	6
+1	07	6200	62	ACCEPTED	0.838387988782	0	0	0	0	0	topology_valid_with_warnings	6
+1	07	6300	63	ACCEPTED	0.73391473206	0	0	0	0	0	topology_valid_with_warnings	6
+1	07	6400	64	ACCEPTED	0.881752786449	0	0	0	0	0	topology_valid_with_warnings	6
+1	07	6500	65	ACCEPTED	0.979588722406	0	0	0	0	0	topology_valid_with_warnings	6
+1	07	6600	66	ACCEPTED	0.967870484606	0	0	0	0	0	topology_valid_with_warnings	6
+1	07	6700	67	ACCEPTED	0.979095640465	0	0	0	0	0	topology_valid_with_warnings	6
+1	07	6800	68	ACCEPTED	0.876745881143	0	0	0	0	0	topology_valid_with_warnings	6
+1	07	6900	69	ACCEPTED	0.972695965436	0	0	0	0	0	topology_valid_with_warnings	6
+1	07	7000	70	ACCEPTED	0.973227162027	0	0	0	0	0	topology_valid_with_warnings	6
+1	07	7100	71	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	7200	72	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	7300	73	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	7400	74	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	7500	75	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	7600	76	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	7700	77	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	7
+1	07	7800	78	ACCEPTED	0.776772173488	0	0	0	0	0	topology_valid_with_warnings	7
+1	07	7900	79	ACCEPTED	0.977987950398	0	0	0	0	0	topology_valid_with_warnings	7
+1	07	8000	80	ACCEPTED	0.881407766589	0	0	0	0	0	topology_valid_with_warnings	7
+1	07	8100	81	ACCEPTED	0.930628631356	0	0	0	0	0	topology_valid_with_warnings	7
+1	07	8200	82	ACCEPTED	0.980105755391	0	0	0	0	0	topology_valid_with_warnings	7
+1	07	8300	83	ACCEPTED	0.978949279582	0	0	0	0	0	topology_valid_with_warnings	7
+1	07	8400	84	ACCEPTED	0.8764268239	0	0	0	0	0	topology_valid_with_warnings	7
+1	07	8500	85	ACCEPTED	0.975693139622	0	0	0	0	0	topology_valid_with_warnings	7
+1	07	8600	86	ACCEPTED	0.825023668298	0	0	0	0	0	topology_valid_with_warnings	7
+1	07	8700	87	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	8800	88	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	8
+1	07	8900	89	ACCEPTED	0.832350741507	0	0	0	0	0	topology_valid_with_warnings	8
+1	07	9000	90	ACCEPTED	0.980360541104	0	0	0	0	0	topology_valid_with_warnings	8
+1	07	9100	91	ACCEPTED	0.989442550291	0	0	0	0	0	topology_valid_with_warnings	8
+1	07	9200	92	ACCEPTED	0.8817682598	0	0	0	0	0	topology_valid_with_warnings	8
+1	07	9300	93	ACCEPTED	0.797646705636	0	0	0	0	0	topology_valid_with_warnings	8
+1	07	9400	94	ACCEPTED	0.786728585424	0	0	0	0	0	topology_valid_with_warnings	8
+1	07	9500	95	ACCEPTED	0.82109408198	0	0	0	0	0	topology_valid_with_warnings	8
+1	07	9600	96	ACCEPTED	0.814055536173	0	0	0	0	0	topology_valid_with_warnings	8
+1	07	9700	97	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	9800	98	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	9900	99	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	10000	100	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	10100	101	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	10200	102	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	10300	103	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	10400	104	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	10500	105	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	10600	106	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	9
+1	07	10700	107	ACCEPTED	0.745923805495	0	0	0	0	0	topology_valid_with_warnings	9
+1	07	10800	108	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	10900	109	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	11000	110	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	11100	111	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	11200	112	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	11300	113	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	11400	114	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	11500	115	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	11600	116	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	11700	117	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	11800	118	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	11900	119	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	12000	120	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	12100	121	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	12200	122	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	07	12300	123	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	10
+1	07	12400	124	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	12500	125	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	12600	126	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	12700	127	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	12800	128	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	11
+1	07	12900	129	NON_FOUR_STATE		0	2	0	2	0	topology_valid_with_warnings	-1
+1	07	13000	130	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	13100	131	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	07	13200	132	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	13300	133	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	12
+1	07	13400	134	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	13500	135	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	13600	136	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	13
+1	07	13700	137	ACCEPTED	0.882005284535	0	0	0	0	0	topology_valid_with_warnings	13
+1	07	13800	138	ACCEPTED	0.642896741981	0	0	0	0	0	topology_valid_with_warnings	13
+1	07	13900	139	ACCEPTED	0.659673992911	0	0	0	0	0	topology_valid_with_warnings	13
+1	07	14000	140	DISPLACEMENT_EXCEEDS_HALF_SPACING	0.518003511235	0	0	0	0	0	topology_valid_with_warnings	14
+1	07	14100	141	ACCEPTED	0.718564434698	0	0	0	0	0	topology_valid_with_warnings	14
+1	07	14200	142	ACCEPTED	0.838473111208	0	0	0	0	0	topology_valid_with_warnings	14
+1	07	14300	143	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	14400	144	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	14500	145	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	15
+1	07	14600	146	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	14700	147	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	14800	148	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	14900	149	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	15000	150	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	15100	151	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	15200	152	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	15300	153	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	15400	154	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	15500	155	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	15600	156	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	15700	157	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	16
+1	07	15800	158	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	15900	159	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	16000	160	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	16100	161	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	16200	162	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	16300	163	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	16400	164	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	16500	165	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	17
+1	07	16600	166	ACCEPTED	0.819220003843	0	0	0	0	0	topology_valid_with_warnings	17
+1	07	16700	167	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	16800	168	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	18
+1	07	16900	169	ACCEPTED	0.985415150488	0	0	0	0	0	topology_valid_with_warnings	18
+1	07	17000	170	ACCEPTED	0.859339831675	0	0	0	0	0	topology_valid_with_warnings	18
+1	07	17100	171	ACCEPTED	0.931889835875	0	0	0	0	0	topology_valid_with_warnings	18
+1	07	17200	172	ACCEPTED	0.865610693183	0	0	0	0	0	topology_valid_with_warnings	18
+1	07	17300	173	ACCEPTED	0.815145980252	0	0	0	0	0	topology_valid_with_warnings	18
+1	07	17400	174	ACCEPTED	0.812850997303	0	0	0	0	0	topology_valid_with_warnings	18
+1	07	17500	175	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	17600	176	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	17700	177	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	17800	178	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	17900	179	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	18000	180	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	18100	181	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	18200	182	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	18300	183	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	18400	184	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	18500	185	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	18600	186	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	18700	187	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	18800	188	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	18900	189	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	19
+1	07	19000	190	ACCEPTED	0.712251139809	0	0	0	0	0	topology_valid_with_warnings	19
+1	07	19100	191	ACCEPTED	0.923585657177	0	0	0	0	0	topology_valid_with_warnings	19
+1	07	19200	192	ACCEPTED	0.771693951418	0	0	0	0	0	topology_valid_with_warnings	19
+1	07	19300	193	ACCEPTED	0.727583436666	0	0	0	0	0	topology_valid_with_warnings	19
+1	07	19400	194	ACCEPTED	0.987238999934	0	0	0	0	0	topology_valid_with_warnings	19
+1	07	19500	195	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	19600	196	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	20
+1	07	19700	197	ACCEPTED	0.828890740054	0	0	0	0	0	topology_valid_with_warnings	20
+1	07	19800	198	ACCEPTED	0.835343938725	0	0	0	0	0	topology_valid_with_warnings	20
+1	07	19900	199	ACCEPTED	0.698878232044	0	0	0	0	0	topology_valid_with_warnings	20
+1	07	20000	200	ACCEPTED	0.924200489153	0	0	0	0	0	topology_valid_with_warnings	20
+1	07	20100	201	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	20200	202	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	21
+1	07	20300	203	ACCEPTED	0.935930683741	0	0	0	0	0	topology_valid_with_warnings	21
+1	07	20400	204	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	20500	205	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	22
+1	07	20600	206	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	20700	207	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	20800	208	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	20900	209	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	21000	210	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	21100	211	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	21200	212	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	21300	213	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	23
+1	07	21400	214	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	21500	215	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	21600	216	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	24
+1	07	21700	217	ACCEPTED	0.942499918251	0	0	0	0	0	topology_valid_with_warnings	24
+1	07	21800	218	ACCEPTED	0.931769944372	0	0	0	0	0	topology_valid_with_warnings	24
+1	07	21900	219	ACCEPTED	0.803328963937	0	0	0	0	0	topology_valid_with_warnings	24
+1	07	22000	220	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	22100	221	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	22200	222	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	22300	223	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	22400	224	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	22500	225	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	22600	226	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	22700	227	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	25
+1	07	22800	228	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	22900	229	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	23000	230	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	07	23100	231	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	23200	232	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	23300	233	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	26
+1	07	23400	234	ACCEPTED	0.98253074557	0	0	0	0	0	topology_valid_with_warnings	26
+1	07	23500	235	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	23600	236	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	23700	237	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	27
+1	07	23800	238	ACCEPTED	0.835552387941	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	23900	239	ACCEPTED	0.884069757838	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	24000	240	ACCEPTED	0.80312128918	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	24100	241	ACCEPTED	0.976993340499	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	24200	242	ACCEPTED	0.750382098767	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	24300	243	ACCEPTED	0.913659563378	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	24400	244	ACCEPTED	0.783663437556	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	24500	245	ACCEPTED	0.92098523654	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	24600	246	ACCEPTED	0.919705655467	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	24700	247	ACCEPTED	0.965038179276	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	24800	248	ACCEPTED	0.782607224348	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	24900	249	ACCEPTED	0.9239655091	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	25000	250	ACCEPTED	0.860948235286	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	25100	251	ACCEPTED	0.783959784782	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	25200	252	ACCEPTED	0.850868827535	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	25300	253	ACCEPTED	0.927507009591	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	25400	254	ACCEPTED	0.816118670146	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	25500	255	ACCEPTED	0.681687940109	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	25600	256	ACCEPTED	0.752799545772	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	25700	257	ACCEPTED	0.970530987976	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	25800	258	ACCEPTED	0.912535633033	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	25900	259	ACCEPTED	0.880797898299	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	26000	260	ACCEPTED	0.92952465322	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	26100	261	ACCEPTED	0.879670547692	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	26200	262	ACCEPTED	0.877756808534	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	26300	263	ACCEPTED	0.982829043194	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	26400	264	ACCEPTED	0.85263040623	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	26500	265	ACCEPTED	0.711981890464	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	26600	266	ACCEPTED	0.856597063119	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	26700	267	ACCEPTED	0.979789298277	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	26800	268	ACCEPTED	0.699883595482	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	26900	269	ACCEPTED	0.822993210915	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	27000	270	ACCEPTED	0.759332887915	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	27100	271	ACCEPTED	0.78912161403	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	27200	272	ACCEPTED	0.795672411423	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	27300	273	ACCEPTED	0.983801662175	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	27400	274	ACCEPTED	0.983515262432	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	27500	275	ACCEPTED	0.653851846028	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	27600	276	ACCEPTED	0.880483780626	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	27700	277	ACCEPTED	0.980473808433	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	27800	278	ACCEPTED	0.928389051427	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	27900	279	ACCEPTED	0.937057324213	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	28000	280	ACCEPTED	0.971664456777	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	28100	281	ACCEPTED	0.984094523287	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	28200	282	ACCEPTED	0.984559534758	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	28300	283	ACCEPTED	0.888217561654	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	28400	284	ACCEPTED	0.943458887814	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	28500	285	ACCEPTED	0.934252925698	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	28600	286	ACCEPTED	0.867326174585	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	28700	287	ACCEPTED	0.937785252693	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	28800	288	ACCEPTED	0.877448355111	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	28900	289	ACCEPTED	0.978000096182	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	29000	290	ACCEPTED	0.741734083636	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	29100	291	ACCEPTED	0.890122086318	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	29200	292	ACCEPTED	0.928948345153	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	29300	293	ACCEPTED	0.849268798403	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	29400	294	ACCEPTED	0.747031338822	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	29500	295	ACCEPTED	0.85746772917	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	29600	296	ACCEPTED	0.886289253289	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	29700	297	ACCEPTED	0.736385129652	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	29800	298	ACCEPTED	0.973286787669	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	29900	299	ACCEPTED	0.719011060794	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	30000	300	ACCEPTED	0.973866722118	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	30100	301	ACCEPTED	0.981534863373	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	30200	302	ACCEPTED	0.969394347405	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	30300	303	ACCEPTED	0.928959950886	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	30400	304	ACCEPTED	0.845701626682	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	30500	305	ACCEPTED	0.710866395509	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	30600	306	ACCEPTED	0.9843709087	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	30700	307	ACCEPTED	0.920196225435	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	30800	308	ACCEPTED	0.973822694412	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	30900	309	ACCEPTED	0.765784100343	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	31000	310	ACCEPTED	0.626514683568	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	31100	311	ACCEPTED	0.902101242034	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	31200	312	ACCEPTED	0.875566729166	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	31300	313	ACCEPTED	0.830231225124	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	31400	314	ACCEPTED	0.795768940575	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	31500	315	ACCEPTED	0.753061396525	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	31600	316	ACCEPTED	0.980912851104	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	31700	317	ACCEPTED	0.974534359082	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	31800	318	ACCEPTED	0.809004196458	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	31900	319	ACCEPTED	0.982906289991	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	32000	320	ACCEPTED	0.876546326335	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	32100	321	ACCEPTED	0.644539996165	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	32200	322	ACCEPTED	0.840004954751	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	32300	323	ACCEPTED	0.816855350629	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	32400	324	ACCEPTED	0.779414208477	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	32500	325	ACCEPTED	0.758701904743	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	32600	326	ACCEPTED	0.658322269068	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	32700	327	ACCEPTED	0.824915407608	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	32800	328	ACCEPTED	0.922987384058	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	32900	329	ACCEPTED	0.884276665299	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	33000	330	ACCEPTED	0.947678934481	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	33100	331	ACCEPTED	0.830393344243	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	33200	332	ACCEPTED	0.863504235276	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	33300	333	ACCEPTED	0.86915708422	0	0	0	0	0	topology_valid_with_warnings	27
+1	07	33400	334	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	33500	335	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	28
+1	07	33600	336	ACCEPTED	0.735899375573	0	0	0	0	0	topology_valid_with_warnings	28
+1	07	33700	337	ACCEPTED	0.791853506969	0	0	0	0	0	topology_valid_with_warnings	28
+1	07	33800	338	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	33900	339	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	34000	340	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	34100	341	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	34200	342	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	34300	343	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	34400	344	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	34500	345	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	34600	346	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	34700	347	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	34800	348	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	34900	349	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	35000	350	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	35100	351	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	35200	352	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	35300	353	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	29
+1	07	35400	354	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	35500	355	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	35600	356	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	35700	357	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	35800	358	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	07	35900	359	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	36000	360	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	36100	361	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	36200	362	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	36300	363	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	36400	364	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	36500	365	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	36600	366	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	36700	367	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	36800	368	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	36900	369	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	37000	370	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	30
+1	07	37100	371	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	37200	372	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	37300	373	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	37400	374	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	37500	375	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	37600	376	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	31
+1	07	37700	377	ACCEPTED	0.867953958711	0	0	0	0	0	topology_valid_with_warnings	31
+1	07	37800	378	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	37900	379	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	38000	380	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	38100	381	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	38200	382	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	32
+1	07	38300	383	ACCEPTED	0.866101704146	0	0	0	0	0	topology_valid_with_warnings	32
+1	07	38400	384	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	38500	385	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	38600	386	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	33
+1	07	38700	387	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	38800	388	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	38900	389	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	39000	390	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	39100	391	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	39200	392	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	39300	393	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	39400	394	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	39500	395	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	39600	396	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	39700	397	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	39800	398	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	39900	399	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	40000	400	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	40100	401	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	40200	402	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	40300	403	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	34
+1	07	40400	404	ACCEPTED	0.974247911917	0	0	0	0	0	topology_valid_with_warnings	34
+1	07	40500	405	DISPLACEMENT_EXCEEDS_HALF_SPACING	0.670674697733	0	0	0	0	0	topology_valid_with_warnings	35
+1	07	40600	406	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	40700	407	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	40800	408	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	40900	409	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	41000	410	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	41100	411	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	36
+1	07	41200	412	ACCEPTED	0.775892793988	0	0	0	0	0	topology_valid_with_warnings	36
+1	07	41300	413	ACCEPTED	0.808850206014	0	0	0	0	0	topology_valid_with_warnings	36
+1	07	41400	414	ACCEPTED	0.621911961892	0	0	0	0	0	topology_valid_with_warnings	36
+1	07	41500	415	ACCEPTED	0.949362190879	0	0	0	0	0	topology_valid_with_warnings	36
+1	07	41600	416	ACCEPTED	0.635601780298	0	0	0	0	0	topology_valid_with_warnings	36
+1	07	41700	417	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	41800	418	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	41900	419	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	07	42000	420	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	42100	421	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	42200	422	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	07	42300	423	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	42400	424	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	42500	425	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	42600	426	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	42700	427	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	42800	428	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	42900	429	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	43000	430	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	43100	431	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	43200	432	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	43300	433	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	43400	434	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	37
+1	07	43500	435	ACCEPTED	0.987052595592	0	0	0	0	0	topology_valid_with_warnings	37
+1	07	43600	436	ACCEPTED	0.874758765249	0	0	0	0	0	topology_valid_with_warnings	37
+1	07	43700	437	ACCEPTED	0.973282604721	0	0	0	0	0	topology_valid_with_warnings	37
+1	07	43800	438	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	43900	439	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	44000	440	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	44100	441	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	44200	442	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	44300	443	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	44400	444	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	44500	445	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	44600	446	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	44700	447	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	44800	448	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	44900	449	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	45000	450	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	45100	451	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	45200	452	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	45300	453	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	45400	454	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	45500	455	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	45600	456	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	45700	457	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	45800	458	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	45900	459	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	46000	460	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	46100	461	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	46200	462	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	46300	463	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	46400	464	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	46500	465	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	46600	466	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	46700	467	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	38
+1	07	46800	468	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	46900	469	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	47000	470	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	39
+1	07	47100	471	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	47200	472	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	47300	473	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	47400	474	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	47500	475	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	47600	476	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	47700	477	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	47800	478	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	47900	479	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	48000	480	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	48100	481	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	48200	482	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	48300	483	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	48400	484	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	48500	485	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	48600	486	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	48700	487	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	48800	488	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	48900	489	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	49000	490	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	49100	491	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	49200	492	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	49300	493	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	49400	494	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	49500	495	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	49600	496	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	49700	497	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	49800	498	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	49900	499	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	50000	500	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	50100	501	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	40
+1	07	50200	502	ACCEPTED	0.788213522915	0	0	0	0	0	topology_valid_with_warnings	40
+1	07	50300	503	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	50400	504	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	50500	505	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	50600	506	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	50700	507	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	50800	508	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	50900	509	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	51000	510	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	51100	511	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	51200	512	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	51300	513	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	51400	514	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	51500	515	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	51600	516	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	51700	517	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	51800	518	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	51900	519	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	52000	520	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	52100	521	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	52200	522	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	52300	523	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	52400	524	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	52500	525	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	52600	526	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	52700	527	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	52800	528	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	52900	529	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	53000	530	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	53100	531	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	53200	532	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	53300	533	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	53400	534	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	53500	535	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	53600	536	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	53700	537	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	53800	538	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	53900	539	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	54000	540	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	54100	541	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	54200	542	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	54300	543	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	54400	544	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	54500	545	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	54600	546	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	54700	547	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	54800	548	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	54900	549	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	55000	550	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	55100	551	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	55200	552	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	55300	553	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	55400	554	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	55500	555	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	55600	556	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	55700	557	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	55800	558	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	55900	559	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	56000	560	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	56100	561	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	41
+1	07	56200	562	ACCEPTED	0.887064715728	0	0	0	0	0	topology_valid_with_warnings	41
+1	07	56300	563	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	56400	564	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	56500	565	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	56600	566	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	56700	567	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	56800	568	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	42
+1	07	56900	569	ACCEPTED	0.891376200268	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	57000	570	ACCEPTED	0.827808032322	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	57100	571	ACCEPTED	0.760372405382	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	57200	572	ACCEPTED	0.835469795378	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	57300	573	ACCEPTED	0.979702538595	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	57400	574	ACCEPTED	0.715847174202	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	57500	575	ACCEPTED	0.88771747085	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	57600	576	ACCEPTED	0.794284060257	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	57700	577	ACCEPTED	0.853453586845	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	57800	578	ACCEPTED	0.897040736433	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	57900	579	ACCEPTED	0.868731703558	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	58000	580	ACCEPTED	0.878320386914	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	58100	581	ACCEPTED	0.930659950629	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	58200	582	ACCEPTED	0.983660271149	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	58300	583	ACCEPTED	0.980459889536	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	58400	584	ACCEPTED	0.986302083373	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	58500	585	ACCEPTED	0.877323466401	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	58600	586	ACCEPTED	0.842891598596	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	58700	587	ACCEPTED	0.74112693269	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	58800	588	ACCEPTED	0.810702975627	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	58900	589	ACCEPTED	0.827716374007	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	59000	590	ACCEPTED	0.739969527639	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	59100	591	ACCEPTED	0.776403872869	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	59200	592	ACCEPTED	0.93390860247	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	59300	593	ACCEPTED	0.986149594856	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	59400	594	ACCEPTED	0.878084640769	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	59500	595	ACCEPTED	0.768445024293	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	59600	596	ACCEPTED	0.879338985182	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	59700	597	ACCEPTED	0.976316036202	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	59800	598	ACCEPTED	0.831622769413	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	59900	599	ACCEPTED	0.983857875588	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	60000	600	ACCEPTED	0.882367104904	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	60100	601	ACCEPTED	0.876790169442	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	60200	602	ACCEPTED	0.802382653753	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	60300	603	ACCEPTED	0.932951019868	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	60400	604	ACCEPTED	0.715991926071	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	60500	605	ACCEPTED	0.756459727044	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	60600	606	ACCEPTED	0.839534815677	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	60700	607	ACCEPTED	0.983827263542	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	60800	608	ACCEPTED	0.843329120307	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	60900	609	ACCEPTED	0.905776264527	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	61000	610	ACCEPTED	0.858155549702	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	61100	611	ACCEPTED	0.984016030056	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	61200	612	ACCEPTED	0.734409957658	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	61300	613	ACCEPTED	0.800053991708	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	61400	614	ACCEPTED	0.889003233072	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	61500	615	ACCEPTED	0.987196807224	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	61600	616	ACCEPTED	0.988689023484	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	61700	617	ACCEPTED	0.946166945623	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	61800	618	ACCEPTED	0.988596897433	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	61900	619	ACCEPTED	0.936234131796	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	62000	620	ACCEPTED	0.844531038236	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	62100	621	ACCEPTED	0.983321250325	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	62200	622	ACCEPTED	0.979842066865	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	62300	623	ACCEPTED	0.937552797429	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	62400	624	ACCEPTED	0.979079073734	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	62500	625	ACCEPTED	0.887336667825	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	62600	626	ACCEPTED	0.936954656445	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	62700	627	ACCEPTED	0.883447841394	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	62800	628	ACCEPTED	0.892351949093	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	62900	629	ACCEPTED	0.90141608989	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	63000	630	ACCEPTED	0.983018218827	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	63100	631	ACCEPTED	0.981278785772	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	63200	632	ACCEPTED	0.985097381563	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	63300	633	ACCEPTED	0.981336508267	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	63400	634	ACCEPTED	0.991588508211	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	63500	635	ACCEPTED	0.903977720888	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	63600	636	ACCEPTED	0.77168532474	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	63700	637	ACCEPTED	0.900916542101	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	63800	638	ACCEPTED	0.983345790228	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	63900	639	ACCEPTED	0.991722293861	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	64000	640	ACCEPTED	0.913158612817	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	64100	641	ACCEPTED	0.983149684161	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	64200	642	ACCEPTED	0.98064853448	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	64300	643	ACCEPTED	0.830376282625	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	64400	644	ACCEPTED	0.898300600521	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	64500	645	ACCEPTED	0.889978735333	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	64600	646	ACCEPTED	0.984282010666	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	64700	647	ACCEPTED	0.979602176932	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	64800	648	ACCEPTED	0.986631678063	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	64900	649	ACCEPTED	0.984288463898	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	65000	650	ACCEPTED	0.909358919032	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	65100	651	ACCEPTED	0.983302373913	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	65200	652	ACCEPTED	0.984156068907	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	65300	653	ACCEPTED	0.982551917362	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	65400	654	ACCEPTED	0.815389397775	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	65500	655	ACCEPTED	0.984403330041	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	65600	656	ACCEPTED	0.877609090204	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	65700	657	ACCEPTED	0.980774594411	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	65800	658	ACCEPTED	0.881073537909	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	65900	659	ACCEPTED	0.985647842764	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	66000	660	ACCEPTED	0.979466722608	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	66100	661	ACCEPTED	0.827466126483	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	66200	662	ACCEPTED	0.784465656993	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	66300	663	ACCEPTED	0.983757081047	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	66400	664	ACCEPTED	0.981981958114	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	66500	665	ACCEPTED	0.973665434693	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	66600	666	ACCEPTED	0.838488684717	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	66700	667	ACCEPTED	0.837224526176	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	66800	668	ACCEPTED	0.742550614361	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	66900	669	ACCEPTED	0.981367257749	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	67000	670	ACCEPTED	0.869213705383	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	67100	671	ACCEPTED	0.938397932598	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	67200	672	ACCEPTED	0.914778690298	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	67300	673	ACCEPTED	0.748662602525	0	0	0	0	0	topology_valid_with_warnings	42
+1	07	67400	674	DISPLACEMENT_EXCEEDS_HALF_SPACING	0.62600153169	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	67500	675	ACCEPTED	0.734409231066	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	67600	676	ACCEPTED	0.823331782548	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	67700	677	ACCEPTED	0.975086654285	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	67800	678	ACCEPTED	0.675653707851	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	67900	679	ACCEPTED	0.725506588996	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	68000	680	ACCEPTED	0.912908600814	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	68100	681	ACCEPTED	0.668075065327	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	68200	682	ACCEPTED	0.727058918466	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	68300	683	ACCEPTED	0.967628396477	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	68400	684	ACCEPTED	0.853609062443	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	68500	685	ACCEPTED	0.766673693313	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	68600	686	ACCEPTED	0.858754939674	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	68700	687	ACCEPTED	0.928746407718	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	68800	688	ACCEPTED	0.885112624955	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	68900	689	ACCEPTED	0.920592726285	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	69000	690	ACCEPTED	0.839488108099	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	69100	691	ACCEPTED	0.981006321973	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	69200	692	ACCEPTED	0.927469810778	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	69300	693	ACCEPTED	0.981233917812	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	69400	694	ACCEPTED	0.925777861301	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	69500	695	ACCEPTED	0.917742031774	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	69600	696	ACCEPTED	0.878067717999	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	69700	697	ACCEPTED	0.891935962627	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	69800	698	ACCEPTED	0.824040060736	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	69900	699	ACCEPTED	0.844656842492	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	70000	700	ACCEPTED	0.928077073097	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	70100	701	ACCEPTED	0.979864818607	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	70200	702	ACCEPTED	0.831217339391	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	70300	703	ACCEPTED	0.694497412867	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	70400	704	ACCEPTED	0.936594289522	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	70500	705	ACCEPTED	0.929123926914	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	70600	706	ACCEPTED	0.861343668536	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	70700	707	ACCEPTED	0.892143824627	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	70800	708	ACCEPTED	0.888641363802	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	70900	709	ACCEPTED	0.930234991167	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	71000	710	ACCEPTED	0.98542843881	0	0	0	0	0	topology_valid_with_warnings	43
+1	07	71100	711	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	71200	712	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	71300	713	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	44
+1	07	71400	714	ACCEPTED	0.981560400109	0	0	0	0	0	topology_valid_with_warnings	44
+1	07	71500	715	ACCEPTED	0.850686263938	0	0	0	0	0	topology_valid_with_warnings	44
+1	07	71600	716	ACCEPTED	0.849417015552	0	0	0	0	0	topology_valid_with_warnings	44
+1	07	71700	717	ACCEPTED	0.888817671014	0	0	0	0	0	topology_valid_with_warnings	44
+1	07	71800	718	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	71900	719	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	72000	720	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	45
+1	07	72100	721	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	72200	722	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	72300	723	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	72400	724	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	46
+1	07	72500	725	ACCEPTED	0.924893359	0	0	0	0	0	topology_valid_with_warnings	46
+1	07	72600	726	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	72700	727	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	47
+1	07	72800	728	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	72900	729	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	73000	730	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	73100	731	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	73200	732	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	48
+1	07	73300	733	ACCEPTED	0.800165330946	0	0	0	0	0	topology_valid_with_warnings	48
+1	07	73400	734	ACCEPTED	0.827910651715	0	0	0	0	0	topology_valid_with_warnings	48
+1	07	73500	735	ACCEPTED	0.778183919359	0	0	0	0	0	topology_valid_with_warnings	48
+1	07	73600	736	ACCEPTED	0.799087148993	0	0	0	0	0	topology_valid_with_warnings	48
+1	07	73700	737	ACCEPTED	0.979971823762	0	0	0	0	0	topology_valid_with_warnings	48
+1	07	73800	738	ACCEPTED	0.934566429939	0	0	0	0	0	topology_valid_with_warnings	48
+1	07	73900	739	ACCEPTED	0.737930145769	0	0	0	0	0	topology_valid_with_warnings	48
+1	07	74000	740	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	74100	741	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	49
+1	07	74200	742	ACCEPTED	0.913218139154	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	74300	743	ACCEPTED	0.927192456784	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	74400	744	ACCEPTED	0.755793023927	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	74500	745	ACCEPTED	0.860519611701	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	74600	746	ACCEPTED	0.82384905769	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	74700	747	ACCEPTED	0.874387508489	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	74800	748	ACCEPTED	0.883405438326	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	74900	749	ACCEPTED	0.880658601485	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	75000	750	ACCEPTED	0.973457785581	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	75100	751	ACCEPTED	0.86881681009	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	75200	752	ACCEPTED	0.967158086491	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	75300	753	ACCEPTED	0.973447822011	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	75400	754	ACCEPTED	0.981186173614	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	75500	755	ACCEPTED	0.926635267159	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	75600	756	ACCEPTED	0.820410208124	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	75700	757	ACCEPTED	0.808719642753	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	75800	758	ACCEPTED	0.969075141916	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	75900	759	ACCEPTED	0.929372028666	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	76000	760	ACCEPTED	0.981187882203	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	76100	761	ACCEPTED	0.923206128325	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	76200	762	ACCEPTED	0.922432653138	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	76300	763	ACCEPTED	0.927862997148	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	76400	764	ACCEPTED	0.92768616586	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	76500	765	ACCEPTED	0.875222214493	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	76600	766	ACCEPTED	0.984112536376	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	76700	767	ACCEPTED	0.922594856421	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	76800	768	ACCEPTED	0.890125081011	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	76900	769	ACCEPTED	0.967927892392	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	77000	770	ACCEPTED	0.910232472805	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	77100	771	ACCEPTED	0.926453991529	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	77200	772	ACCEPTED	0.987288946647	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	77300	773	ACCEPTED	0.976927328263	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	77400	774	ACCEPTED	0.934992800533	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	77500	775	ACCEPTED	0.827171201817	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	77600	776	ACCEPTED	0.750654552183	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	77700	777	ACCEPTED	0.962498977347	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	77800	778	ACCEPTED	0.851620314982	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	77900	779	ACCEPTED	0.70590839423	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	78000	780	ACCEPTED	0.933979330731	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	78100	781	ACCEPTED	0.985175882821	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	78200	782	ACCEPTED	0.875806134634	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	78300	783	ACCEPTED	0.986452052138	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	78400	784	ACCEPTED	0.899423704805	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	78500	785	ACCEPTED	0.988829142328	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	78600	786	ACCEPTED	0.988239965855	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	78700	787	ACCEPTED	0.792200958139	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	78800	788	ACCEPTED	0.87630399986	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	78900	789	ACCEPTED	0.844155414422	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	79000	790	ACCEPTED	0.980113551894	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	79100	791	ACCEPTED	0.927187039653	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	79200	792	ACCEPTED	0.898894585974	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	79300	793	ACCEPTED	0.808103441338	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	79400	794	ACCEPTED	0.891342507764	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	79500	795	ACCEPTED	0.881501576359	0	0	0	0	0	topology_valid_with_warnings	49
+1	07	79600	796	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	79700	797	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	50
+1	07	79800	798	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	79900	799	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	80000	800	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	80100	801	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	80200	802	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	80300	803	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	80400	804	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	80500	805	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	51
+1	07	80600	806	ACCEPTED	0.936512873951	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	80700	807	ACCEPTED	0.98649344648	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	80800	808	ACCEPTED	0.966481671534	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	80900	809	ACCEPTED	0.885921667117	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	81000	810	ACCEPTED	0.981303970026	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	81100	811	ACCEPTED	0.982430341898	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	81200	812	ACCEPTED	0.841568782361	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	81300	813	ACCEPTED	0.815032048209	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	81400	814	ACCEPTED	0.969701700569	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	81500	815	ACCEPTED	0.938482831949	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	81600	816	ACCEPTED	0.981624684481	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	81700	817	ACCEPTED	0.972977154766	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	81800	818	ACCEPTED	0.983743693477	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	81900	819	ACCEPTED	0.979583707311	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	82000	820	ACCEPTED	0.900680026329	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	82100	821	ACCEPTED	0.984741357206	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	82200	822	ACCEPTED	0.928533128997	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	82300	823	ACCEPTED	0.989796643366	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	82400	824	ACCEPTED	0.905255945075	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	82500	825	ACCEPTED	0.863155896592	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	82600	826	ACCEPTED	0.863801040802	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	82700	827	ACCEPTED	0.819811793392	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	82800	828	ACCEPTED	0.856951612357	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	82900	829	ACCEPTED	0.849639838738	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	83000	830	ACCEPTED	0.942152016739	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	83100	831	ACCEPTED	0.994062860779	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	83200	832	ACCEPTED	0.847771109844	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	83300	833	ACCEPTED	0.778204192132	0	0	0	0	0	topology_valid_with_warnings	51
+1	07	83400	834	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	83500	835	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	52
+1	07	83600	836	ACCEPTED	0.89003779299	0	0	0	0	0	topology_valid_with_warnings	52
+1	07	83700	837	ACCEPTED	0.883699423857	0	0	0	0	0	topology_valid_with_warnings	52
+1	07	83800	838	ACCEPTED	0.984908952916	0	0	0	0	0	topology_valid_with_warnings	52
+1	07	83900	839	ACCEPTED	0.896993273029	0	0	0	0	0	topology_valid_with_warnings	52
+1	07	84000	840	ACCEPTED	0.846261890095	0	0	0	0	0	topology_valid_with_warnings	52
+1	07	84100	841	ACCEPTED	0.922395424767	0	0	0	0	0	topology_valid_with_warnings	52
+1	07	84200	842	ACCEPTED	0.787796461441	0	0	0	0	0	topology_valid_with_warnings	52
+1	07	84300	843	ACCEPTED	0.881451538742	0	0	0	0	0	topology_valid_with_warnings	52
+1	07	84400	844	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	84500	845	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	84600	846	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	53
+1	07	84700	847	ACCEPTED	0.871364973118	0	0	0	0	0	topology_valid_with_warnings	53
+1	07	84800	848	ACCEPTED	0.97415309398	0	0	0	0	0	topology_valid_with_warnings	53
+1	07	84900	849	ACCEPTED	0.88120302803	0	0	0	0	0	topology_valid_with_warnings	53
+1	07	85000	850	ACCEPTED	0.876073177829	0	0	0	0	0	topology_valid_with_warnings	53
+1	07	85100	851	ACCEPTED	0.972723313935	0	0	0	0	0	topology_valid_with_warnings	53
+1	07	85200	852	ACCEPTED	0.803551997302	0	0	0	0	0	topology_valid_with_warnings	53
+1	07	85300	853	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	85400	854	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	54
+1	07	85500	855	ACCEPTED	0.970324629638	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	85600	856	ACCEPTED	0.82920687017	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	85700	857	ACCEPTED	0.904810863918	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	85800	858	ACCEPTED	0.816009122253	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	85900	859	ACCEPTED	0.93548595452	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	86000	860	ACCEPTED	0.745280519482	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	86100	861	ACCEPTED	0.976113701585	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	86200	862	ACCEPTED	0.988664581716	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	86300	863	ACCEPTED	0.979116475026	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	86400	864	ACCEPTED	0.828136422469	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	86500	865	ACCEPTED	0.932514773899	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	86600	866	ACCEPTED	0.854098788004	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	86700	867	ACCEPTED	0.983056340563	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	86800	868	ACCEPTED	0.902266900239	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	86900	869	ACCEPTED	0.983192231527	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	87000	870	ACCEPTED	0.986451186598	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	87100	871	ACCEPTED	0.843237470066	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	87200	872	ACCEPTED	0.844752956519	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	87300	873	ACCEPTED	0.829576814185	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	87400	874	ACCEPTED	0.900686215598	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	87500	875	ACCEPTED	0.985170011011	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	87600	876	ACCEPTED	0.928536599917	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	87700	877	ACCEPTED	0.983337672633	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	87800	878	ACCEPTED	0.884413203331	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	87900	879	ACCEPTED	0.883509013432	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	88000	880	ACCEPTED	0.981358619811	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	88100	881	ACCEPTED	0.84554102451	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	88200	882	ACCEPTED	0.857486610546	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	88300	883	ACCEPTED	0.935616246641	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	88400	884	ACCEPTED	0.905722604183	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	88500	885	ACCEPTED	0.896205014517	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	88600	886	ACCEPTED	0.938122262208	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	88700	887	ACCEPTED	0.874433795022	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	88800	888	ACCEPTED	0.974122284723	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	88900	889	ACCEPTED	0.75889166506	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	89000	890	ACCEPTED	0.727700709442	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	89100	891	ACCEPTED	0.904660784067	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	89200	892	ACCEPTED	0.932056775297	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	89300	893	ACCEPTED	0.806050468491	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	89400	894	ACCEPTED	0.936772859104	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	89500	895	ACCEPTED	0.797168112373	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	89600	896	ACCEPTED	0.833660496874	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	89700	897	ACCEPTED	0.882089213661	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	89800	898	ACCEPTED	0.976945520097	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	89900	899	ACCEPTED	0.990786614174	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	90000	900	ACCEPTED	0.907449849699	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	90100	901	ACCEPTED	0.757845256095	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	90200	902	ACCEPTED	0.8751986813	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	90300	903	ACCEPTED	0.913549606419	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	90400	904	ACCEPTED	0.824702848936	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	90500	905	ACCEPTED	0.97635973434	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	90600	906	ACCEPTED	0.986863405252	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	90700	907	ACCEPTED	0.885344952183	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	90800	908	ACCEPTED	0.906829870849	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	90900	909	ACCEPTED	0.886845490911	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	91000	910	ACCEPTED	0.925615896303	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	91100	911	ACCEPTED	0.93043779291	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	91200	912	ACCEPTED	0.973406038817	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	91300	913	ACCEPTED	0.919889676486	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	91400	914	ACCEPTED	0.98818775511	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	91500	915	ACCEPTED	0.978299500669	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	91600	916	ACCEPTED	0.933028031551	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	91700	917	ACCEPTED	0.919918267541	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	91800	918	ACCEPTED	0.97388298369	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	91900	919	ACCEPTED	0.93043961888	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	92000	920	ACCEPTED	0.898900566257	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	92100	921	ACCEPTED	0.815197421758	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	92200	922	ACCEPTED	0.97356959728	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	92300	923	ACCEPTED	0.890762379498	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	92400	924	ACCEPTED	0.846502970414	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	92500	925	ACCEPTED	0.896283140368	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	92600	926	ACCEPTED	0.978549977486	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	92700	927	ACCEPTED	0.985980878578	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	92800	928	ACCEPTED	0.893817790266	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	92900	929	ACCEPTED	0.983719282571	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	93000	930	ACCEPTED	0.981679444236	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	93100	931	ACCEPTED	0.974566539724	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	93200	932	ACCEPTED	0.939115165061	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	93300	933	ACCEPTED	0.936857197876	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	93400	934	ACCEPTED	0.935926961975	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	93500	935	ACCEPTED	0.984235470499	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	93600	936	ACCEPTED	0.898001465855	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	93700	937	ACCEPTED	0.972631242401	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	93800	938	ACCEPTED	0.931272980109	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	93900	939	ACCEPTED	0.98086291065	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	94000	940	ACCEPTED	0.940031420644	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	94100	941	ACCEPTED	0.935033640444	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	94200	942	ACCEPTED	0.919493702418	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	94300	943	ACCEPTED	0.911826645258	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	94400	944	ACCEPTED	0.875680874915	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	94500	945	ACCEPTED	0.828162410418	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	94600	946	ACCEPTED	0.983053290232	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	94700	947	ACCEPTED	0.982006736985	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	94800	948	ACCEPTED	0.826235823331	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	94900	949	ACCEPTED	0.97607458747	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	95000	950	ACCEPTED	0.825234490605	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	95100	951	ACCEPTED	0.98424918416	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	95200	952	ACCEPTED	0.982477364203	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	95300	953	ACCEPTED	0.984922170284	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	95400	954	ACCEPTED	0.893938100902	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	95500	955	ACCEPTED	0.93383141295	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	95600	956	ACCEPTED	0.981765564972	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	95700	957	ACCEPTED	0.982631241426	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	95800	958	ACCEPTED	0.977458715469	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	95900	959	ACCEPTED	0.979803940145	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	96000	960	ACCEPTED	0.966907771255	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	96100	961	ACCEPTED	0.976859546357	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	96200	962	ACCEPTED	0.985315717407	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	96300	963	ACCEPTED	0.901741692506	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	96400	964	ACCEPTED	0.894193169747	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	96500	965	ACCEPTED	0.905188374056	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	96600	966	ACCEPTED	0.988468162975	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	96700	967	ACCEPTED	0.905389599063	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	96800	968	ACCEPTED	0.981551389578	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	96900	969	ACCEPTED	0.940546414335	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	97000	970	ACCEPTED	0.943578932355	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	97100	971	ACCEPTED	0.977147705104	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	97200	972	ACCEPTED	0.769384759351	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	97300	973	ACCEPTED	0.853390489353	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	97400	974	ACCEPTED	0.965995874362	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	97500	975	ACCEPTED	0.943823292543	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	97600	976	ACCEPTED	0.984585637556	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	97700	977	ACCEPTED	0.977944182906	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	97800	978	ACCEPTED	0.843938035408	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	97900	979	ACCEPTED	0.980349226912	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	98000	980	ACCEPTED	0.899280567738	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	98100	981	ACCEPTED	0.896331785023	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	98200	982	ACCEPTED	0.983048100222	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	98300	983	ACCEPTED	0.98598609713	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	98400	984	ACCEPTED	0.983675815487	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	98500	985	ACCEPTED	0.841138474687	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	98600	986	ACCEPTED	0.843303458674	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	98700	987	ACCEPTED	0.97940725886	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	98800	988	ACCEPTED	0.986942398834	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	98900	989	ACCEPTED	0.982219490522	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	99000	990	ACCEPTED	0.984210601787	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	99100	991	ACCEPTED	0.934472009163	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	99200	992	ACCEPTED	0.935757700895	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	99300	993	ACCEPTED	0.977854971803	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	99400	994	ACCEPTED	0.840869958878	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	99500	995	ACCEPTED	0.974894910029	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	99600	996	ACCEPTED	0.828520674829	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	99700	997	ACCEPTED	0.983706065552	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	99800	998	ACCEPTED	0.884282527026	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	99900	999	ACCEPTED	0.839877729663	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	100000	1000	ACCEPTED	0.98969750911	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	100100	1001	ACCEPTED	0.973256772596	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	100200	1002	ACCEPTED	0.981652735963	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	100300	1003	ACCEPTED	0.9753108265	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	100400	1004	ACCEPTED	0.974017396523	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	100500	1005	ACCEPTED	0.985325939296	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	100600	1006	ACCEPTED	0.818540494662	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	100700	1007	ACCEPTED	0.732363090922	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	100800	1008	ACCEPTED	0.893026464408	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	100900	1009	ACCEPTED	0.818972571236	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	101000	1010	ACCEPTED	0.877420075182	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	101100	1011	ACCEPTED	0.824074253434	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	101200	1012	ACCEPTED	0.877847004114	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	101300	1013	ACCEPTED	0.909127956077	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	101400	1014	ACCEPTED	0.974192933264	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	101500	1015	ACCEPTED	0.983816414108	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	101600	1016	ACCEPTED	0.848325575735	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	101700	1017	ACCEPTED	0.894389762551	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	101800	1018	ACCEPTED	0.915154039341	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	101900	1019	ACCEPTED	0.835734737698	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	102000	1020	ACCEPTED	0.82240418704	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	102100	1021	ACCEPTED	0.929733458297	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	102200	1022	ACCEPTED	0.978675764501	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	102300	1023	ACCEPTED	0.975673814939	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	102400	1024	ACCEPTED	0.872916859247	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	102500	1025	ACCEPTED	0.672878521629	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	102600	1026	ACCEPTED	0.861625113842	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	102700	1027	ACCEPTED	0.983651787319	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	102800	1028	ACCEPTED	0.932399198673	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	102900	1029	ACCEPTED	0.919000896535	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	103000	1030	ACCEPTED	0.909660604381	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	103100	1031	ACCEPTED	0.665732054998	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	103200	1032	ACCEPTED	0.805144455153	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	103300	1033	ACCEPTED	0.981846394136	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	103400	1034	ACCEPTED	0.977632040587	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	103500	1035	ACCEPTED	0.793587090455	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	103600	1036	ACCEPTED	0.712636855897	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	103700	1037	ACCEPTED	0.803639021354	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	103800	1038	ACCEPTED	0.718084246357	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	103900	1039	ACCEPTED	0.959920460893	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	104000	1040	ACCEPTED	0.977010009923	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	104100	1041	ACCEPTED	0.896167604626	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	104200	1042	ACCEPTED	0.7960356904	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	104300	1043	ACCEPTED	0.868415606199	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	104400	1044	ACCEPTED	0.972882169367	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	104500	1045	ACCEPTED	0.872787596753	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	104600	1046	ACCEPTED	0.817536964783	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	104700	1047	ACCEPTED	0.882260858306	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	104800	1048	ACCEPTED	0.874509036011	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	104900	1049	ACCEPTED	0.92560952017	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	105000	1050	ACCEPTED	0.808890974185	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	105100	1051	ACCEPTED	0.759985994444	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	105200	1052	ACCEPTED	0.799208497771	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	105300	1053	ACCEPTED	0.935038166487	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	105400	1054	ACCEPTED	0.983483342089	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	105500	1055	ACCEPTED	0.871710443737	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	105600	1056	ACCEPTED	0.914861944052	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	105700	1057	ACCEPTED	0.981630177877	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	105800	1058	ACCEPTED	0.979244377939	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	105900	1059	ACCEPTED	0.977272713661	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	106000	1060	ACCEPTED	0.835317218888	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	106100	1061	ACCEPTED	0.895463847502	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	106200	1062	ACCEPTED	0.828647941335	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	106300	1063	ACCEPTED	0.884880200057	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	106400	1064	ACCEPTED	0.977341243101	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	106500	1065	ACCEPTED	0.880103841352	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	106600	1066	ACCEPTED	0.920436074869	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	106700	1067	ACCEPTED	0.815403715418	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	106800	1068	ACCEPTED	0.750677534191	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	106900	1069	ACCEPTED	0.797068599718	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	107000	1070	ACCEPTED	0.914468301705	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	107100	1071	ACCEPTED	0.837544550136	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	107200	1072	ACCEPTED	0.923025162992	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	107300	1073	ACCEPTED	0.927981018249	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	107400	1074	ACCEPTED	0.926425845138	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	107500	1075	ACCEPTED	0.979930931841	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	107600	1076	ACCEPTED	0.885020519142	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	107700	1077	ACCEPTED	0.762359719596	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	107800	1078	ACCEPTED	0.767286543339	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	107900	1079	ACCEPTED	0.98659195215	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	108000	1080	ACCEPTED	0.9840356318	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	108100	1081	ACCEPTED	0.981728043901	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	108200	1082	ACCEPTED	0.800202433238	0	0	0	0	0	topology_valid_with_warnings	54
+1	07	108300	1083	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	108400	1084	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	55
+1	07	108500	1085	ACCEPTED	0.87537022207	0	0	0	0	0	topology_valid_with_warnings	55
+1	07	108600	1086	ACCEPTED	0.921499645186	0	0	0	0	0	topology_valid_with_warnings	55
+1	07	108700	1087	ACCEPTED	0.978755685097	0	0	0	0	0	topology_valid_with_warnings	55
+1	07	108800	1088	ACCEPTED	0.97284179547	0	0	0	0	0	topology_valid_with_warnings	55
+1	07	108900	1089	ACCEPTED	0.828450908046	0	0	0	0	0	topology_valid_with_warnings	55
+1	07	109000	1090	ACCEPTED	0.979551385082	0	0	0	0	0	topology_valid_with_warnings	55
+1	07	109100	1091	ACCEPTED	0.980953038243	0	0	0	0	0	topology_valid_with_warnings	55
+1	07	109200	1092	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	109300	1093	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	109400	1094	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	109500	1095	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	109600	1096	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	56
+1	07	109700	1097	ACCEPTED	0.792096455433	0	0	0	0	0	topology_valid_with_warnings	56
+1	07	109800	1098	ACCEPTED	0.971797557071	0	0	0	0	0	topology_valid_with_warnings	56
+1	07	109900	1099	ACCEPTED	0.892593310206	0	0	0	0	0	topology_valid_with_warnings	56
+1	07	110000	1100	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	110100	1101	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	110200	1102	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	57
+1	07	110300	1103	ACCEPTED	0.814765568835	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	110400	1104	ACCEPTED	0.892918058771	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	110500	1105	ACCEPTED	0.983142238292	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	110600	1106	ACCEPTED	0.838745916896	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	110700	1107	ACCEPTED	0.916909964711	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	110800	1108	ACCEPTED	0.89147595049	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	110900	1109	ACCEPTED	0.805821481035	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	111000	1110	ACCEPTED	0.810006762181	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	111100	1111	ACCEPTED	0.991553442411	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	111200	1112	ACCEPTED	0.917453303397	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	111300	1113	ACCEPTED	0.986299234283	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	111400	1114	ACCEPTED	0.934064702992	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	111500	1115	ACCEPTED	0.768552967476	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	111600	1116	ACCEPTED	0.832210896615	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	111700	1117	ACCEPTED	0.981422028361	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	111800	1118	ACCEPTED	0.88934873896	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	111900	1119	ACCEPTED	0.868827593282	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	112000	1120	ACCEPTED	0.660936290104	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	112100	1121	ACCEPTED	0.903289114334	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	112200	1122	ACCEPTED	0.907811049444	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	112300	1123	ACCEPTED	0.911860868825	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	112400	1124	ACCEPTED	0.906412495079	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	112500	1125	ACCEPTED	0.982766235087	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	112600	1126	ACCEPTED	0.818862414337	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	112700	1127	ACCEPTED	0.902831844436	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	112800	1128	ACCEPTED	0.986860331207	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	112900	1129	ACCEPTED	0.984567377824	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	113000	1130	ACCEPTED	0.901133250426	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	113100	1131	ACCEPTED	0.981409735561	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	113200	1132	ACCEPTED	0.89808694045	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	113300	1133	ACCEPTED	0.902205375848	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	113400	1134	ACCEPTED	0.896044713782	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	113500	1135	ACCEPTED	0.820182648731	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	113600	1136	ACCEPTED	0.980771453036	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	113700	1137	ACCEPTED	0.90111913299	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	113800	1138	ACCEPTED	0.979311902763	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	113900	1139	ACCEPTED	0.988102793966	0	0	0	0	0	topology_valid_with_warnings	57
+1	07	114000	1140	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	114100	1141	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	114200	1142	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	114300	1143	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	114400	1144	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	114500	1145	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	114600	1146	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	114700	1147	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	114800	1148	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	114900	1149	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	115000	1150	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	58
+1	07	115100	1151	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	115200	1152	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	115300	1153	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	59
+1	07	115400	1154	ACCEPTED	0.94075775789	0	0	0	0	0	topology_valid_with_warnings	59
+1	07	115500	1155	ACCEPTED	0.690897126692	0	0	0	0	0	topology_valid_with_warnings	59
+1	07	115600	1156	ACCEPTED	0.835048172096	0	0	0	0	0	topology_valid_with_warnings	59
+1	07	115700	1157	ACCEPTED	0.920240618072	0	0	0	0	0	topology_valid_with_warnings	59
+1	07	115800	1158	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	115900	1159	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	60
+1	07	116000	1160	ACCEPTED	0.753879551013	0	0	0	0	0	topology_valid_with_warnings	60
+1	07	116100	1161	ACCEPTED	0.856931310852	0	0	0	0	0	topology_valid_with_warnings	60
+1	07	116200	1162	ACCEPTED	0.847809116869	0	0	0	0	0	topology_valid_with_warnings	60
+1	07	116300	1163	ACCEPTED	0.813108624421	0	0	0	0	0	topology_valid_with_warnings	60
+1	07	116400	1164	ACCEPTED	0.82693831521	0	0	0	0	0	topology_valid_with_warnings	60
+1	07	116500	1165	ACCEPTED	0.826550093835	0	0	0	0	0	topology_valid_with_warnings	60
+1	07	116600	1166	ACCEPTED	0.812550156212	0	0	0	0	0	topology_valid_with_warnings	60
+1	07	116700	1167	ACCEPTED	0.869763182451	0	0	0	0	0	topology_valid_with_warnings	60
+1	07	116800	1168	ACCEPTED	0.982616259019	0	0	0	0	0	topology_valid_with_warnings	60
+1	07	116900	1169	ACCEPTED	0.781119128405	0	0	0	0	0	topology_valid_with_warnings	60
+1	07	117000	1170	ACCEPTED	0.984538184562	0	0	0	0	0	topology_valid_with_warnings	60
+1	07	117100	1171	ACCEPTED	0.86884799449	0	0	0	0	0	topology_valid_with_warnings	60
+1	07	117200	1172	ACCEPTED	0.876844243542	0	0	0	0	0	topology_valid_with_warnings	60
+1	07	117300	1173	ACCEPTED	0.922934965901	0	0	0	0	0	topology_valid_with_warnings	60
+1	07	117400	1174	ACCEPTED	0.980781439015	0	0	0	0	0	topology_valid_with_warnings	60
+1	07	117500	1175	ACCEPTED	0.930626313132	0	0	0	0	0	topology_valid_with_warnings	60
+1	07	117600	1176	ACCEPTED	0.980978276025	0	0	0	0	0	topology_valid_with_warnings	60
+1	07	117700	1177	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	117800	1178	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	61
+1	07	117900	1179	ACCEPTED	0.884080432541	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	118000	1180	ACCEPTED	0.977306320057	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	118100	1181	ACCEPTED	0.886540429216	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	118200	1182	ACCEPTED	0.876925308165	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	118300	1183	ACCEPTED	0.748502224747	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	118400	1184	ACCEPTED	0.698404939563	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	118500	1185	ACCEPTED	0.877174410978	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	118600	1186	ACCEPTED	0.983801413597	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	118700	1187	ACCEPTED	0.886134305296	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	118800	1188	ACCEPTED	0.885375051168	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	118900	1189	ACCEPTED	0.976293818806	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	119000	1190	ACCEPTED	0.812210979031	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	119100	1191	ACCEPTED	0.974439957793	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	119200	1192	ACCEPTED	0.927290887711	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	119300	1193	ACCEPTED	0.877113693742	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	119400	1194	ACCEPTED	0.854973779449	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	119500	1195	ACCEPTED	0.671845561333	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	119600	1196	ACCEPTED	0.894603546202	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	119700	1197	ACCEPTED	0.787708121384	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	119800	1198	ACCEPTED	0.936651111028	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	119900	1199	ACCEPTED	0.775823819171	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	120000	1200	ACCEPTED	0.877855029728	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	120100	1201	ACCEPTED	0.852134167609	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	120200	1202	ACCEPTED	0.831605640754	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	120300	1203	ACCEPTED	0.9803476023	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	120400	1204	ACCEPTED	0.927105177781	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	120500	1205	ACCEPTED	0.877644456407	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	120600	1206	ACCEPTED	0.880936788967	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	120700	1207	ACCEPTED	0.758539856424	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	120800	1208	ACCEPTED	0.880755946245	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	120900	1209	ACCEPTED	0.875233117089	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	121000	1210	ACCEPTED	0.830296697814	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	121100	1211	ACCEPTED	0.984084735541	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	121200	1212	ACCEPTED	0.642573954995	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	121300	1213	ACCEPTED	0.921345464541	0	0	0	0	0	topology_valid_with_warnings	61
+1	07	121400	1214	DISPLACEMENT_EXCEEDS_HALF_SPACING	0.597556252278	0	0	0	0	0	topology_valid_with_warnings	62
+1	07	121500	1215	ACCEPTED	0.610951034152	0	0	0	0	0	topology_valid_with_warnings	62
+1	07	121600	1216	ACCEPTED	0.90459294393	0	0	0	0	0	topology_valid_with_warnings	62
+1	07	121700	1217	ACCEPTED	0.981466893683	0	0	0	0	0	topology_valid_with_warnings	62
+1	07	121800	1218	ACCEPTED	0.801011269594	0	0	0	0	0	topology_valid_with_warnings	62
+1	07	121900	1219	ACCEPTED	0.918306286359	0	0	0	0	0	topology_valid_with_warnings	62
+1	07	122000	1220	ACCEPTED	0.931071810133	0	0	0	0	0	topology_valid_with_warnings	62
+1	07	122100	1221	ACCEPTED	0.980260032043	0	0	0	0	0	topology_valid_with_warnings	62
+1	07	122200	1222	ACCEPTED	0.868219745106	0	0	0	0	0	topology_valid_with_warnings	62
+1	07	122300	1223	ACCEPTED	0.987176376632	0	0	0	0	0	topology_valid_with_warnings	62
+1	07	122400	1224	ACCEPTED	0.921072450407	0	0	0	0	0	topology_valid_with_warnings	62
+1	07	122500	1225	ACCEPTED	0.858974364806	0	0	0	0	0	topology_valid_with_warnings	62
+1	07	122600	1226	ACCEPTED	0.857278751254	0	0	0	0	0	topology_valid_with_warnings	62
+1	07	122700	1227	ACCEPTED	0.865596516504	0	0	0	0	0	topology_valid_with_warnings	62
+1	07	122800	1228	ACCEPTED	0.972834943554	0	0	0	0	0	topology_valid_with_warnings	62
+1	07	122900	1229	ACCEPTED	0.868307518179	0	0	0	0	0	topology_valid_with_warnings	62
+1	07	123000	1230	ACCEPTED	0.849465948119	0	0	0	0	0	topology_valid_with_warnings	62
+1	07	123100	1231	ACCEPTED	0.873924987221	0	0	0	0	0	topology_valid_with_warnings	62
+1	07	123200	1232	ACCEPTED	0.766405825936	0	0	0	0	0	topology_valid_with_warnings	62
+1	07	123300	1233	ACCEPTED	0.717206235753	0	0	0	0	0	topology_valid_with_warnings	62
+1	07	123400	1234	ACCEPTED	0.979461249188	0	0	0	0	0	topology_valid_with_warnings	62
+1	07	123500	1235	ACCEPTED	0.764630384432	0	0	0	0	0	topology_valid_with_warnings	62
+1	07	123600	1236	ACCEPTED	0.724431681143	0	0	0	0	0	topology_valid_with_warnings	62
+1	07	123700	1237	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	123800	1238	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	63
+1	07	123900	1239	ACCEPTED	0.784946349725	0	0	0	0	0	topology_valid_with_warnings	63
+1	07	124000	1240	ACCEPTED	0.80543967592	0	0	0	0	0	topology_valid_with_warnings	63
+1	07	124100	1241	ACCEPTED	0.721312240996	0	0	0	0	0	topology_valid_with_warnings	63
+1	07	124200	1242	ACCEPTED	0.860560006266	0	0	0	0	0	topology_valid_with_warnings	63
+1	07	124300	1243	ACCEPTED	0.722526768842	0	0	0	0	0	topology_valid_with_warnings	63
+1	07	124400	1244	ACCEPTED	0.985576446111	0	0	0	0	0	topology_valid_with_warnings	63
+1	07	124500	1245	ACCEPTED	0.891307452603	0	0	0	0	0	topology_valid_with_warnings	63
+1	07	124600	1246	ACCEPTED	0.790931886768	0	0	0	0	0	topology_valid_with_warnings	63
+1	07	124700	1247	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	124800	1248	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	124900	1249	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	64
+1	07	125000	1250	DISPLACEMENT_EXCEEDS_HALF_SPACING	0.539506315683	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	125100	1251	ACCEPTED	0.731703309899	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	125200	1252	ACCEPTED	0.718548818203	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	125300	1253	ACCEPTED	0.984204119195	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	125400	1254	ACCEPTED	0.82625668571	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	125500	1255	ACCEPTED	0.889541312203	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	125600	1256	ACCEPTED	0.898655787331	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	125700	1257	ACCEPTED	0.887586296562	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	125800	1258	ACCEPTED	0.887023843626	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	125900	1259	ACCEPTED	0.88488531681	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	126000	1260	ACCEPTED	0.977360422445	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	126100	1261	ACCEPTED	0.940567793319	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	126200	1262	ACCEPTED	0.902561240122	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	126300	1263	ACCEPTED	0.919786545985	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	126400	1264	ACCEPTED	0.87359157198	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	126500	1265	ACCEPTED	0.876752633852	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	126600	1266	ACCEPTED	0.83481851536	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	126700	1267	ACCEPTED	0.723326438881	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	126800	1268	ACCEPTED	0.982414628231	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	126900	1269	ACCEPTED	0.984646774729	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	127000	1270	ACCEPTED	0.984750134485	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	127100	1271	ACCEPTED	0.87614902404	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	127200	1272	ACCEPTED	0.786531846782	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	127300	1273	ACCEPTED	0.720881894668	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	127400	1274	ACCEPTED	0.623549212133	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	127500	1275	ACCEPTED	0.938481533344	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	127600	1276	ACCEPTED	0.875124205455	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	127700	1277	ACCEPTED	0.830145688048	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	127800	1278	ACCEPTED	0.826756292533	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	127900	1279	ACCEPTED	0.869247654196	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	128000	1280	ACCEPTED	0.942960933323	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	128100	1281	ACCEPTED	0.981624521656	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	128200	1282	ACCEPTED	0.933897761506	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	128300	1283	ACCEPTED	0.929386793281	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	128400	1284	ACCEPTED	0.929555695545	0	0	0	0	0	topology_valid_with_warnings	65
+1	07	128500	1285	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	128600	1286	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	66
+1	07	128700	1287	ACCEPTED	0.850991490392	0	0	0	0	0	topology_valid_with_warnings	66
+1	07	128800	1288	ACCEPTED	0.901092176552	0	0	0	0	0	topology_valid_with_warnings	66
+1	07	128900	1289	ACCEPTED	0.838362750894	0	0	0	0	0	topology_valid_with_warnings	66
+1	07	129000	1290	ACCEPTED	0.88880777095	0	0	0	0	0	topology_valid_with_warnings	66
+1	07	129100	1291	ACCEPTED	0.973749676053	0	0	0	0	0	topology_valid_with_warnings	66
+1	07	129200	1292	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	129300	1293	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	67
+1	07	129400	1294	ACCEPTED	0.927663522053	0	0	0	0	0	topology_valid_with_warnings	67
+1	07	129500	1295	ACCEPTED	0.933712090433	0	0	0	0	0	topology_valid_with_warnings	67
+1	07	129600	1296	ACCEPTED	0.885949090351	0	0	0	0	0	topology_valid_with_warnings	67
+1	07	129700	1297	ACCEPTED	0.787823335628	0	0	0	0	0	topology_valid_with_warnings	67
+1	07	129800	1298	ACCEPTED	0.879058252646	0	0	0	0	0	topology_valid_with_warnings	67
+1	07	129900	1299	ACCEPTED	0.905157785033	0	0	0	0	0	topology_valid_with_warnings	67
+1	07	130000	1300	ACCEPTED	0.925248622289	0	0	0	0	0	topology_valid_with_warnings	67
+1	07	130100	1301	ACCEPTED	0.92368738286	0	0	0	0	0	topology_valid_with_warnings	67
+1	07	130200	1302	ACCEPTED	0.826682046216	0	0	0	0	0	topology_valid_with_warnings	67
+1	07	130300	1303	ACCEPTED	0.935969289442	0	0	0	0	0	topology_valid_with_warnings	67
+1	07	130400	1304	ACCEPTED	0.984500834457	0	0	0	0	0	topology_valid_with_warnings	67
+1	07	130500	1305	ACCEPTED	0.979960329945	0	0	0	0	0	topology_valid_with_warnings	67
+1	07	130600	1306	ACCEPTED	0.879670371918	0	0	0	0	0	topology_valid_with_warnings	67
+1	07	130700	1307	ACCEPTED	0.922874060398	0	0	0	0	0	topology_valid_with_warnings	67
+1	07	130800	1308	ACCEPTED	0.978314103544	0	0	0	0	0	topology_valid_with_warnings	67
+1	07	130900	1309	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	131000	1310	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	131100	1311	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	131200	1312	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	131300	1313	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	68
+1	07	131400	1314	ACCEPTED	0.924683560203	0	0	0	0	0	topology_valid_with_warnings	68
+1	07	131500	1315	NON_FOUR_STATE		0	2	0	2	0	topology_valid_with_warnings	-1
+1	07	131600	1316	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	07	131700	1317	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	69
+1	07	131800	1318	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	131900	1319	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	70
+1	07	132000	1320	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	132100	1321	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	71
+1	07	132200	1322	ACCEPTED	0.976090823205	0	0	0	0	0	topology_valid_with_warnings	71
+1	07	132300	1323	ACCEPTED	0.935067399045	0	0	0	0	0	topology_valid_with_warnings	71
+1	07	132400	1324	ACCEPTED	0.966490726292	0	0	0	0	0	topology_valid_with_warnings	71
+1	07	132500	1325	ACCEPTED	0.923477984592	0	0	0	0	0	topology_valid_with_warnings	71
+1	07	132600	1326	ACCEPTED	0.865134984042	0	0	0	0	0	topology_valid_with_warnings	71
+1	07	132700	1327	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	132800	1328	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	72
+1	07	132900	1329	ACCEPTED	0.769471370587	0	0	0	0	0	topology_valid_with_warnings	72
+1	07	133000	1330	ACCEPTED	0.771764176786	0	0	0	0	0	topology_valid_with_warnings	72
+1	07	133100	1331	ACCEPTED	0.880867922531	0	0	0	0	0	topology_valid_with_warnings	72
+1	07	133200	1332	ACCEPTED	0.907756192209	0	0	0	0	0	topology_valid_with_warnings	72
+1	07	133300	1333	ACCEPTED	0.923695762851	0	0	0	0	0	topology_valid_with_warnings	72
+1	07	133400	1334	ACCEPTED	0.924292529946	0	0	0	0	0	topology_valid_with_warnings	72
+1	07	133500	1335	ACCEPTED	0.849426547831	0	0	0	0	0	topology_valid_with_warnings	72
+1	07	133600	1336	ACCEPTED	0.927047331426	0	0	0	0	0	topology_valid_with_warnings	72
+1	07	133700	1337	ACCEPTED	0.925502697384	0	0	0	0	0	topology_valid_with_warnings	72
+1	07	133800	1338	ACCEPTED	0.927168347704	0	0	0	0	0	topology_valid_with_warnings	72
+1	07	133900	1339	ACCEPTED	0.834833040317	0	0	0	0	0	topology_valid_with_warnings	72
+1	07	134000	1340	ACCEPTED	0.801137979762	0	0	0	0	0	topology_valid_with_warnings	72
+1	07	134100	1341	ACCEPTED	0.833823296836	0	0	0	0	0	topology_valid_with_warnings	72
+1	07	134200	1342	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	134300	1343	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	134400	1344	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	73
+1	07	134500	1345	ACCEPTED	0.871737239769	0	0	0	0	0	topology_valid_with_warnings	73
+1	07	134600	1346	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	134700	1347	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	134800	1348	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	134900	1349	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	135000	1350	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	135100	1351	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	135200	1352	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	74
+1	07	135300	1353	ACCEPTED	0.978875356529	0	0	0	0	0	topology_valid_with_warnings	74
+1	07	135400	1354	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	135500	1355	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	135600	1356	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	135700	1357	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	135800	1358	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	135900	1359	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	136000	1360	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	136100	1361	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	136200	1362	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	136300	1363	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	136400	1364	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	136500	1365	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	136600	1366	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	136700	1367	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	136800	1368	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	136900	1369	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	75
+1	07	137000	1370	ACCEPTED	0.943904312626	0	0	0	0	0	topology_valid_with_warnings	75
+1	07	137100	1371	ACCEPTED	0.714531318285	0	0	0	0	0	topology_valid_with_warnings	75
+1	07	137200	1372	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	137300	1373	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	76
+1	07	137400	1374	ACCEPTED	0.982269843882	0	0	0	0	0	topology_valid_with_warnings	76
+1	07	137500	1375	ACCEPTED	0.770219276489	0	0	0	0	0	topology_valid_with_warnings	76
+1	07	137600	1376	ACCEPTED	0.892777045699	0	0	0	0	0	topology_valid_with_warnings	76
+1	07	137700	1377	ACCEPTED	0.765482954891	0	0	0	0	0	topology_valid_with_warnings	76
+1	07	137800	1378	ACCEPTED	0.792615505399	0	0	0	0	0	topology_valid_with_warnings	76
+1	07	137900	1379	ACCEPTED	0.894398142957	0	0	0	0	0	topology_valid_with_warnings	76
+1	07	138000	1380	ACCEPTED	0.795672170373	0	0	0	0	0	topology_valid_with_warnings	76
+1	07	138100	1381	ACCEPTED	0.933850445428	0	0	0	0	0	topology_valid_with_warnings	76
+1	07	138200	1382	ACCEPTED	0.921565271012	0	0	0	0	0	topology_valid_with_warnings	76
+1	07	138300	1383	ACCEPTED	0.819359328451	0	0	0	0	0	topology_valid_with_warnings	76
+1	07	138400	1384	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	138500	1385	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	77
+1	07	138600	1386	ACCEPTED	0.840759484311	0	0	0	0	0	topology_valid_with_warnings	77
+1	07	138700	1387	ACCEPTED	0.806738078417	0	0	0	0	0	topology_valid_with_warnings	77
+1	07	138800	1388	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	138900	1389	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	78
+1	07	139000	1390	ACCEPTED	0.977384608675	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	139100	1391	ACCEPTED	0.837930755346	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	139200	1392	ACCEPTED	0.836217334441	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	139300	1393	ACCEPTED	0.985201347526	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	139400	1394	ACCEPTED	0.824596620802	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	139500	1395	ACCEPTED	0.891930222011	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	139600	1396	ACCEPTED	0.935717660463	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	139700	1397	ACCEPTED	0.981852067746	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	139800	1398	ACCEPTED	0.980938560276	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	139900	1399	ACCEPTED	0.848800632256	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	140000	1400	ACCEPTED	0.720649827024	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	140100	1401	ACCEPTED	0.92540919701	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	140200	1402	ACCEPTED	0.889141521945	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	140300	1403	ACCEPTED	0.979454899573	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	140400	1404	ACCEPTED	0.877282638863	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	140500	1405	ACCEPTED	0.885012878768	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	140600	1406	ACCEPTED	0.873875294794	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	140700	1407	ACCEPTED	0.987136342309	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	140800	1408	ACCEPTED	0.977332171848	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	140900	1409	ACCEPTED	0.832267776443	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	141000	1410	ACCEPTED	0.930418514566	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	141100	1411	ACCEPTED	0.975322930635	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	141200	1412	ACCEPTED	0.983208450108	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	141300	1413	ACCEPTED	0.915955713303	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	141400	1414	ACCEPTED	0.924322334887	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	141500	1415	ACCEPTED	0.818379582506	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	141600	1416	ACCEPTED	0.930722331435	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	141700	1417	ACCEPTED	0.790257658355	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	141800	1418	ACCEPTED	0.86658014048	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	141900	1419	ACCEPTED	0.878142915796	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	142000	1420	ACCEPTED	0.973085166715	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	142100	1421	ACCEPTED	0.980893032791	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	142200	1422	ACCEPTED	0.929165744888	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	142300	1423	ACCEPTED	0.871705979594	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	142400	1424	ACCEPTED	0.940920158191	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	142500	1425	ACCEPTED	0.840421708831	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	142600	1426	ACCEPTED	0.891911984767	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	142700	1427	ACCEPTED	0.896803432379	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	142800	1428	ACCEPTED	0.978611515861	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	142900	1429	ACCEPTED	0.895184219737	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	143000	1430	ACCEPTED	0.983565209267	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	143100	1431	ACCEPTED	0.936525246806	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	143200	1432	ACCEPTED	0.978184332151	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	143300	1433	ACCEPTED	0.986413727994	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	143400	1434	ACCEPTED	0.862950674804	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	143500	1435	ACCEPTED	0.856965587334	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	143600	1436	ACCEPTED	0.972849294279	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	143700	1437	ACCEPTED	0.980998069798	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	143800	1438	ACCEPTED	0.936978688017	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	143900	1439	ACCEPTED	0.892492854962	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	144000	1440	ACCEPTED	0.979945344458	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	144100	1441	ACCEPTED	0.979954707231	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	144200	1442	ACCEPTED	0.805170014133	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	144300	1443	ACCEPTED	0.723355686718	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	144400	1444	ACCEPTED	0.793335906329	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	144500	1445	ACCEPTED	0.974658118834	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	144600	1446	ACCEPTED	0.97885337205	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	144700	1447	ACCEPTED	0.746708483847	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	144800	1448	ACCEPTED	0.8264651313	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	144900	1449	ACCEPTED	0.894762470455	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	145000	1450	ACCEPTED	0.985993659849	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	145100	1451	ACCEPTED	0.981174498521	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	145200	1452	ACCEPTED	0.985949711214	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	145300	1453	ACCEPTED	0.979724890443	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	145400	1454	ACCEPTED	0.930761292459	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	145500	1455	ACCEPTED	0.982447945095	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	145600	1456	ACCEPTED	0.926019863189	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	145700	1457	ACCEPTED	0.987016077888	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	145800	1458	ACCEPTED	0.982660664601	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	145900	1459	ACCEPTED	0.982409111798	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	146000	1460	ACCEPTED	0.847733132925	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	146100	1461	ACCEPTED	0.940734520385	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	146200	1462	ACCEPTED	0.889854365105	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	146300	1463	ACCEPTED	0.89260802792	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	146400	1464	ACCEPTED	0.981950982845	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	146500	1465	ACCEPTED	0.891822244617	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	146600	1466	ACCEPTED	0.796445791154	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	146700	1467	ACCEPTED	0.893316702595	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	146800	1468	ACCEPTED	0.924986277877	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	146900	1469	ACCEPTED	0.891821348171	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	147000	1470	ACCEPTED	0.8930199808	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	147100	1471	ACCEPTED	0.980641542007	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	147200	1472	ACCEPTED	0.980382355636	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	147300	1473	ACCEPTED	0.979970112543	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	147400	1474	ACCEPTED	0.983257393632	0	0	0	0	0	topology_valid_with_warnings	78
+1	07	147500	1475	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	147600	1476	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	79
+1	07	147700	1477	ACCEPTED	0.869505773621	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	147800	1478	ACCEPTED	0.982087126964	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	147900	1479	ACCEPTED	0.976625302385	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	148000	1480	ACCEPTED	0.935027517816	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	148100	1481	ACCEPTED	0.979037310241	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	148200	1482	ACCEPTED	0.93378374029	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	148300	1483	ACCEPTED	0.978802470368	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	148400	1484	ACCEPTED	0.982403099932	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	148500	1485	ACCEPTED	0.983054985614	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	148600	1486	ACCEPTED	0.66273852868	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	148700	1487	ACCEPTED	0.765113174639	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	148800	1488	ACCEPTED	0.98729168527	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	148900	1489	ACCEPTED	0.988177473618	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	149000	1490	ACCEPTED	0.756090170357	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	149100	1491	ACCEPTED	0.868431173748	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	149200	1492	ACCEPTED	0.834444259463	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	149300	1493	ACCEPTED	0.813288271546	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	149400	1494	ACCEPTED	0.979967324339	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	149500	1495	ACCEPTED	0.894867846471	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	149600	1496	ACCEPTED	0.990239681361	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	149700	1497	ACCEPTED	0.984159273486	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	149800	1498	ACCEPTED	0.895051617565	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	149900	1499	ACCEPTED	0.946359969784	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	150000	1500	ACCEPTED	0.783345361662	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	150100	1501	ACCEPTED	0.823340372373	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	150200	1502	ACCEPTED	0.972498709115	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	150300	1503	ACCEPTED	0.970767435109	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	150400	1504	ACCEPTED	0.884656859006	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	150500	1505	ACCEPTED	0.93423532372	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	150600	1506	ACCEPTED	0.932824588254	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	150700	1507	ACCEPTED	0.981639672375	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	150800	1508	ACCEPTED	0.98243344285	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	150900	1509	ACCEPTED	0.978828097001	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	151000	1510	ACCEPTED	0.848399012124	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	151100	1511	ACCEPTED	0.928936257009	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	151200	1512	ACCEPTED	0.984594172776	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	151300	1513	ACCEPTED	0.979131072933	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	151400	1514	ACCEPTED	0.988594226769	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	151500	1515	ACCEPTED	0.983930875264	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	151600	1516	ACCEPTED	0.821853451528	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	151700	1517	ACCEPTED	0.830471746144	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	151800	1518	ACCEPTED	0.894471034367	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	151900	1519	ACCEPTED	0.894394298462	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	152000	1520	ACCEPTED	0.724367135729	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	152100	1521	ACCEPTED	0.834905379809	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	152200	1522	ACCEPTED	0.983624832851	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	152300	1523	ACCEPTED	0.826365185773	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	152400	1524	ACCEPTED	0.976953695281	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	152500	1525	ACCEPTED	0.967471154747	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	152600	1526	ACCEPTED	0.822495295842	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	152700	1527	ACCEPTED	0.894505218184	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	152800	1528	ACCEPTED	0.809196437413	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	152900	1529	ACCEPTED	0.879524846219	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	153000	1530	ACCEPTED	0.672780122418	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	153100	1531	ACCEPTED	0.784059885934	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	153200	1532	ACCEPTED	0.936406157263	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	153300	1533	ACCEPTED	0.990023787517	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	153400	1534	ACCEPTED	0.936225840642	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	153500	1535	ACCEPTED	0.911917356495	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	153600	1536	ACCEPTED	0.906432357097	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	153700	1537	ACCEPTED	0.896348245782	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	153800	1538	ACCEPTED	0.855006194422	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	153900	1539	ACCEPTED	0.85401134817	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	154000	1540	ACCEPTED	0.885707833012	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	154100	1541	ACCEPTED	0.980216358432	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	154200	1542	ACCEPTED	0.987236074757	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	154300	1543	ACCEPTED	0.93403979001	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	154400	1544	ACCEPTED	0.856449927449	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	154500	1545	ACCEPTED	0.987776445309	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	154600	1546	ACCEPTED	0.982641712871	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	154700	1547	ACCEPTED	0.989105186479	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	154800	1548	ACCEPTED	0.879745137417	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	154900	1549	ACCEPTED	0.977182137076	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	155000	1550	ACCEPTED	0.889741423035	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	155100	1551	ACCEPTED	0.87959175318	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	155200	1552	ACCEPTED	0.971354714746	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	155300	1553	ACCEPTED	0.938773489667	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	155400	1554	ACCEPTED	0.93344183649	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	155500	1555	ACCEPTED	0.987398897643	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	155600	1556	ACCEPTED	0.891741601022	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	155700	1557	ACCEPTED	0.978441504472	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	155800	1558	ACCEPTED	0.983764096146	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	155900	1559	ACCEPTED	0.982298087194	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	156000	1560	ACCEPTED	0.886880407123	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	156100	1561	ACCEPTED	0.884220427684	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	156200	1562	ACCEPTED	0.936334618447	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	156300	1563	ACCEPTED	0.988119250795	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	156400	1564	ACCEPTED	0.986014772623	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	156500	1565	ACCEPTED	0.895435208922	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	156600	1566	ACCEPTED	0.924619025095	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	156700	1567	ACCEPTED	0.976207267525	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	156800	1568	ACCEPTED	0.985956550914	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	156900	1569	ACCEPTED	0.978155851304	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	157000	1570	ACCEPTED	0.97338085073	0	0	0	0	0	topology_valid_with_warnings	79
+1	07	157100	1571	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	157200	1572	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	157300	1573	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	157400	1574	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	157500	1575	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	80
+1	07	157600	1576	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	157700	1577	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	157800	1578	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	157900	1579	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	81
+1	07	158000	1580	ACCEPTED	0.936911267413	0	0	0	0	0	topology_valid_with_warnings	81
+1	07	158100	1581	ACCEPTED	0.98860204555	0	0	0	0	0	topology_valid_with_warnings	81
+1	07	158200	1582	ACCEPTED	0.98709554654	0	0	0	0	0	topology_valid_with_warnings	81
+1	07	158300	1583	ACCEPTED	0.846377421025	0	0	0	0	0	topology_valid_with_warnings	81
+1	07	158400	1584	ACCEPTED	0.978063621894	0	0	0	0	0	topology_valid_with_warnings	81
+1	07	158500	1585	ACCEPTED	0.976558487026	0	0	0	0	0	topology_valid_with_warnings	81
+1	07	158600	1586	ACCEPTED	0.932124371809	0	0	0	0	0	topology_valid_with_warnings	81
+1	07	158700	1587	ACCEPTED	0.972712079717	0	0	0	0	0	topology_valid_with_warnings	81
+1	07	158800	1588	ACCEPTED	0.867380660974	0	0	0	0	0	topology_valid_with_warnings	81
+1	07	158900	1589	ACCEPTED	0.973377377212	0	0	0	0	0	topology_valid_with_warnings	81
+1	07	159000	1590	ACCEPTED	0.981415785032	0	0	0	0	0	topology_valid_with_warnings	81
+1	07	159100	1591	ACCEPTED	0.986542931931	0	0	0	0	0	topology_valid_with_warnings	81
+1	07	159200	1592	ACCEPTED	0.869676007975	0	0	0	0	0	topology_valid_with_warnings	81
+1	07	159300	1593	ACCEPTED	0.984465097763	0	0	0	0	0	topology_valid_with_warnings	81
+1	07	159400	1594	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	159500	1595	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	159600	1596	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	82
+1	07	159700	1597	ACCEPTED	0.70523210724	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	159800	1598	ACCEPTED	0.820520613276	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	159900	1599	ACCEPTED	0.977215358812	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	160000	1600	ACCEPTED	0.924340344606	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	160100	1601	ACCEPTED	0.971593521082	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	160200	1602	ACCEPTED	0.932693610152	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	160300	1603	ACCEPTED	0.922589733408	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	160400	1604	ACCEPTED	0.838688408426	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	160500	1605	ACCEPTED	0.932589233476	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	160600	1606	ACCEPTED	0.888339369186	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	160700	1607	ACCEPTED	0.987676049258	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	160800	1608	ACCEPTED	0.85156127576	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	160900	1609	ACCEPTED	0.982499659834	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	161000	1610	ACCEPTED	0.804789021188	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	161100	1611	ACCEPTED	0.743243918512	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	161200	1612	ACCEPTED	0.874454341579	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	161300	1613	ACCEPTED	0.783920377664	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	161400	1614	ACCEPTED	0.974055384978	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	161500	1615	ACCEPTED	0.986048907693	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	161600	1616	ACCEPTED	0.98092425757	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	161700	1617	ACCEPTED	0.844409523523	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	161800	1618	ACCEPTED	0.850276453475	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	161900	1619	ACCEPTED	0.896731303148	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	162000	1620	ACCEPTED	0.942083955337	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	162100	1621	ACCEPTED	0.973773342101	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	162200	1622	ACCEPTED	0.841056447669	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	162300	1623	ACCEPTED	0.845246779582	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	162400	1624	ACCEPTED	0.829304764634	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	162500	1625	ACCEPTED	0.92364857704	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	162600	1626	ACCEPTED	0.934018766489	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	162700	1627	ACCEPTED	0.842981745798	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	162800	1628	ACCEPTED	0.983823958154	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	162900	1629	ACCEPTED	0.93911210079	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	163000	1630	ACCEPTED	0.986565939828	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	163100	1631	ACCEPTED	0.942834137634	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	163200	1632	ACCEPTED	0.925273633554	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	163300	1633	ACCEPTED	0.983263714315	0	0	0	0	0	topology_valid_with_warnings	82
+1	07	163400	1634	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	163500	1635	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	83
+1	07	163600	1636	ACCEPTED	0.976801532779	0	0	0	0	0	topology_valid_with_warnings	83
+1	07	163700	1637	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	163800	1638	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	163900	1639	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	84
+1	07	164000	1640	ACCEPTED	0.975244079119	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	164100	1641	ACCEPTED	0.984585954664	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	164200	1642	ACCEPTED	0.79127359054	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	164300	1643	ACCEPTED	0.967410656708	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	164400	1644	ACCEPTED	0.984984279463	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	164500	1645	ACCEPTED	0.743356446694	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	164600	1646	ACCEPTED	0.823264640075	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	164700	1647	ACCEPTED	0.97332891346	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	164800	1648	ACCEPTED	0.978595973094	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	164900	1649	ACCEPTED	0.925682492725	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	165000	1650	ACCEPTED	0.930071552178	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	165100	1651	ACCEPTED	0.882885557786	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	165200	1652	ACCEPTED	0.87399944202	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	165300	1653	ACCEPTED	0.793946301918	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	165400	1654	ACCEPTED	0.833212710188	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	165500	1655	ACCEPTED	0.841071138452	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	165600	1656	ACCEPTED	0.695734430368	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	165700	1657	ACCEPTED	0.725534518319	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	165800	1658	ACCEPTED	0.844273780199	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	165900	1659	ACCEPTED	0.987242773916	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	166000	1660	ACCEPTED	0.992011807668	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	166100	1661	ACCEPTED	0.903542804443	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	166200	1662	ACCEPTED	0.987188208343	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	166300	1663	ACCEPTED	0.841523145658	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	166400	1664	ACCEPTED	0.705650175434	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	166500	1665	ACCEPTED	0.975441379951	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	166600	1666	ACCEPTED	0.689101602934	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	166700	1667	ACCEPTED	0.940494404254	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	166800	1668	ACCEPTED	0.99320363754	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	166900	1669	ACCEPTED	0.985583233668	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	167000	1670	ACCEPTED	0.859659685666	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	167100	1671	ACCEPTED	0.897383703662	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	167200	1672	ACCEPTED	0.933542261484	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	167300	1673	ACCEPTED	0.7943986719	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	167400	1674	ACCEPTED	0.897677585136	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	167500	1675	ACCEPTED	0.985384750428	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	167600	1676	ACCEPTED	0.985380161605	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	167700	1677	ACCEPTED	0.885169009057	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	167800	1678	ACCEPTED	0.928391331641	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	167900	1679	ACCEPTED	0.895146366778	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	168000	1680	ACCEPTED	0.932517911735	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	168100	1681	ACCEPTED	0.851759661032	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	168200	1682	ACCEPTED	0.848763552173	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	168300	1683	ACCEPTED	0.927058220756	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	168400	1684	ACCEPTED	0.941478300809	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	168500	1685	ACCEPTED	0.930807188576	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	168600	1686	ACCEPTED	0.983809167981	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	168700	1687	ACCEPTED	0.936698918721	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	168800	1688	ACCEPTED	0.982816741625	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	168900	1689	ACCEPTED	0.966262420451	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	169000	1690	ACCEPTED	0.986427038821	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	169100	1691	ACCEPTED	0.977149108257	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	169200	1692	ACCEPTED	0.895324634324	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	169300	1693	ACCEPTED	0.9298184897	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	169400	1694	ACCEPTED	0.816248244203	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	169500	1695	ACCEPTED	0.753939385506	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	169600	1696	ACCEPTED	0.859484357294	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	169700	1697	ACCEPTED	0.986674276466	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	169800	1698	ACCEPTED	0.97951943106	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	169900	1699	ACCEPTED	0.774804126418	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	170000	1700	ACCEPTED	0.884121351077	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	170100	1701	ACCEPTED	0.83341332909	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	170200	1702	ACCEPTED	0.880659928723	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	170300	1703	ACCEPTED	0.983453896285	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	170400	1704	ACCEPTED	0.978938396774	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	170500	1705	ACCEPTED	0.935273848849	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	170600	1706	ACCEPTED	0.888832964628	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	170700	1707	ACCEPTED	0.92931256065	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	170800	1708	ACCEPTED	0.946827423065	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	170900	1709	ACCEPTED	0.980356686376	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	171000	1710	ACCEPTED	0.931800781133	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	171100	1711	ACCEPTED	0.939999329624	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	171200	1712	ACCEPTED	0.900403512127	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	171300	1713	ACCEPTED	0.900930864942	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	171400	1714	ACCEPTED	0.978761882569	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	171500	1715	ACCEPTED	0.931930731446	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	171600	1716	ACCEPTED	0.931960528696	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	171700	1717	ACCEPTED	0.816180373546	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	171800	1718	ACCEPTED	0.922491809087	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	171900	1719	ACCEPTED	0.92458508665	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	172000	1720	ACCEPTED	0.916041235116	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	172100	1721	ACCEPTED	0.925440143974	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	172200	1722	ACCEPTED	0.929323998749	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	172300	1723	ACCEPTED	0.851867753133	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	172400	1724	ACCEPTED	0.883614263828	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	172500	1725	ACCEPTED	0.974129814485	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	172600	1726	ACCEPTED	0.870585567831	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	172700	1727	ACCEPTED	0.870452040373	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	172800	1728	ACCEPTED	0.82676581777	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	172900	1729	ACCEPTED	0.986994340313	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	173000	1730	ACCEPTED	0.825224401789	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	173100	1731	ACCEPTED	0.968623328158	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	173200	1732	ACCEPTED	0.974214048265	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	173300	1733	ACCEPTED	0.791459425554	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	173400	1734	ACCEPTED	0.708308410094	0	0	0	0	0	topology_valid_with_warnings	84
+1	07	173500	1735	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	173600	1736	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	173700	1737	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	173800	1738	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	173900	1739	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	174000	1740	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	85
+1	07	174100	1741	ACCEPTED	0.974750585474	0	0	0	0	0	topology_valid_with_warnings	85
+1	07	174200	1742	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	174300	1743	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	174400	1744	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	174500	1745	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	174600	1746	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	174700	1747	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	86
+1	07	174800	1748	ACCEPTED	0.969317230593	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	174900	1749	ACCEPTED	0.988559667285	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	175000	1750	ACCEPTED	0.927412217094	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	175100	1751	ACCEPTED	0.978563137816	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	175200	1752	ACCEPTED	0.984426679696	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	175300	1753	ACCEPTED	0.919525095252	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	175400	1754	ACCEPTED	0.892062965395	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	175500	1755	ACCEPTED	0.885725918717	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	175600	1756	ACCEPTED	0.677223342156	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	175700	1757	ACCEPTED	0.972665903604	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	175800	1758	ACCEPTED	0.778508396343	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	175900	1759	ACCEPTED	0.764740894492	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	176000	1760	ACCEPTED	0.9720658683	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	176100	1761	ACCEPTED	0.8176702715	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	176200	1762	ACCEPTED	0.931788105066	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	176300	1763	ACCEPTED	0.844561701463	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	176400	1764	ACCEPTED	0.927806830037	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	176500	1765	ACCEPTED	0.920543661726	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	176600	1766	ACCEPTED	0.893820786331	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	176700	1767	ACCEPTED	0.893206872877	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	176800	1768	ACCEPTED	0.979556964154	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	176900	1769	ACCEPTED	0.982792765893	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	177000	1770	ACCEPTED	0.938534693	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	177100	1771	ACCEPTED	0.986644878303	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	177200	1772	ACCEPTED	0.934961593335	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	177300	1773	ACCEPTED	0.877423329951	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	177400	1774	ACCEPTED	0.849074331304	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	177500	1775	ACCEPTED	0.847420773713	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	177600	1776	ACCEPTED	0.835683760152	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	177700	1777	ACCEPTED	0.922277337999	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	177800	1778	ACCEPTED	0.822341964087	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	177900	1779	ACCEPTED	0.824628728456	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	178000	1780	ACCEPTED	0.743623551656	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	178100	1781	ACCEPTED	0.98337464876	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	178200	1782	ACCEPTED	0.966357146655	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	178300	1783	ACCEPTED	0.815757020403	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	178400	1784	ACCEPTED	0.869248960236	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	178500	1785	ACCEPTED	0.881475220969	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	178600	1786	ACCEPTED	0.876631973342	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	178700	1787	ACCEPTED	0.81948560466	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	178800	1788	ACCEPTED	0.969497342924	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	178900	1789	ACCEPTED	0.917423054944	0	0	0	0	0	topology_valid_with_warnings	86
+1	07	179000	1790	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	179100	1791	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	179200	1792	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	87
+1	07	179300	1793	ACCEPTED	0.832242317905	0	0	0	0	0	topology_valid_with_warnings	87
+1	07	179400	1794	ACCEPTED	0.877111209275	0	0	0	0	0	topology_valid_with_warnings	87
+1	07	179500	1795	ACCEPTED	0.778658687808	0	0	0	0	0	topology_valid_with_warnings	87
+1	07	179600	1796	ACCEPTED	0.934103463583	0	0	0	0	0	topology_valid_with_warnings	87
+1	07	179700	1797	ACCEPTED	0.800896902519	0	0	0	0	0	topology_valid_with_warnings	87
+1	07	179800	1798	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	179900	1799	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	88
+1	07	180000	1800	ACCEPTED	0.820327619567	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	180100	1801	ACCEPTED	0.945496216601	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	180200	1802	ACCEPTED	0.880010378129	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	180300	1803	ACCEPTED	0.728685301473	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	180400	1804	ACCEPTED	0.769694012679	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	180500	1805	ACCEPTED	0.760563380986	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	180600	1806	ACCEPTED	0.822071562327	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	180700	1807	ACCEPTED	0.805556799621	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	180800	1808	ACCEPTED	0.98348013518	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	180900	1809	ACCEPTED	0.8146640326	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	181000	1810	ACCEPTED	0.762835700325	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	181100	1811	ACCEPTED	0.801300577306	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	181200	1812	ACCEPTED	0.89050339011	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	181300	1813	ACCEPTED	0.794470581901	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	181400	1814	ACCEPTED	0.737378042326	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	181500	1815	ACCEPTED	0.939148159529	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	181600	1816	ACCEPTED	0.794569202401	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	181700	1817	ACCEPTED	0.637202404391	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	181800	1818	ACCEPTED	0.881168573329	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	181900	1819	ACCEPTED	0.841994605235	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	182000	1820	ACCEPTED	0.978536469253	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	182100	1821	ACCEPTED	0.937513168276	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	182200	1822	ACCEPTED	0.865827655622	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	182300	1823	ACCEPTED	0.837941185569	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	182400	1824	ACCEPTED	0.931935953112	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	182500	1825	ACCEPTED	0.809605144516	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	182600	1826	ACCEPTED	0.862129784922	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	182700	1827	ACCEPTED	0.850666937912	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	182800	1828	ACCEPTED	0.979074872951	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	182900	1829	ACCEPTED	0.8427875684	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	183000	1830	ACCEPTED	0.598812915861	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	183100	1831	ACCEPTED	0.719336751849	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	183200	1832	ACCEPTED	0.656232897493	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	183300	1833	ACCEPTED	0.859735158861	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	183400	1834	ACCEPTED	0.782325138683	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	183500	1835	ACCEPTED	0.933882977514	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	183600	1836	ACCEPTED	0.977204776499	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	183700	1837	ACCEPTED	0.98434935303	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	183800	1838	ACCEPTED	0.97537266259	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	183900	1839	ACCEPTED	0.918203969794	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	184000	1840	ACCEPTED	0.874243609206	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	184100	1841	ACCEPTED	0.828923897417	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	184200	1842	ACCEPTED	0.703834610138	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	184300	1843	ACCEPTED	0.774918188431	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	184400	1844	ACCEPTED	0.655755354266	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	184500	1845	ACCEPTED	0.820738998611	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	184600	1846	ACCEPTED	0.785268143037	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	184700	1847	ACCEPTED	0.763435639347	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	184800	1848	ACCEPTED	0.928847067557	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	184900	1849	ACCEPTED	0.922086804603	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	185000	1850	ACCEPTED	0.722661462439	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	185100	1851	ACCEPTED	0.86248709657	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	185200	1852	ACCEPTED	0.926360116485	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	185300	1853	ACCEPTED	0.82080364566	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	185400	1854	ACCEPTED	0.975159357597	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	185500	1855	ACCEPTED	0.860148298186	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	185600	1856	ACCEPTED	0.699461268167	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	185700	1857	ACCEPTED	0.929749779073	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	185800	1858	ACCEPTED	0.877047099173	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	185900	1859	ACCEPTED	0.940072373073	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	186000	1860	ACCEPTED	0.945440130345	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	186100	1861	ACCEPTED	0.937302835217	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	186200	1862	ACCEPTED	0.816066369802	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	186300	1863	ACCEPTED	0.823048481303	0	0	0	0	0	topology_valid_with_warnings	88
+1	07	186400	1864	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	186500	1865	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	89
+1	07	186600	1866	ACCEPTED	0.821844825118	0	0	0	0	0	topology_valid_with_warnings	89
+1	07	186700	1867	ACCEPTED	0.776260035104	0	0	0	0	0	topology_valid_with_warnings	89
+1	07	186800	1868	ACCEPTED	0.934647204624	0	0	0	0	0	topology_valid_with_warnings	89
+1	07	186900	1869	ACCEPTED	0.936376517642	0	0	0	0	0	topology_valid_with_warnings	89
+1	07	187000	1870	ACCEPTED	0.901537569146	0	0	0	0	0	topology_valid_with_warnings	89
+1	07	187100	1871	ACCEPTED	0.845843837119	0	0	0	0	0	topology_valid_with_warnings	89
+1	07	187200	1872	ACCEPTED	0.679008050134	0	0	0	0	0	topology_valid_with_warnings	89
+1	07	187300	1873	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	187400	1874	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	07	187500	1875	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	90
+1	07	187600	1876	ACCEPTED	0.978462387625	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	187700	1877	ACCEPTED	0.640889084157	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	187800	1878	ACCEPTED	0.74416652762	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	187900	1879	ACCEPTED	0.985775874942	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	188000	1880	ACCEPTED	0.819621175322	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	188100	1881	ACCEPTED	0.930144278992	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	188200	1882	ACCEPTED	0.888934640893	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	188300	1883	ACCEPTED	0.892397436811	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	188400	1884	ACCEPTED	0.880386594861	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	188500	1885	ACCEPTED	0.782766258711	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	188600	1886	ACCEPTED	0.983717177795	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	188700	1887	ACCEPTED	0.705846347394	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	188800	1888	ACCEPTED	0.672329368509	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	188900	1889	ACCEPTED	0.71835561438	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	189000	1890	ACCEPTED	0.875157081016	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	189100	1891	ACCEPTED	0.923733837498	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	189200	1892	ACCEPTED	0.837726271897	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	189300	1893	ACCEPTED	0.986086070876	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	189400	1894	ACCEPTED	0.890268648273	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	189500	1895	ACCEPTED	0.945971589062	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	189600	1896	ACCEPTED	0.935115117386	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	189700	1897	ACCEPTED	0.893498958149	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	189800	1898	ACCEPTED	0.969980321397	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	189900	1899	ACCEPTED	0.830915112355	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	190000	1900	ACCEPTED	0.9000778169	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	190100	1901	ACCEPTED	0.930602400529	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	190200	1902	ACCEPTED	0.92570242499	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	190300	1903	ACCEPTED	0.924950446886	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	190400	1904	ACCEPTED	0.990581824647	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	190500	1905	ACCEPTED	0.98427183177	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	190600	1906	ACCEPTED	0.980223190333	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	190700	1907	ACCEPTED	0.926353615659	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	190800	1908	ACCEPTED	0.981818881001	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	190900	1909	ACCEPTED	0.894932691673	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	191000	1910	ACCEPTED	0.982145057741	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	191100	1911	ACCEPTED	0.920974843322	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	191200	1912	ACCEPTED	0.886910718093	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	191300	1913	ACCEPTED	0.848775822742	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	191400	1914	ACCEPTED	0.969240032413	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	191500	1915	ACCEPTED	0.973775654517	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	191600	1916	ACCEPTED	0.923340633653	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	191700	1917	ACCEPTED	0.977340983656	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	191800	1918	ACCEPTED	0.844463999157	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	191900	1919	ACCEPTED	0.972868013437	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	192000	1920	ACCEPTED	0.977250555697	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	192100	1921	ACCEPTED	0.937561197016	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	192200	1922	ACCEPTED	0.982003652569	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	192300	1923	ACCEPTED	0.972608427664	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	192400	1924	ACCEPTED	0.88556305302	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	192500	1925	ACCEPTED	0.983909753913	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	192600	1926	ACCEPTED	0.895222145516	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	192700	1927	ACCEPTED	0.986383839852	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	192800	1928	ACCEPTED	0.986211585114	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	192900	1929	ACCEPTED	0.976704744885	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	193000	1930	ACCEPTED	0.986853027192	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	193100	1931	ACCEPTED	0.895948422285	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	193200	1932	ACCEPTED	0.851064374858	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	193300	1933	ACCEPTED	0.927266360205	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	193400	1934	ACCEPTED	0.886660178089	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	193500	1935	ACCEPTED	0.981951135156	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	193600	1936	ACCEPTED	0.893567212085	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	193700	1937	ACCEPTED	0.819570674497	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	193800	1938	ACCEPTED	0.979018403132	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	193900	1939	ACCEPTED	0.89016354255	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	194000	1940	ACCEPTED	0.889827487777	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	194100	1941	ACCEPTED	0.985596528489	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	194200	1942	ACCEPTED	0.920842350392	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	194300	1943	ACCEPTED	0.985459454395	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	194400	1944	ACCEPTED	0.98830691733	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	194500	1945	ACCEPTED	0.987297901377	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	194600	1946	ACCEPTED	0.847219124702	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	194700	1947	ACCEPTED	0.981714282504	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	194800	1948	ACCEPTED	0.973013658379	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	194900	1949	ACCEPTED	0.986000495008	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	195000	1950	ACCEPTED	0.983043625325	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	195100	1951	ACCEPTED	0.889042349577	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	195200	1952	ACCEPTED	0.875556767358	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	195300	1953	ACCEPTED	0.791678564776	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	195400	1954	ACCEPTED	0.861208719396	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	195500	1955	ACCEPTED	0.984438807599	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	195600	1956	ACCEPTED	0.774708117398	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	195700	1957	ACCEPTED	0.757964880412	0	0	0	0	0	topology_valid_with_warnings	90
+1	07	195800	1958	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	195900	1959	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	91
+1	07	196000	1960	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	07	196100	1961	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	92
+1	07	196200	1962	ACCEPTED	0.834688952437	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	196300	1963	ACCEPTED	0.979878712134	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	196400	1964	ACCEPTED	0.787168503722	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	196500	1965	ACCEPTED	0.788239440719	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	196600	1966	ACCEPTED	0.933048063111	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	196700	1967	ACCEPTED	0.923864083033	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	196800	1968	ACCEPTED	0.895745861806	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	196900	1969	ACCEPTED	0.773849462048	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	197000	1970	ACCEPTED	0.879056807885	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	197100	1971	ACCEPTED	0.745163592812	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	197200	1972	ACCEPTED	0.833209651914	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	197300	1973	ACCEPTED	0.84779239604	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	197400	1974	ACCEPTED	0.819500963621	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	197500	1975	ACCEPTED	0.982690839995	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	197600	1976	ACCEPTED	0.871116889757	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	197700	1977	ACCEPTED	0.735590642352	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	197800	1978	ACCEPTED	0.926842028355	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	197900	1979	ACCEPTED	0.818120413098	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	198000	1980	ACCEPTED	0.802398504571	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	198100	1981	ACCEPTED	0.928032361477	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	198200	1982	ACCEPTED	0.980245161411	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	198300	1983	ACCEPTED	0.893759532059	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	198400	1984	ACCEPTED	0.888654078874	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	198500	1985	ACCEPTED	0.990221252792	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	198600	1986	ACCEPTED	0.938233934952	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	198700	1987	ACCEPTED	0.983065699829	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	198800	1988	ACCEPTED	0.980491361904	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	198900	1989	ACCEPTED	0.835227349313	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	199000	1990	ACCEPTED	0.841367581656	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	199100	1991	ACCEPTED	0.985813473578	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	199200	1992	ACCEPTED	0.982097454732	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	199300	1993	ACCEPTED	0.822269500282	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	199400	1994	ACCEPTED	0.889287252208	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	199500	1995	ACCEPTED	0.92170950415	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	199600	1996	ACCEPTED	0.973235563854	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	199700	1997	ACCEPTED	0.930862362762	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	199800	1998	ACCEPTED	0.75962010398	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	199900	1999	ACCEPTED	0.787495591831	0	0	0	0	0	topology_valid_with_warnings	92
+1	07	200000	2000	ACCEPTED	0.793490464881	0	0	0	0	0	topology_valid_with_warnings	92

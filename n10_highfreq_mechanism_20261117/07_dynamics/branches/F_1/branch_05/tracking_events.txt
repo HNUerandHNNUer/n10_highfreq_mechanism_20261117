@@ -1,0 +1,2002 @@
+F	branch_id	timestep	physical_time	matching_status	matching_relative_gap	partner_switch	positive_count_increase	positive_count_decrease	negative_count_increase	negative_count_decrease	detection_status	segment_id
+1	05	0	0	START		0	0	0	0	0	topology_valid_with_warnings	0
+1	05	100	1	ACCEPTED	0.844864838901	0	0	0	0	0	topology_valid_with_warnings	0
+1	05	200	2	ACCEPTED	0.851598738863	0	0	0	0	0	topology_valid_with_warnings	0
+1	05	300	3	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	400	4	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	500	5	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	600	6	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	700	7	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	800	8	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	1
+1	05	900	9	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	1000	10	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	2
+1	05	1100	11	ACCEPTED	0.764216195465	0	0	0	0	0	topology_valid_with_warnings	2
+1	05	1200	12	ACCEPTED	0.844126048482	0	0	0	0	0	topology_valid_with_warnings	2
+1	05	1300	13	ACCEPTED	0.837631858343	0	0	0	0	0	topology_valid_with_warnings	2
+1	05	1400	14	ACCEPTED	0.937751459156	0	0	0	0	0	topology_valid_with_warnings	2
+1	05	1500	15	ACCEPTED	0.979424204804	0	0	0	0	0	topology_valid_with_warnings	2
+1	05	1600	16	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	1700	17	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	1800	18	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	3
+1	05	1900	19	ACCEPTED	0.855694328104	0	0	0	0	0	topology_valid_with_warnings	3
+1	05	2000	20	ACCEPTED	0.98012591911	0	0	0	0	0	topology_valid_with_warnings	3
+1	05	2100	21	ACCEPTED	0.840914653619	0	0	0	0	0	topology_valid_with_warnings	3
+1	05	2200	22	ACCEPTED	0.76764531513	0	0	0	0	0	topology_valid_with_warnings	3
+1	05	2300	23	ACCEPTED	0.935989894521	0	0	0	0	0	topology_valid_with_warnings	3
+1	05	2400	24	ACCEPTED	0.943650921685	0	0	0	0	0	topology_valid_with_warnings	3
+1	05	2500	25	ACCEPTED	0.7830144486	0	0	0	0	0	topology_valid_with_warnings	3
+1	05	2600	26	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	2700	27	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	4
+1	05	2800	28	ACCEPTED	0.723683687828	0	0	0	0	0	topology_valid_with_warnings	4
+1	05	2900	29	ACCEPTED	0.981267930911	0	0	0	0	0	topology_valid_with_warnings	4
+1	05	3000	30	ACCEPTED	0.816233999748	0	0	0	0	0	topology_valid_with_warnings	4
+1	05	3100	31	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	3200	32	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	3300	33	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	3400	34	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	3500	35	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	3600	36	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	3700	37	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	3800	38	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	3900	39	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	4000	40	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	5
+1	05	4100	41	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	4200	42	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	4300	43	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	4400	44	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	4500	45	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	4600	46	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	4700	47	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	4800	48	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	6
+1	05	4900	49	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	5000	50	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	7
+1	05	5100	51	ACCEPTED	0.839917952669	0	0	0	0	0	topology_valid_with_warnings	7
+1	05	5200	52	ACCEPTED	0.772641594437	0	0	0	0	0	topology_valid_with_warnings	7
+1	05	5300	53	ACCEPTED	0.891618490719	0	0	0	0	0	topology_valid_with_warnings	7
+1	05	5400	54	ACCEPTED	0.8873812166	0	0	0	0	0	topology_valid_with_warnings	7
+1	05	5500	55	ACCEPTED	0.880879000869	0	0	0	0	0	topology_valid_with_warnings	7
+1	05	5600	56	ACCEPTED	0.833556543122	0	0	0	0	0	topology_valid_with_warnings	7
+1	05	5700	57	ACCEPTED	0.790712509215	0	0	0	0	0	topology_valid_with_warnings	7
+1	05	5800	58	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	5900	59	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	8
+1	05	6000	60	ACCEPTED	0.847009522787	0	0	0	0	0	topology_valid_with_warnings	8
+1	05	6100	61	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	6200	62	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	9
+1	05	6300	63	DISPLACEMENT_EXCEEDS_HALF_SPACING	0.533913776208	0	0	0	0	0	topology_valid_with_warnings	10
+1	05	6400	64	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	6500	65	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	6600	66	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	11
+1	05	6700	67	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	6800	68	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	6900	69	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	7000	70	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	7100	71	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	12
+1	05	7200	72	ACCEPTED	0.895098870569	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	7300	73	ACCEPTED	0.891798743852	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	7400	74	ACCEPTED	0.85575964931	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	7500	75	ACCEPTED	0.896700305129	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	7600	76	ACCEPTED	0.980959779307	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	7700	77	ACCEPTED	0.982196173206	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	7800	78	ACCEPTED	0.979104045994	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	7900	79	ACCEPTED	0.82292229482	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	8000	80	ACCEPTED	0.739629262696	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	8100	81	ACCEPTED	0.978195205226	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	8200	82	ACCEPTED	0.884157170414	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	8300	83	ACCEPTED	0.750755863382	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	8400	84	ACCEPTED	0.891211867569	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	8500	85	ACCEPTED	0.829393051393	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	8600	86	ACCEPTED	0.940101166335	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	8700	87	ACCEPTED	0.934249508664	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	8800	88	ACCEPTED	0.937864001711	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	8900	89	ACCEPTED	0.909479469696	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	9000	90	ACCEPTED	0.883836095723	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	9100	91	ACCEPTED	0.801168024909	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	9200	92	ACCEPTED	0.97146072226	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	9300	93	ACCEPTED	0.933248327788	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	9400	94	ACCEPTED	0.922380346869	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	9500	95	ACCEPTED	0.836730659962	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	9600	96	ACCEPTED	0.681469860724	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	9700	97	ACCEPTED	0.750033483078	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	9800	98	ACCEPTED	0.833157458664	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	9900	99	ACCEPTED	0.685645308021	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	10000	100	ACCEPTED	0.790562688398	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	10100	101	ACCEPTED	0.942464663299	0	0	0	0	0	topology_valid_with_warnings	12
+1	05	10200	102	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	10300	103	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	13
+1	05	10400	104	ACCEPTED	0.893845790325	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	10500	105	ACCEPTED	0.909958634562	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	10600	106	ACCEPTED	0.934368404068	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	10700	107	ACCEPTED	0.927572249853	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	10800	108	ACCEPTED	0.988666963463	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	10900	109	ACCEPTED	0.88710982019	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	11000	110	ACCEPTED	0.889789803419	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	11100	111	ACCEPTED	0.846381236275	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	11200	112	ACCEPTED	0.839163455978	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	11300	113	ACCEPTED	0.845069952782	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	11400	114	ACCEPTED	0.895642256694	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	11500	115	ACCEPTED	0.990028782077	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	11600	116	ACCEPTED	0.740992974307	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	11700	117	ACCEPTED	0.819194875587	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	11800	118	ACCEPTED	0.818765190443	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	11900	119	ACCEPTED	0.898214947316	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	12000	120	ACCEPTED	0.984596773489	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	12100	121	ACCEPTED	0.950569637797	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	12200	122	ACCEPTED	0.863958772009	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	12300	123	ACCEPTED	0.945304494928	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	12400	124	ACCEPTED	0.985249052971	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	12500	125	ACCEPTED	0.948290346759	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	12600	126	ACCEPTED	0.891890206721	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	12700	127	ACCEPTED	0.936272336466	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	12800	128	ACCEPTED	0.978262476962	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	12900	129	ACCEPTED	0.889199159293	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	13000	130	ACCEPTED	0.891103819832	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	13100	131	ACCEPTED	0.979270780664	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	13200	132	ACCEPTED	0.978273156156	0	0	0	0	0	topology_valid_with_warnings	13
+1	05	13300	133	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	13400	134	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	14
+1	05	13500	135	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	13600	136	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	15
+1	05	13700	137	ACCEPTED	0.985977291137	0	0	0	0	0	topology_valid_with_warnings	15
+1	05	13800	138	ACCEPTED	0.940107443977	0	0	0	0	0	topology_valid_with_warnings	15
+1	05	13900	139	ACCEPTED	0.993060353569	0	0	0	0	0	topology_valid_with_warnings	15
+1	05	14000	140	ACCEPTED	0.982291579193	0	0	0	0	0	topology_valid_with_warnings	15
+1	05	14100	141	ACCEPTED	0.938531014201	0	0	0	0	0	topology_valid_with_warnings	15
+1	05	14200	142	ACCEPTED	0.818732778186	0	0	0	0	0	topology_valid_with_warnings	15
+1	05	14300	143	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	14400	144	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	14500	145	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	16
+1	05	14600	146	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	14700	147	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	14800	148	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	17
+1	05	14900	149	ACCEPTED	0.800515869328	0	0	0	0	0	topology_valid_with_warnings	17
+1	05	15000	150	ACCEPTED	0.808590950433	0	0	0	0	0	topology_valid_with_warnings	17
+1	05	15100	151	ACCEPTED	0.807661920598	0	0	0	0	0	topology_valid_with_warnings	17
+1	05	15200	152	ACCEPTED	0.835073208865	0	0	0	0	0	topology_valid_with_warnings	17
+1	05	15300	153	ACCEPTED	0.981995223541	0	0	0	0	0	topology_valid_with_warnings	17
+1	05	15400	154	ACCEPTED	0.777875024958	0	0	0	0	0	topology_valid_with_warnings	17
+1	05	15500	155	ACCEPTED	0.875442740064	0	0	0	0	0	topology_valid_with_warnings	17
+1	05	15600	156	ACCEPTED	0.821348209313	0	0	0	0	0	topology_valid_with_warnings	17
+1	05	15700	157	ACCEPTED	0.925821898077	0	0	0	0	0	topology_valid_with_warnings	17
+1	05	15800	158	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	15900	159	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	18
+1	05	16000	160	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	16100	161	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	16200	162	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	19
+1	05	16300	163	ACCEPTED	0.979772487068	0	0	0	0	0	topology_valid_with_warnings	19
+1	05	16400	164	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	16500	165	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	20
+1	05	16600	166	ACCEPTED	0.944791075764	0	0	0	0	0	topology_valid_with_warnings	20
+1	05	16700	167	ACCEPTED	0.942021689239	0	0	0	0	0	topology_valid_with_warnings	20
+1	05	16800	168	DISPLACEMENT_EXCEEDS_HALF_SPACING	0.745178815015	0	0	0	0	0	topology_valid_with_warnings	21
+1	05	16900	169	ACCEPTED	0.860012505236	0	0	0	0	0	topology_valid_with_warnings	21
+1	05	17000	170	ACCEPTED	0.987764231322	0	0	0	0	0	topology_valid_with_warnings	21
+1	05	17100	171	ACCEPTED	0.847456159279	0	0	0	0	0	topology_valid_with_warnings	21
+1	05	17200	172	DISPLACEMENT_EXCEEDS_HALF_SPACING	0.701326570281	0	0	0	0	0	topology_valid_with_warnings	22
+1	05	17300	173	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	17400	174	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	23
+1	05	17500	175	ACCEPTED	0.936050903783	0	0	0	0	0	topology_valid_with_warnings	23
+1	05	17600	176	ACCEPTED	0.851751814412	0	0	0	0	0	topology_valid_with_warnings	23
+1	05	17700	177	ACCEPTED	0.978437163429	0	0	0	0	0	topology_valid_with_warnings	23
+1	05	17800	178	ACCEPTED	0.893438958041	0	0	0	0	0	topology_valid_with_warnings	23
+1	05	17900	179	ACCEPTED	0.895508634917	0	0	0	0	0	topology_valid_with_warnings	23
+1	05	18000	180	ACCEPTED	0.899127098248	0	0	0	0	0	topology_valid_with_warnings	23
+1	05	18100	181	ACCEPTED	0.984742025897	0	0	0	0	0	topology_valid_with_warnings	23
+1	05	18200	182	ACCEPTED	0.983871314168	0	0	0	0	0	topology_valid_with_warnings	23
+1	05	18300	183	ACCEPTED	0.871702995648	0	0	0	0	0	topology_valid_with_warnings	23
+1	05	18400	184	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	18500	185	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	18600	186	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	18700	187	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	18800	188	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	24
+1	05	18900	189	ACCEPTED	0.689724624491	0	0	0	0	0	topology_valid_with_warnings	24
+1	05	19000	190	ACCEPTED	0.797796657752	0	0	0	0	0	topology_valid_with_warnings	24
+1	05	19100	191	NON_FOUR_STATE		0	2	0	2	0	topology_valid_with_warnings	-1
+1	05	19200	192	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	19300	193	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	19400	194	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	19500	195	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	19600	196	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	19700	197	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	19800	198	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	19900	199	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	25
+1	05	20000	200	ACCEPTED	0.837487211838	0	0	0	0	0	topology_valid_with_warnings	25
+1	05	20100	201	ACCEPTED	0.978857752849	0	0	0	0	0	topology_valid_with_warnings	25
+1	05	20200	202	ACCEPTED	0.983155083633	0	0	0	0	0	topology_valid_with_warnings	25
+1	05	20300	203	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	20400	204	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	26
+1	05	20500	205	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	20600	206	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	27
+1	05	20700	207	ACCEPTED	0.979128319959	0	0	0	0	0	topology_valid_with_warnings	27
+1	05	20800	208	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	20900	209	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	28
+1	05	21000	210	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	21100	211	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	21200	212	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	29
+1	05	21300	213	ACCEPTED	0.755760310955	0	0	0	0	0	topology_valid_with_warnings	29
+1	05	21400	214	ACCEPTED	0.985084785311	0	0	0	0	0	topology_valid_with_warnings	29
+1	05	21500	215	ACCEPTED	0.982886303173	0	0	0	0	0	topology_valid_with_warnings	29
+1	05	21600	216	ACCEPTED	0.984221978972	0	0	0	0	0	topology_valid_with_warnings	29
+1	05	21700	217	ACCEPTED	0.979012028173	0	0	0	0	0	topology_valid_with_warnings	29
+1	05	21800	218	ACCEPTED	0.811385191667	0	0	0	0	0	topology_valid_with_warnings	29
+1	05	21900	219	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	22000	220	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	30
+1	05	22100	221	ACCEPTED	0.928641027109	0	0	0	0	0	topology_valid_with_warnings	30
+1	05	22200	222	ACCEPTED	0.977314878042	0	0	0	0	0	topology_valid_with_warnings	30
+1	05	22300	223	ACCEPTED	0.886997247293	0	0	0	0	0	topology_valid_with_warnings	30
+1	05	22400	224	ACCEPTED	0.891156646218	0	0	0	0	0	topology_valid_with_warnings	30
+1	05	22500	225	ACCEPTED	0.794246438015	0	0	0	0	0	topology_valid_with_warnings	30
+1	05	22600	226	ACCEPTED	0.700647853482	0	0	0	0	0	topology_valid_with_warnings	30
+1	05	22700	227	ACCEPTED	0.742897910389	0	0	0	0	0	topology_valid_with_warnings	30
+1	05	22800	228	ACCEPTED	0.894251896618	0	0	0	0	0	topology_valid_with_warnings	30
+1	05	22900	229	ACCEPTED	0.887678278254	0	0	0	0	0	topology_valid_with_warnings	30
+1	05	23000	230	ACCEPTED	0.929830388034	0	0	0	0	0	topology_valid_with_warnings	30
+1	05	23100	231	ACCEPTED	0.827073813212	0	0	0	0	0	topology_valid_with_warnings	30
+1	05	23200	232	ACCEPTED	0.979718188106	0	0	0	0	0	topology_valid_with_warnings	30
+1	05	23300	233	ACCEPTED	0.924788412331	0	0	0	0	0	topology_valid_with_warnings	30
+1	05	23400	234	ACCEPTED	0.821514829409	0	0	0	0	0	topology_valid_with_warnings	30
+1	05	23500	235	ACCEPTED	0.809994057565	0	0	0	0	0	topology_valid_with_warnings	30
+1	05	23600	236	ACCEPTED	0.975413755598	0	0	0	0	0	topology_valid_with_warnings	30
+1	05	23700	237	ACCEPTED	0.874180097242	0	0	0	0	0	topology_valid_with_warnings	30
+1	05	23800	238	ACCEPTED	0.812916725995	0	0	0	0	0	topology_valid_with_warnings	30
+1	05	23900	239	ACCEPTED	0.748737534816	0	0	0	0	0	topology_valid_with_warnings	30
+1	05	24000	240	ACCEPTED	0.801878496836	0	0	0	0	0	topology_valid_with_warnings	30
+1	05	24100	241	DISPLACEMENT_EXCEEDS_HALF_SPACING	0.713347015154	0	0	0	0	0	topology_valid_with_warnings	31
+1	05	24200	242	DISPLACEMENT_EXCEEDS_HALF_SPACING	0.563165106578	0	0	0	0	0	topology_valid_with_warnings	32
+1	05	24300	243	ACCEPTED	0.816921330196	0	0	0	0	0	topology_valid_with_warnings	32
+1	05	24400	244	ACCEPTED	0.867366614525	0	0	0	0	0	topology_valid_with_warnings	32
+1	05	24500	245	ACCEPTED	0.701333007884	0	0	0	0	0	topology_valid_with_warnings	32
+1	05	24600	246	ACCEPTED	0.869338219609	0	0	0	0	0	topology_valid_with_warnings	32
+1	05	24700	247	ACCEPTED	0.978195384599	0	0	0	0	0	topology_valid_with_warnings	32
+1	05	24800	248	ACCEPTED	0.762061533999	0	0	0	0	0	topology_valid_with_warnings	32
+1	05	24900	249	ACCEPTED	0.863181373413	0	0	0	0	0	topology_valid_with_warnings	32
+1	05	25000	250	ACCEPTED	0.74331732488	0	0	0	0	0	topology_valid_with_warnings	32
+1	05	25100	251	ACCEPTED	0.845431492331	0	0	0	0	0	topology_valid_with_warnings	32
+1	05	25200	252	ACCEPTED	0.786724649577	0	0	0	0	0	topology_valid_with_warnings	32
+1	05	25300	253	ACCEPTED	0.874441374404	0	0	0	0	0	topology_valid_with_warnings	32
+1	05	25400	254	ACCEPTED	0.98409118032	0	0	0	0	0	topology_valid_with_warnings	32
+1	05	25500	255	ACCEPTED	0.926282961987	0	0	0	0	0	topology_valid_with_warnings	32
+1	05	25600	256	ACCEPTED	0.844517159935	0	0	0	0	0	topology_valid_with_warnings	32
+1	05	25700	257	ACCEPTED	0.935664826114	0	0	0	0	0	topology_valid_with_warnings	32
+1	05	25800	258	ACCEPTED	0.734067956903	0	0	0	0	0	topology_valid_with_warnings	32
+1	05	25900	259	ACCEPTED	0.814677861782	0	0	0	0	0	topology_valid_with_warnings	32
+1	05	26000	260	ACCEPTED	0.866581003923	0	0	0	0	0	topology_valid_with_warnings	32
+1	05	26100	261	ACCEPTED	0.819496971021	0	0	0	0	0	topology_valid_with_warnings	32
+1	05	26200	262	ACCEPTED	0.822885942051	0	0	0	0	0	topology_valid_with_warnings	32
+1	05	26300	263	ACCEPTED	0.921212503977	0	0	0	0	0	topology_valid_with_warnings	32
+1	05	26400	264	ACCEPTED	0.928244895608	0	0	0	0	0	topology_valid_with_warnings	32
+1	05	26500	265	ACCEPTED	0.885895044704	0	0	0	0	0	topology_valid_with_warnings	32
+1	05	26600	266	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	26700	267	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	33
+1	05	26800	268	ACCEPTED	0.810742414445	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	26900	269	ACCEPTED	0.983840864844	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	27000	270	ACCEPTED	0.828219626647	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	27100	271	ACCEPTED	0.857570132276	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	27200	272	ACCEPTED	0.760988304663	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	27300	273	ACCEPTED	0.979782457887	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	27400	274	ACCEPTED	0.994656585585	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	27500	275	ACCEPTED	0.73832665646	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	27600	276	ACCEPTED	0.849175670668	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	27700	277	ACCEPTED	0.820702156818	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	27800	278	ACCEPTED	0.802038082907	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	27900	279	ACCEPTED	0.88260613068	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	28000	280	ACCEPTED	0.804412623921	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	28100	281	ACCEPTED	0.784880013343	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	28200	282	ACCEPTED	0.975628756057	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	28300	283	ACCEPTED	0.888269889949	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	28400	284	ACCEPTED	0.741574729222	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	28500	285	ACCEPTED	0.634710150989	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	28600	286	ACCEPTED	0.856798035777	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	28700	287	ACCEPTED	0.893488156975	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	28800	288	ACCEPTED	0.84438180946	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	28900	289	ACCEPTED	0.980694872228	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	29000	290	ACCEPTED	0.980410123704	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	29100	291	ACCEPTED	0.978253405843	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	29200	292	ACCEPTED	0.978789478634	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	29300	293	ACCEPTED	0.975632090947	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	29400	294	ACCEPTED	0.841011312787	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	29500	295	ACCEPTED	0.944612928975	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	29600	296	ACCEPTED	0.898977977445	0	0	0	0	0	topology_valid_with_warnings	33
+1	05	29700	297	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	29800	298	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	29900	299	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	30000	300	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	30100	301	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	30200	302	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	34
+1	05	30300	303	ACCEPTED	0.838674546708	0	0	0	0	0	topology_valid_with_warnings	34
+1	05	30400	304	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	30500	305	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	30600	306	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	30700	307	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	30800	308	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	30900	309	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	35
+1	05	31000	310	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	31100	311	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	31200	312	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	31300	313	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	31400	314	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	31500	315	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	31600	316	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	36
+1	05	31700	317	ACCEPTED	0.891524544602	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	31800	318	ACCEPTED	0.940494908507	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	31900	319	ACCEPTED	0.906848763878	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	32000	320	ACCEPTED	0.939911404344	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	32100	321	ACCEPTED	0.867013115854	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	32200	322	ACCEPTED	0.714627514642	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	32300	323	ACCEPTED	0.722568302716	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	32400	324	ACCEPTED	0.985844498524	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	32500	325	ACCEPTED	0.814721531206	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	32600	326	ACCEPTED	0.809586666405	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	32700	327	ACCEPTED	0.986825445613	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	32800	328	ACCEPTED	0.850615142612	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	32900	329	ACCEPTED	0.820052982001	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	33000	330	ACCEPTED	0.979627405677	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	33100	331	ACCEPTED	0.913802055775	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	33200	332	ACCEPTED	0.920381396877	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	33300	333	ACCEPTED	0.980355436112	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	33400	334	ACCEPTED	0.940338651611	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	33500	335	ACCEPTED	0.882298766848	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	33600	336	ACCEPTED	0.93095080916	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	33700	337	ACCEPTED	0.981483287893	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	33800	338	ACCEPTED	0.936720710605	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	33900	339	ACCEPTED	0.940626078667	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	34000	340	ACCEPTED	0.852159427656	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	34100	341	ACCEPTED	0.773628708356	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	34200	342	ACCEPTED	0.936270240309	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	34300	343	ACCEPTED	0.930027736861	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	34400	344	ACCEPTED	0.987194819857	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	34500	345	ACCEPTED	0.908379038205	0	0	0	0	0	topology_valid_with_warnings	36
+1	05	34600	346	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	34700	347	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	37
+1	05	34800	348	ACCEPTED	0.979610364928	0	0	0	0	0	topology_valid_with_warnings	37
+1	05	34900	349	ACCEPTED	0.980336693033	0	0	0	0	0	topology_valid_with_warnings	37
+1	05	35000	350	ACCEPTED	0.93452891519	0	0	0	0	0	topology_valid_with_warnings	37
+1	05	35100	351	ACCEPTED	0.974729402253	0	0	0	0	0	topology_valid_with_warnings	37
+1	05	35200	352	ACCEPTED	0.85814673924	0	0	0	0	0	topology_valid_with_warnings	37
+1	05	35300	353	ACCEPTED	0.981239756011	0	0	0	0	0	topology_valid_with_warnings	37
+1	05	35400	354	ACCEPTED	0.822477936469	0	0	0	0	0	topology_valid_with_warnings	37
+1	05	35500	355	ACCEPTED	0.855809544566	0	0	0	0	0	topology_valid_with_warnings	37
+1	05	35600	356	ACCEPTED	0.982138615423	0	0	0	0	0	topology_valid_with_warnings	37
+1	05	35700	357	ACCEPTED	0.981623064316	0	0	0	0	0	topology_valid_with_warnings	37
+1	05	35800	358	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	35900	359	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	38
+1	05	36000	360	ACCEPTED	0.978833739703	0	0	0	0	0	topology_valid_with_warnings	38
+1	05	36100	361	ACCEPTED	0.985162442263	0	0	0	0	0	topology_valid_with_warnings	38
+1	05	36200	362	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	36300	363	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	39
+1	05	36400	364	ACCEPTED	0.989534385175	0	0	0	0	0	topology_valid_with_warnings	39
+1	05	36500	365	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	36600	366	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	36700	367	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	40
+1	05	36800	368	ACCEPTED	0.940071354758	0	0	0	0	0	topology_valid_with_warnings	40
+1	05	36900	369	ACCEPTED	0.894516381336	0	0	0	0	0	topology_valid_with_warnings	40
+1	05	37000	370	ACCEPTED	0.771880314592	0	0	0	0	0	topology_valid_with_warnings	40
+1	05	37100	371	ACCEPTED	0.88462505396	0	0	0	0	0	topology_valid_with_warnings	40
+1	05	37200	372	ACCEPTED	0.974037135808	0	0	0	0	0	topology_valid_with_warnings	40
+1	05	37300	373	ACCEPTED	0.888611738431	0	0	0	0	0	topology_valid_with_warnings	40
+1	05	37400	374	ACCEPTED	0.979438047833	0	0	0	0	0	topology_valid_with_warnings	40
+1	05	37500	375	ACCEPTED	0.988751893378	0	0	0	0	0	topology_valid_with_warnings	40
+1	05	37600	376	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	37700	377	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	37800	378	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	41
+1	05	37900	379	ACCEPTED	0.812982470183	0	0	0	0	0	topology_valid_with_warnings	41
+1	05	38000	380	ACCEPTED	0.821233112078	0	0	0	0	0	topology_valid_with_warnings	41
+1	05	38100	381	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	38200	382	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	38300	383	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	38400	384	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	38500	385	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	38600	386	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	38700	387	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	38800	388	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	38900	389	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	39000	390	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	39100	391	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	39200	392	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	39300	393	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	42
+1	05	39400	394	ACCEPTED	0.913200484162	0	0	0	0	0	topology_valid_with_warnings	42
+1	05	39500	395	ACCEPTED	0.805090033883	0	0	0	0	0	topology_valid_with_warnings	42
+1	05	39600	396	ACCEPTED	0.824174072412	0	0	0	0	0	topology_valid_with_warnings	42
+1	05	39700	397	ACCEPTED	0.833771226213	0	0	0	0	0	topology_valid_with_warnings	42
+1	05	39800	398	ACCEPTED	0.877980459979	0	0	0	0	0	topology_valid_with_warnings	42
+1	05	39900	399	ACCEPTED	0.830712600997	0	0	0	0	0	topology_valid_with_warnings	42
+1	05	40000	400	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	40100	401	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	40200	402	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	43
+1	05	40300	403	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	40400	404	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	40500	405	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	44
+1	05	40600	406	ACCEPTED	0.851098045238	0	0	0	0	0	topology_valid_with_warnings	44
+1	05	40700	407	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	40800	408	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	40900	409	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	41000	410	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	41100	411	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	41200	412	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	41300	413	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	41400	414	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	41500	415	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	41600	416	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	41700	417	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	41800	418	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	45
+1	05	41900	419	ACCEPTED	0.872978190033	0	0	0	0	0	topology_valid_with_warnings	45
+1	05	42000	420	ACCEPTED	0.982408009278	0	0	0	0	0	topology_valid_with_warnings	45
+1	05	42100	421	ACCEPTED	0.989745940339	0	0	0	0	0	topology_valid_with_warnings	45
+1	05	42200	422	ACCEPTED	0.881394239838	0	0	0	0	0	topology_valid_with_warnings	45
+1	05	42300	423	ACCEPTED	0.933147126292	0	0	0	0	0	topology_valid_with_warnings	45
+1	05	42400	424	ACCEPTED	0.978105194868	0	0	0	0	0	topology_valid_with_warnings	45
+1	05	42500	425	ACCEPTED	0.827622629833	0	0	0	0	0	topology_valid_with_warnings	45
+1	05	42600	426	ACCEPTED	0.681252913063	0	0	0	0	0	topology_valid_with_warnings	45
+1	05	42700	427	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	42800	428	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	46
+1	05	42900	429	NON_FOUR_STATE		0	2	0	2	0	topology_valid_with_warnings	-1
+1	05	43000	430	NON_FOUR_STATE		0	0	2	0	2	topology_valid_with_warnings	47
+1	05	43100	431	ACCEPTED	0.931004762043	0	0	0	0	0	topology_valid_with_warnings	47
+1	05	43200	432	ACCEPTED	0.975543288592	0	0	0	0	0	topology_valid_with_warnings	47
+1	05	43300	433	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	43400	434	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	43500	435	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	43600	436	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	43700	437	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	43800	438	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	43900	439	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	44000	440	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	48
+1	05	44100	441	ACCEPTED	0.811339936225	0	0	0	0	0	topology_valid_with_warnings	48
+1	05	44200	442	ACCEPTED	0.66455669739	0	0	0	0	0	topology_valid_with_warnings	48
+1	05	44300	443	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	44400	444	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	49
+1	05	44500	445	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	44600	446	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	44700	447	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	50
+1	05	44800	448	ACCEPTED	0.841446534934	0	0	0	0	0	topology_valid_with_warnings	50
+1	05	44900	449	ACCEPTED	0.993042664817	0	0	0	0	0	topology_valid_with_warnings	50
+1	05	45000	450	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	45100	451	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	45200	452	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	45300	453	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	45400	454	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	45500	455	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	45600	456	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	45700	457	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	45800	458	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	45900	459	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	46000	460	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	51
+1	05	46100	461	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	46200	462	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	52
+1	05	46300	463	ACCEPTED	0.75746498193	0	0	0	0	0	topology_valid_with_warnings	52
+1	05	46400	464	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	46500	465	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	53
+1	05	46600	466	ACCEPTED	0.933917336885	0	0	0	0	0	topology_valid_with_warnings	53
+1	05	46700	467	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	46800	468	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	54
+1	05	46900	469	ACCEPTED	0.884972017124	0	0	0	0	0	topology_valid_with_warnings	54
+1	05	47000	470	ACCEPTED	0.867240391119	0	0	0	0	0	topology_valid_with_warnings	54
+1	05	47100	471	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	47200	472	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	55
+1	05	47300	473	ACCEPTED	0.837715080859	0	0	0	0	0	topology_valid_with_warnings	55
+1	05	47400	474	ACCEPTED	0.800227669914	0	0	0	0	0	topology_valid_with_warnings	55
+1	05	47500	475	ACCEPTED	0.983491897637	0	0	0	0	0	topology_valid_with_warnings	55
+1	05	47600	476	ACCEPTED	0.986077954754	0	0	0	0	0	topology_valid_with_warnings	55
+1	05	47700	477	ACCEPTED	0.881929780251	0	0	0	0	0	topology_valid_with_warnings	55
+1	05	47800	478	ACCEPTED	0.924415417809	0	0	0	0	0	topology_valid_with_warnings	55
+1	05	47900	479	ACCEPTED	0.890109853622	0	0	0	0	0	topology_valid_with_warnings	55
+1	05	48000	480	ACCEPTED	0.809503548632	0	0	0	0	0	topology_valid_with_warnings	55
+1	05	48100	481	ACCEPTED	0.974929349266	0	0	0	0	0	topology_valid_with_warnings	55
+1	05	48200	482	ACCEPTED	0.844876557987	0	0	0	0	0	topology_valid_with_warnings	55
+1	05	48300	483	ACCEPTED	0.927168980309	0	0	0	0	0	topology_valid_with_warnings	55
+1	05	48400	484	ACCEPTED	0.892932685054	0	0	0	0	0	topology_valid_with_warnings	55
+1	05	48500	485	ACCEPTED	0.784714877936	0	0	0	0	0	topology_valid_with_warnings	55
+1	05	48600	486	ACCEPTED	0.820056042733	0	0	0	0	0	topology_valid_with_warnings	55
+1	05	48700	487	ACCEPTED	0.785458628224	0	0	0	0	0	topology_valid_with_warnings	55
+1	05	48800	488	ACCEPTED	0.713183746914	0	0	0	0	0	topology_valid_with_warnings	55
+1	05	48900	489	ACCEPTED	0.830133561767	0	0	0	0	0	topology_valid_with_warnings	55
+1	05	49000	490	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	49100	491	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	49200	492	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	49300	493	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	49400	494	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	49500	495	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	49600	496	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	49700	497	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	49800	498	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	49900	499	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	50000	500	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	50100	501	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	50200	502	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	50300	503	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	50400	504	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	56
+1	05	50500	505	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	50600	506	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	50700	507	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	50800	508	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	50900	509	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	51000	510	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	51100	511	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	51200	512	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	51300	513	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	51400	514	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	51500	515	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	51600	516	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	51700	517	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	51800	518	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	51900	519	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	52000	520	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	52100	521	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	52200	522	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	52300	523	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	52400	524	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	52500	525	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	52600	526	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	52700	527	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	52800	528	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	52900	529	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	53000	530	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	53100	531	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	53200	532	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	53300	533	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	57
+1	05	53400	534	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	53500	535	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	53600	536	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	53700	537	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	53800	538	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	53900	539	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	54000	540	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	54100	541	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	54200	542	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	54300	543	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	54400	544	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	54500	545	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	54600	546	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	54700	547	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	54800	548	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	54900	549	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	58
+1	05	55000	550	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	55100	551	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	55200	552	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	55300	553	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	55400	554	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	55500	555	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	55600	556	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	55700	557	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	59
+1	05	55800	558	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	55900	559	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	56000	560	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	60
+1	05	56100	561	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	56200	562	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	56300	563	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	61
+1	05	56400	564	ACCEPTED	0.930451137354	0	0	0	0	0	topology_valid_with_warnings	61
+1	05	56500	565	ACCEPTED	0.982301750474	0	0	0	0	0	topology_valid_with_warnings	61
+1	05	56600	566	ACCEPTED	0.98507758689	0	0	0	0	0	topology_valid_with_warnings	61
+1	05	56700	567	ACCEPTED	0.88006320846	0	0	0	0	0	topology_valid_with_warnings	61
+1	05	56800	568	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	56900	569	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	62
+1	05	57000	570	ACCEPTED	0.815205354792	0	0	0	0	0	topology_valid_with_warnings	62
+1	05	57100	571	ACCEPTED	0.863193117947	0	0	0	0	0	topology_valid_with_warnings	62
+1	05	57200	572	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	57300	573	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	63
+1	05	57400	574	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	57500	575	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	64
+1	05	57600	576	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	57700	577	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	65
+1	05	57800	578	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	57900	579	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	58000	580	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	66
+1	05	58100	581	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	58200	582	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	67
+1	05	58300	583	ACCEPTED	0.82327265575	0	0	0	0	0	topology_valid_with_warnings	67
+1	05	58400	584	ACCEPTED	0.985693019369	0	0	0	0	0	topology_valid_with_warnings	67
+1	05	58500	585	ACCEPTED	0.923034150217	0	0	0	0	0	topology_valid_with_warnings	67
+1	05	58600	586	ACCEPTED	0.979086075005	0	0	0	0	0	topology_valid_with_warnings	67
+1	05	58700	587	ACCEPTED	0.825428396636	0	0	0	0	0	topology_valid_with_warnings	67
+1	05	58800	588	ACCEPTED	0.821750391258	0	0	0	0	0	topology_valid_with_warnings	67
+1	05	58900	589	ACCEPTED	0.835163159158	0	0	0	0	0	topology_valid_with_warnings	67
+1	05	59000	590	ACCEPTED	0.843296578941	0	0	0	0	0	topology_valid_with_warnings	67
+1	05	59100	591	ACCEPTED	0.702502726941	0	0	0	0	0	topology_valid_with_warnings	67
+1	05	59200	592	ACCEPTED	0.829146852037	0	0	0	0	0	topology_valid_with_warnings	67
+1	05	59300	593	ACCEPTED	0.855828377207	0	0	0	0	0	topology_valid_with_warnings	67
+1	05	59400	594	ACCEPTED	0.982047385871	0	0	0	0	0	topology_valid_with_warnings	67
+1	05	59500	595	ACCEPTED	0.749016996109	0	0	0	0	0	topology_valid_with_warnings	67
+1	05	59600	596	ACCEPTED	0.824431034283	0	0	0	0	0	topology_valid_with_warnings	67
+1	05	59700	597	ACCEPTED	0.876677680961	0	0	0	0	0	topology_valid_with_warnings	67
+1	05	59800	598	ACCEPTED	0.850019695002	0	0	0	0	0	topology_valid_with_warnings	67
+1	05	59900	599	ACCEPTED	0.739176084927	0	0	0	0	0	topology_valid_with_warnings	67
+1	05	60000	600	ACCEPTED	0.90610143693	0	0	0	0	0	topology_valid_with_warnings	67
+1	05	60100	601	ACCEPTED	0.983270472171	0	0	0	0	0	topology_valid_with_warnings	67
+1	05	60200	602	ACCEPTED	0.989910218983	0	0	0	0	0	topology_valid_with_warnings	67
+1	05	60300	603	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	60400	604	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	60500	605	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	60600	606	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	60700	607	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	68
+1	05	60800	608	ACCEPTED	0.817232545259	0	0	0	0	0	topology_valid_with_warnings	68
+1	05	60900	609	ACCEPTED	0.939835740207	0	0	0	0	0	topology_valid_with_warnings	68
+1	05	61000	610	ACCEPTED	0.972442888979	0	0	0	0	0	topology_valid_with_warnings	68
+1	05	61100	611	ACCEPTED	0.810014175711	0	0	0	0	0	topology_valid_with_warnings	68
+1	05	61200	612	ACCEPTED	0.857973238209	0	0	0	0	0	topology_valid_with_warnings	68
+1	05	61300	613	ACCEPTED	0.866360532282	0	0	0	0	0	topology_valid_with_warnings	68
+1	05	61400	614	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	61500	615	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	61600	616	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	61700	617	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	61800	618	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	61900	619	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	62000	620	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	62100	621	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	62200	622	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	62300	623	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	62400	624	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	62500	625	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	62600	626	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	62700	627	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	62800	628	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	62900	629	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	63000	630	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	63100	631	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	63200	632	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	63300	633	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	63400	634	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	63500	635	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	63600	636	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	63700	637	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	63800	638	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	63900	639	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	64000	640	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	64100	641	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	64200	642	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	64300	643	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	64400	644	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	69
+1	05	64500	645	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	64600	646	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	64700	647	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	64800	648	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	64900	649	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	65000	650	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	70
+1	05	65100	651	ACCEPTED	0.816747520156	0	0	0	0	0	topology_valid_with_warnings	70
+1	05	65200	652	ACCEPTED	0.972526326438	0	0	0	0	0	topology_valid_with_warnings	70
+1	05	65300	653	ACCEPTED	0.894615006032	0	0	0	0	0	topology_valid_with_warnings	70
+1	05	65400	654	ACCEPTED	0.986783933238	0	0	0	0	0	topology_valid_with_warnings	70
+1	05	65500	655	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	65600	656	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	65700	657	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	65800	658	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	71
+1	05	65900	659	ACCEPTED	0.989571275627	0	0	0	0	0	topology_valid_with_warnings	71
+1	05	66000	660	ACCEPTED	0.946913260075	0	0	0	0	0	topology_valid_with_warnings	71
+1	05	66100	661	ACCEPTED	0.86721742248	0	0	0	0	0	topology_valid_with_warnings	71
+1	05	66200	662	ACCEPTED	0.791935080733	0	0	0	0	0	topology_valid_with_warnings	71
+1	05	66300	663	ACCEPTED	0.861727614368	0	0	0	0	0	topology_valid_with_warnings	71
+1	05	66400	664	ACCEPTED	0.862423877751	0	0	0	0	0	topology_valid_with_warnings	71
+1	05	66500	665	ACCEPTED	0.829818619731	0	0	0	0	0	topology_valid_with_warnings	71
+1	05	66600	666	ACCEPTED	0.900758769655	0	0	0	0	0	topology_valid_with_warnings	71
+1	05	66700	667	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	66800	668	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	72
+1	05	66900	669	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	67000	670	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	67100	671	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	67200	672	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	67300	673	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	67400	674	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	67500	675	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	67600	676	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	73
+1	05	67700	677	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	67800	678	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	74
+1	05	67900	679	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	68000	680	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	75
+1	05	68100	681	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	68200	682	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	68300	683	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	76
+1	05	68400	684	ACCEPTED	0.8789922912	0	0	0	0	0	topology_valid_with_warnings	76
+1	05	68500	685	ACCEPTED	0.975860520911	0	0	0	0	0	topology_valid_with_warnings	76
+1	05	68600	686	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	68700	687	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	68800	688	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	68900	689	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	69000	690	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	69100	691	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	69200	692	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	69300	693	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	69400	694	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	69500	695	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	69600	696	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	69700	697	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	69800	698	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	69900	699	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	70000	700	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	70100	701	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	70200	702	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	70300	703	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	70400	704	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	70500	705	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	70600	706	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	70700	707	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	70800	708	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	70900	709	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	71000	710	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	71100	711	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	71200	712	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	71300	713	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	71400	714	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	71500	715	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	71600	716	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	71700	717	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	71800	718	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	71900	719	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	72000	720	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	72100	721	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	72200	722	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	72300	723	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	72400	724	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	72500	725	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	72600	726	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	72700	727	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	72800	728	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	72900	729	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	73000	730	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	73100	731	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	73200	732	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	73300	733	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	73400	734	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	73500	735	NON_FOUR_STATE		0	0	2	0	2	topology_valid_with_warnings	77
+1	05	73600	736	NON_FOUR_STATE		0	2	0	2	0	topology_valid_with_warnings	-1
+1	05	73700	737	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	73800	738	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	73900	739	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	74000	740	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	74100	741	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	74200	742	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	74300	743	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	74400	744	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	74500	745	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	78
+1	05	74600	746	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	74700	747	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	74800	748	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	74900	749	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	75000	750	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	75100	751	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	75200	752	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	75300	753	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	75400	754	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	75500	755	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	75600	756	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	75700	757	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	75800	758	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	75900	759	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	76000	760	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	76100	761	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	76200	762	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	76300	763	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	76400	764	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	76500	765	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	76600	766	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	76700	767	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	76800	768	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	76900	769	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	77000	770	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	77100	771	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	77200	772	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	77300	773	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	79
+1	05	77400	774	ACCEPTED	0.942819722812	0	0	0	0	0	topology_valid_with_warnings	79
+1	05	77500	775	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	77600	776	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	77700	777	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	80
+1	05	77800	778	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	77900	779	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	78000	780	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	78100	781	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	78200	782	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	78300	783	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	78400	784	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	78500	785	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	78600	786	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	78700	787	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	78800	788	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	78900	789	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	79000	790	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	79100	791	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	81
+1	05	79200	792	ACCEPTED	0.980476387774	0	0	0	0	0	topology_valid_with_warnings	81
+1	05	79300	793	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	79400	794	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	79500	795	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	79600	796	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	79700	797	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	79800	798	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	79900	799	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	80000	800	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	80100	801	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	80200	802	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	80300	803	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	80400	804	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	80500	805	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	80600	806	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	80700	807	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	80800	808	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	80900	809	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	81000	810	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	82
+1	05	81100	811	ACCEPTED	0.777677306291	0	0	0	0	0	topology_valid_with_warnings	82
+1	05	81200	812	ACCEPTED	0.984902945132	0	0	0	0	0	topology_valid_with_warnings	82
+1	05	81300	813	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	81400	814	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	81500	815	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	83
+1	05	81600	816	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	81700	817	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	84
+1	05	81800	818	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	81900	819	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	82000	820	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	85
+1	05	82100	821	ACCEPTED	0.98288937515	0	0	0	0	0	topology_valid_with_warnings	85
+1	05	82200	822	ACCEPTED	0.937767868544	0	0	0	0	0	topology_valid_with_warnings	85
+1	05	82300	823	ACCEPTED	0.928943167996	0	0	0	0	0	topology_valid_with_warnings	85
+1	05	82400	824	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	82500	825	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	82600	826	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	82700	827	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	82800	828	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	82900	829	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	83000	830	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	83100	831	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	86
+1	05	83200	832	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	83300	833	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	87
+1	05	83400	834	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	83500	835	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	83600	836	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	83700	837	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	83800	838	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	88
+1	05	83900	839	ACCEPTED	0.934691349952	0	0	0	0	0	topology_valid_with_warnings	88
+1	05	84000	840	ACCEPTED	0.937483252506	0	0	0	0	0	topology_valid_with_warnings	88
+1	05	84100	841	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	84200	842	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	84300	843	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	84400	844	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	89
+1	05	84500	845	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	84600	846	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	84700	847	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	84800	848	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	84900	849	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	85000	850	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	85100	851	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	85200	852	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	85300	853	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	85400	854	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	85500	855	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	85600	856	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	85700	857	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	85800	858	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	85900	859	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	90
+1	05	86000	860	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	86100	861	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	86200	862	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	86300	863	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	86400	864	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	86500	865	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	86600	866	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	86700	867	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	91
+1	05	86800	868	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	86900	869	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	92
+1	05	87000	870	ACCEPTED	0.980702001182	0	0	0	0	0	topology_valid_with_warnings	92
+1	05	87100	871	ACCEPTED	0.844608586714	0	0	0	0	0	topology_valid_with_warnings	92
+1	05	87200	872	ACCEPTED	0.98361684462	0	0	0	0	0	topology_valid_with_warnings	92
+1	05	87300	873	ACCEPTED	0.80837869512	0	0	0	0	0	topology_valid_with_warnings	92
+1	05	87400	874	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	87500	875	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	87600	876	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	87700	877	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	87800	878	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	87900	879	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	88000	880	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	88100	881	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	88200	882	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	88300	883	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	93
+1	05	88400	884	ACCEPTED	0.937463710425	0	0	0	0	0	topology_valid_with_warnings	93
+1	05	88500	885	ACCEPTED	0.936273252696	0	0	0	0	0	topology_valid_with_warnings	93
+1	05	88600	886	ACCEPTED	0.858948856408	0	0	0	0	0	topology_valid_with_warnings	93
+1	05	88700	887	ACCEPTED	0.888177740721	0	0	0	0	0	topology_valid_with_warnings	93
+1	05	88800	888	ACCEPTED	0.82979783254	0	0	0	0	0	topology_valid_with_warnings	93
+1	05	88900	889	ACCEPTED	0.983356069075	0	0	0	0	0	topology_valid_with_warnings	93
+1	05	89000	890	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	89100	891	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	89200	892	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	89300	893	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	94
+1	05	89400	894	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	89500	895	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	95
+1	05	89600	896	ACCEPTED	0.833588398216	0	0	0	0	0	topology_valid_with_warnings	95
+1	05	89700	897	ACCEPTED	0.716968291415	0	0	0	0	0	topology_valid_with_warnings	95
+1	05	89800	898	ACCEPTED	0.775467290867	0	0	0	0	0	topology_valid_with_warnings	95
+1	05	89900	899	ACCEPTED	0.822856017778	0	0	0	0	0	topology_valid_with_warnings	95
+1	05	90000	900	ACCEPTED	0.826671266351	0	0	0	0	0	topology_valid_with_warnings	95
+1	05	90100	901	ACCEPTED	0.712559363393	0	0	0	0	0	topology_valid_with_warnings	95
+1	05	90200	902	ACCEPTED	0.980453916931	0	0	0	0	0	topology_valid_with_warnings	95
+1	05	90300	903	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	90400	904	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	90500	905	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	90600	906	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	90700	907	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	96
+1	05	90800	908	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	90900	909	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	97
+1	05	91000	910	ACCEPTED	0.669541547245	0	0	0	0	0	topology_valid_with_warnings	97
+1	05	91100	911	ACCEPTED	0.856452704585	0	0	0	0	0	topology_valid_with_warnings	97
+1	05	91200	912	ACCEPTED	0.738059710374	0	0	0	0	0	topology_valid_with_warnings	97
+1	05	91300	913	ACCEPTED	0.878157616947	0	0	0	0	0	topology_valid_with_warnings	97
+1	05	91400	914	ACCEPTED	0.862306401429	0	0	0	0	0	topology_valid_with_warnings	97
+1	05	91500	915	ACCEPTED	0.980972439558	0	0	0	0	0	topology_valid_with_warnings	97
+1	05	91600	916	ACCEPTED	0.938655505533	0	0	0	0	0	topology_valid_with_warnings	97
+1	05	91700	917	ACCEPTED	0.989903889027	0	0	0	0	0	topology_valid_with_warnings	97
+1	05	91800	918	ACCEPTED	0.937812000838	0	0	0	0	0	topology_valid_with_warnings	97
+1	05	91900	919	ACCEPTED	0.984897712474	0	0	0	0	0	topology_valid_with_warnings	97
+1	05	92000	920	ACCEPTED	0.932139870455	0	0	0	0	0	topology_valid_with_warnings	97
+1	05	92100	921	ACCEPTED	0.981216067417	0	0	0	0	0	topology_valid_with_warnings	97
+1	05	92200	922	ACCEPTED	0.85943199561	0	0	0	0	0	topology_valid_with_warnings	97
+1	05	92300	923	ACCEPTED	0.909421709474	0	0	0	0	0	topology_valid_with_warnings	97
+1	05	92400	924	ACCEPTED	0.941804055057	0	0	0	0	0	topology_valid_with_warnings	97
+1	05	92500	925	ACCEPTED	0.930416014666	0	0	0	0	0	topology_valid_with_warnings	97
+1	05	92600	926	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	92700	927	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	98
+1	05	92800	928	ACCEPTED	0.982730475322	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	92900	929	ACCEPTED	0.984488066902	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	93000	930	ACCEPTED	0.82082584242	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	93100	931	ACCEPTED	0.887721069575	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	93200	932	ACCEPTED	0.742303571671	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	93300	933	ACCEPTED	0.844351760593	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	93400	934	ACCEPTED	0.936245112576	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	93500	935	ACCEPTED	0.987027093556	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	93600	936	ACCEPTED	0.976916654972	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	93700	937	ACCEPTED	0.763950971348	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	93800	938	ACCEPTED	0.907822689593	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	93900	939	ACCEPTED	0.805376700777	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	94000	940	ACCEPTED	0.941911276586	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	94100	941	ACCEPTED	0.935895974358	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	94200	942	ACCEPTED	0.846725132059	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	94300	943	ACCEPTED	0.88885145528	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	94400	944	ACCEPTED	0.938509989347	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	94500	945	ACCEPTED	0.873129228526	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	94600	946	ACCEPTED	0.895910892744	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	94700	947	ACCEPTED	0.852348994493	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	94800	948	ACCEPTED	0.944999076234	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	94900	949	ACCEPTED	0.982947607033	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	95000	950	ACCEPTED	0.98397467862	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	95100	951	ACCEPTED	0.835638350424	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	95200	952	ACCEPTED	0.914481521716	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	95300	953	ACCEPTED	0.850423766899	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	95400	954	ACCEPTED	0.842806328039	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	95500	955	ACCEPTED	0.979466439521	0	0	0	0	0	topology_valid_with_warnings	98
+1	05	95600	956	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	95700	957	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	95800	958	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	99
+1	05	95900	959	ACCEPTED	0.832371612921	0	0	0	0	0	topology_valid_with_warnings	99
+1	05	96000	960	ACCEPTED	0.812014763104	0	0	0	0	0	topology_valid_with_warnings	99
+1	05	96100	961	ACCEPTED	0.845979806413	0	0	0	0	0	topology_valid_with_warnings	99
+1	05	96200	962	ACCEPTED	0.94101147366	0	0	0	0	0	topology_valid_with_warnings	99
+1	05	96300	963	ACCEPTED	0.983808631746	0	0	0	0	0	topology_valid_with_warnings	99
+1	05	96400	964	ACCEPTED	0.941454157598	0	0	0	0	0	topology_valid_with_warnings	99
+1	05	96500	965	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	96600	966	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	96700	967	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	96800	968	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	96900	969	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	97000	970	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	100
+1	05	97100	971	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	97200	972	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	101
+1	05	97300	973	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	97400	974	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	97500	975	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	97600	976	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	97700	977	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	97800	978	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	97900	979	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	102
+1	05	98000	980	ACCEPTED	0.890189640766	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	98100	981	ACCEPTED	0.886806664582	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	98200	982	ACCEPTED	0.98469470407	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	98300	983	ACCEPTED	0.835787294535	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	98400	984	ACCEPTED	0.886366018442	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	98500	985	ACCEPTED	0.937771049371	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	98600	986	ACCEPTED	0.949625908753	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	98700	987	ACCEPTED	0.911225847716	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	98800	988	ACCEPTED	0.893801174804	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	98900	989	ACCEPTED	0.977934000153	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	99000	990	ACCEPTED	0.942390775498	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	99100	991	ACCEPTED	0.795700011736	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	99200	992	ACCEPTED	0.985704515208	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	99300	993	ACCEPTED	0.983026355403	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	99400	994	ACCEPTED	0.878644647477	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	99500	995	ACCEPTED	0.889150417862	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	99600	996	ACCEPTED	0.901734346872	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	99700	997	ACCEPTED	0.877668643307	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	99800	998	ACCEPTED	0.879983012836	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	99900	999	ACCEPTED	0.818658627233	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	100000	1000	ACCEPTED	0.886326586094	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	100100	1001	ACCEPTED	0.847384607011	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	100200	1002	ACCEPTED	0.845319927409	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	100300	1003	ACCEPTED	0.819632384935	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	100400	1004	ACCEPTED	0.887613415898	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	100500	1005	ACCEPTED	0.889255282116	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	100600	1006	ACCEPTED	0.855839442081	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	100700	1007	ACCEPTED	0.843972444883	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	100800	1008	ACCEPTED	0.942924143858	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	100900	1009	ACCEPTED	0.988515994807	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	101000	1010	ACCEPTED	0.983234540911	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	101100	1011	ACCEPTED	0.984084026644	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	101200	1012	ACCEPTED	0.8825019326	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	101300	1013	ACCEPTED	0.930356216072	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	101400	1014	ACCEPTED	0.968080150978	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	101500	1015	ACCEPTED	0.820533114455	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	101600	1016	ACCEPTED	0.890738056958	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	101700	1017	ACCEPTED	0.876552499509	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	101800	1018	ACCEPTED	0.707091723294	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	101900	1019	ACCEPTED	0.923181358665	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	102000	1020	ACCEPTED	0.976785293963	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	102100	1021	ACCEPTED	0.878487532298	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	102200	1022	ACCEPTED	0.922681672114	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	102300	1023	ACCEPTED	0.85404872576	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	102400	1024	ACCEPTED	0.980862090699	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	102500	1025	ACCEPTED	0.87526080676	0	0	0	0	0	topology_valid_with_warnings	102
+1	05	102600	1026	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	102700	1027	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	103
+1	05	102800	1028	ACCEPTED	0.8348554569	0	0	0	0	0	topology_valid_with_warnings	103
+1	05	102900	1029	ACCEPTED	0.777680162937	0	0	0	0	0	topology_valid_with_warnings	103
+1	05	103000	1030	ACCEPTED	0.723042439816	0	0	0	0	0	topology_valid_with_warnings	103
+1	05	103100	1031	ACCEPTED	0.878202898159	0	0	0	0	0	topology_valid_with_warnings	103
+1	05	103200	1032	ACCEPTED	0.712861061776	0	0	0	0	0	topology_valid_with_warnings	103
+1	05	103300	1033	ACCEPTED	0.868389465371	0	0	0	0	0	topology_valid_with_warnings	103
+1	05	103400	1034	ACCEPTED	0.881555349643	0	0	0	0	0	topology_valid_with_warnings	103
+1	05	103500	1035	ACCEPTED	0.929595286428	0	0	0	0	0	topology_valid_with_warnings	103
+1	05	103600	1036	ACCEPTED	0.855222463684	0	0	0	0	0	topology_valid_with_warnings	103
+1	05	103700	1037	ACCEPTED	0.919293292448	0	0	0	0	0	topology_valid_with_warnings	103
+1	05	103800	1038	ACCEPTED	0.748800931368	0	0	0	0	0	topology_valid_with_warnings	103
+1	05	103900	1039	ACCEPTED	0.979440255641	0	0	0	0	0	topology_valid_with_warnings	103
+1	05	104000	1040	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	104100	1041	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	104
+1	05	104200	1042	ACCEPTED	0.812494823579	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	104300	1043	ACCEPTED	0.93191444582	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	104400	1044	ACCEPTED	0.925129345341	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	104500	1045	ACCEPTED	0.876260640062	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	104600	1046	ACCEPTED	0.878097877785	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	104700	1047	ACCEPTED	0.869834581711	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	104800	1048	ACCEPTED	0.886193767544	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	104900	1049	ACCEPTED	0.797083432152	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	105000	1050	ACCEPTED	0.876923241791	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	105100	1051	ACCEPTED	0.931800854578	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	105200	1052	ACCEPTED	0.935981843725	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	105300	1053	ACCEPTED	0.824456774688	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	105400	1054	ACCEPTED	0.841849595333	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	105500	1055	ACCEPTED	0.986123729405	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	105600	1056	ACCEPTED	0.881485714632	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	105700	1057	ACCEPTED	0.892566041269	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	105800	1058	ACCEPTED	0.936497006649	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	105900	1059	ACCEPTED	0.805867143318	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	106000	1060	ACCEPTED	0.819096751839	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	106100	1061	ACCEPTED	0.896618908673	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	106200	1062	ACCEPTED	0.93584271907	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	106300	1063	ACCEPTED	0.979998115118	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	106400	1064	ACCEPTED	0.926249896763	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	106500	1065	ACCEPTED	0.893357522713	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	106600	1066	ACCEPTED	0.855419062998	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	106700	1067	ACCEPTED	0.880085561244	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	106800	1068	ACCEPTED	0.834137984406	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	106900	1069	ACCEPTED	0.984878554708	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	107000	1070	ACCEPTED	0.92870698902	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	107100	1071	ACCEPTED	0.809003161208	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	107200	1072	ACCEPTED	0.98520962817	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	107300	1073	ACCEPTED	0.938622879162	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	107400	1074	ACCEPTED	0.935529980005	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	107500	1075	ACCEPTED	0.893795337934	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	107600	1076	ACCEPTED	0.823073067263	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	107700	1077	ACCEPTED	0.811365369536	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	107800	1078	ACCEPTED	0.684083388007	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	107900	1079	ACCEPTED	0.850061194505	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	108000	1080	ACCEPTED	0.981825573864	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	108100	1081	ACCEPTED	0.93327116673	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	108200	1082	ACCEPTED	0.986094253511	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	108300	1083	ACCEPTED	0.983012055078	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	108400	1084	ACCEPTED	0.928284524978	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	108500	1085	ACCEPTED	0.981702655206	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	108600	1086	ACCEPTED	0.985942867374	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	108700	1087	ACCEPTED	0.893827490011	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	108800	1088	ACCEPTED	0.973969848202	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	108900	1089	ACCEPTED	0.975380934988	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	109000	1090	ACCEPTED	0.865593881334	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	109100	1091	ACCEPTED	0.93882623297	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	109200	1092	ACCEPTED	0.906095397622	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	109300	1093	ACCEPTED	0.853892633327	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	109400	1094	ACCEPTED	0.930108874725	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	109500	1095	ACCEPTED	0.743802201354	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	109600	1096	ACCEPTED	0.91347321408	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	109700	1097	ACCEPTED	0.897866217116	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	109800	1098	ACCEPTED	0.984922398713	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	109900	1099	ACCEPTED	0.848078916946	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	110000	1100	ACCEPTED	0.979937067208	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	110100	1101	ACCEPTED	0.944523404903	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	110200	1102	ACCEPTED	0.808643953238	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	110300	1103	ACCEPTED	0.883097137824	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	110400	1104	ACCEPTED	0.926308167394	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	110500	1105	ACCEPTED	0.941716508553	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	110600	1106	ACCEPTED	0.847868069792	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	110700	1107	ACCEPTED	0.932476229733	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	110800	1108	ACCEPTED	0.94234049023	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	110900	1109	ACCEPTED	0.982715969672	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	111000	1110	ACCEPTED	0.935777013415	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	111100	1111	ACCEPTED	0.861627650969	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	111200	1112	ACCEPTED	0.804115370572	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	111300	1113	ACCEPTED	0.803892529422	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	111400	1114	ACCEPTED	0.891262943011	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	111500	1115	ACCEPTED	0.937299788759	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	111600	1116	ACCEPTED	0.911721020906	0	0	0	0	0	topology_valid_with_warnings	104
+1	05	111700	1117	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	111800	1118	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	105
+1	05	111900	1119	ACCEPTED	0.803715123887	0	0	0	0	0	topology_valid_with_warnings	105
+1	05	112000	1120	ACCEPTED	0.898995616524	0	0	0	0	0	topology_valid_with_warnings	105
+1	05	112100	1121	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	112200	1122	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	106
+1	05	112300	1123	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	112400	1124	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	107
+1	05	112500	1125	ACCEPTED	0.820820111486	0	0	0	0	0	topology_valid_with_warnings	107
+1	05	112600	1126	ACCEPTED	0.939106099121	0	0	0	0	0	topology_valid_with_warnings	107
+1	05	112700	1127	ACCEPTED	0.897656897808	0	0	0	0	0	topology_valid_with_warnings	107
+1	05	112800	1128	ACCEPTED	0.870563735842	0	0	0	0	0	topology_valid_with_warnings	107
+1	05	112900	1129	ACCEPTED	0.982735912478	0	0	0	0	0	topology_valid_with_warnings	107
+1	05	113000	1130	ACCEPTED	0.943280983025	0	0	0	0	0	topology_valid_with_warnings	107
+1	05	113100	1131	ACCEPTED	0.942406060796	0	0	0	0	0	topology_valid_with_warnings	107
+1	05	113200	1132	ACCEPTED	0.985640617167	0	0	0	0	0	topology_valid_with_warnings	107
+1	05	113300	1133	ACCEPTED	0.981067642236	0	0	0	0	0	topology_valid_with_warnings	107
+1	05	113400	1134	ACCEPTED	0.859293526871	0	0	0	0	0	topology_valid_with_warnings	107
+1	05	113500	1135	ACCEPTED	0.89454615051	0	0	0	0	0	topology_valid_with_warnings	107
+1	05	113600	1136	ACCEPTED	0.989115115359	0	0	0	0	0	topology_valid_with_warnings	107
+1	05	113700	1137	ACCEPTED	0.881037932236	0	0	0	0	0	topology_valid_with_warnings	107
+1	05	113800	1138	ACCEPTED	0.874641694948	0	0	0	0	0	topology_valid_with_warnings	107
+1	05	113900	1139	ACCEPTED	0.787334063901	0	0	0	0	0	topology_valid_with_warnings	107
+1	05	114000	1140	ACCEPTED	0.761887663015	0	0	0	0	0	topology_valid_with_warnings	107
+1	05	114100	1141	ACCEPTED	0.936896467676	0	0	0	0	0	topology_valid_with_warnings	107
+1	05	114200	1142	ACCEPTED	0.883388607253	0	0	0	0	0	topology_valid_with_warnings	107
+1	05	114300	1143	ACCEPTED	0.890036733254	0	0	0	0	0	topology_valid_with_warnings	107
+1	05	114400	1144	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	114500	1145	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	108
+1	05	114600	1146	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	114700	1147	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	109
+1	05	114800	1148	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	114900	1149	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	110
+1	05	115000	1150	ACCEPTED	0.829821537438	0	0	0	0	0	topology_valid_with_warnings	110
+1	05	115100	1151	ACCEPTED	0.76277766822	0	0	0	0	0	topology_valid_with_warnings	110
+1	05	115200	1152	ACCEPTED	0.743244632363	0	0	0	0	0	topology_valid_with_warnings	110
+1	05	115300	1153	ACCEPTED	0.822304654969	0	0	0	0	0	topology_valid_with_warnings	110
+1	05	115400	1154	ACCEPTED	0.855574287016	0	0	0	0	0	topology_valid_with_warnings	110
+1	05	115500	1155	ACCEPTED	0.943401598386	0	0	0	0	0	topology_valid_with_warnings	110
+1	05	115600	1156	ACCEPTED	0.811108514334	0	0	0	0	0	topology_valid_with_warnings	110
+1	05	115700	1157	ACCEPTED	0.866069736311	0	0	0	0	0	topology_valid_with_warnings	110
+1	05	115800	1158	ACCEPTED	0.777300288305	0	0	0	0	0	topology_valid_with_warnings	110
+1	05	115900	1159	ACCEPTED	0.859157886174	0	0	0	0	0	topology_valid_with_warnings	110
+1	05	116000	1160	ACCEPTED	0.896392779692	0	0	0	0	0	topology_valid_with_warnings	110
+1	05	116100	1161	ACCEPTED	0.89854827995	0	0	0	0	0	topology_valid_with_warnings	110
+1	05	116200	1162	ACCEPTED	0.680170633259	0	0	0	0	0	topology_valid_with_warnings	110
+1	05	116300	1163	ACCEPTED	0.815888289294	0	0	0	0	0	topology_valid_with_warnings	110
+1	05	116400	1164	ACCEPTED	0.721195984434	0	0	0	0	0	topology_valid_with_warnings	110
+1	05	116500	1165	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	116600	1166	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	111
+1	05	116700	1167	ACCEPTED	0.985743433543	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	116800	1168	ACCEPTED	0.849800860782	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	116900	1169	ACCEPTED	0.770322200095	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	117000	1170	ACCEPTED	0.75953820044	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	117100	1171	ACCEPTED	0.885212243387	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	117200	1172	ACCEPTED	0.840032598883	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	117300	1173	ACCEPTED	0.88870789945	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	117400	1174	ACCEPTED	0.892924769534	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	117500	1175	ACCEPTED	0.880265807176	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	117600	1176	ACCEPTED	0.979003947711	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	117700	1177	ACCEPTED	0.844772015098	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	117800	1178	ACCEPTED	0.771891219051	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	117900	1179	ACCEPTED	0.980457662608	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	118000	1180	ACCEPTED	0.975991569726	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	118100	1181	ACCEPTED	0.882705504991	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	118200	1182	ACCEPTED	0.898523365107	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	118300	1183	ACCEPTED	0.91978197479	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	118400	1184	ACCEPTED	0.886389880014	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	118500	1185	ACCEPTED	0.895553428231	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	118600	1186	ACCEPTED	0.901039295531	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	118700	1187	ACCEPTED	0.898393457765	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	118800	1188	ACCEPTED	0.86945914011	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	118900	1189	ACCEPTED	0.930968616069	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	119000	1190	ACCEPTED	0.854075380312	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	119100	1191	ACCEPTED	0.926135892776	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	119200	1192	ACCEPTED	0.982234068983	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	119300	1193	ACCEPTED	0.989001153523	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	119400	1194	ACCEPTED	0.981489636208	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	119500	1195	ACCEPTED	0.941521207022	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	119600	1196	ACCEPTED	0.889539003193	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	119700	1197	ACCEPTED	0.923916527757	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	119800	1198	ACCEPTED	0.933170036171	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	119900	1199	ACCEPTED	0.942007938964	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	120000	1200	ACCEPTED	0.931825070819	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	120100	1201	ACCEPTED	0.970873063537	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	120200	1202	ACCEPTED	0.980942569056	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	120300	1203	ACCEPTED	0.927849156371	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	120400	1204	ACCEPTED	0.871075469974	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	120500	1205	ACCEPTED	0.937254035568	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	120600	1206	ACCEPTED	0.939541493174	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	120700	1207	ACCEPTED	0.934975692377	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	120800	1208	ACCEPTED	0.93463170222	0	0	0	0	0	topology_valid_with_warnings	111
+1	05	120900	1209	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	121000	1210	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	121100	1211	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	112
+1	05	121200	1212	ACCEPTED	0.935699105681	0	0	0	0	0	topology_valid_with_warnings	112
+1	05	121300	1213	ACCEPTED	0.853289645003	0	0	0	0	0	topology_valid_with_warnings	112
+1	05	121400	1214	ACCEPTED	0.971705636204	0	0	0	0	0	topology_valid_with_warnings	112
+1	05	121500	1215	ACCEPTED	0.932778156179	0	0	0	0	0	topology_valid_with_warnings	112
+1	05	121600	1216	ACCEPTED	0.985557895289	0	0	0	0	0	topology_valid_with_warnings	112
+1	05	121700	1217	ACCEPTED	0.896922339283	0	0	0	0	0	topology_valid_with_warnings	112
+1	05	121800	1218	ACCEPTED	0.888580029048	0	0	0	0	0	topology_valid_with_warnings	112
+1	05	121900	1219	ACCEPTED	0.934256361562	0	0	0	0	0	topology_valid_with_warnings	112
+1	05	122000	1220	ACCEPTED	0.932079937215	0	0	0	0	0	topology_valid_with_warnings	112
+1	05	122100	1221	ACCEPTED	0.933075393746	0	0	0	0	0	topology_valid_with_warnings	112
+1	05	122200	1222	ACCEPTED	0.857379856333	0	0	0	0	0	topology_valid_with_warnings	112
+1	05	122300	1223	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	122400	1224	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	122500	1225	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	122600	1226	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	113
+1	05	122700	1227	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	122800	1228	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	114
+1	05	122900	1229	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	123000	1230	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	115
+1	05	123100	1231	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	123200	1232	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	116
+1	05	123300	1233	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	123400	1234	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	123500	1235	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	123600	1236	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	123700	1237	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	123800	1238	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	123900	1239	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	124000	1240	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	124100	1241	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	117
+1	05	124200	1242	ACCEPTED	0.721604352371	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	124300	1243	ACCEPTED	0.815215875542	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	124400	1244	ACCEPTED	0.803914088074	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	124500	1245	ACCEPTED	0.83839061707	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	124600	1246	ACCEPTED	0.886621740052	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	124700	1247	ACCEPTED	0.759470449699	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	124800	1248	ACCEPTED	0.809962313524	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	124900	1249	ACCEPTED	0.741349186819	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	125000	1250	ACCEPTED	0.821258961707	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	125100	1251	ACCEPTED	0.786867180354	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	125200	1252	ACCEPTED	0.980488389408	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	125300	1253	ACCEPTED	0.872195448157	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	125400	1254	ACCEPTED	0.880200469928	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	125500	1255	ACCEPTED	0.807720790712	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	125600	1256	ACCEPTED	0.989459271363	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	125700	1257	ACCEPTED	0.978441370354	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	125800	1258	ACCEPTED	0.992271844049	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	125900	1259	ACCEPTED	0.879221815961	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	126000	1260	ACCEPTED	0.975859179737	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	126100	1261	ACCEPTED	0.987345847338	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	126200	1262	ACCEPTED	0.979396580185	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	126300	1263	ACCEPTED	0.931517328306	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	126400	1264	ACCEPTED	0.938412947933	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	126500	1265	ACCEPTED	0.841833060465	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	126600	1266	ACCEPTED	0.990716262225	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	126700	1267	ACCEPTED	0.853005032082	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	126800	1268	ACCEPTED	0.857054689714	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	126900	1269	ACCEPTED	0.85674959588	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	127000	1270	ACCEPTED	0.990409657673	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	127100	1271	ACCEPTED	0.971829420509	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	127200	1272	ACCEPTED	0.941084382174	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	127300	1273	ACCEPTED	0.88687255731	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	127400	1274	ACCEPTED	0.932221476182	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	127500	1275	ACCEPTED	0.88967884786	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	127600	1276	ACCEPTED	0.850450651714	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	127700	1277	ACCEPTED	0.857490415744	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	127800	1278	ACCEPTED	0.849511706404	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	127900	1279	ACCEPTED	0.976124840442	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	128000	1280	ACCEPTED	0.976480764915	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	128100	1281	ACCEPTED	0.980169594516	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	128200	1282	ACCEPTED	0.823805631792	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	128300	1283	ACCEPTED	0.975597251521	0	0	0	0	0	topology_valid_with_warnings	117
+1	05	128400	1284	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	128500	1285	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	118
+1	05	128600	1286	ACCEPTED	0.812793916959	0	0	0	0	0	topology_valid_with_warnings	118
+1	05	128700	1287	ACCEPTED	0.931340833304	0	0	0	0	0	topology_valid_with_warnings	118
+1	05	128800	1288	ACCEPTED	0.756051054047	0	0	0	0	0	topology_valid_with_warnings	118
+1	05	128900	1289	ACCEPTED	0.718269839926	0	0	0	0	0	topology_valid_with_warnings	118
+1	05	129000	1290	ACCEPTED	0.849086817871	0	0	0	0	0	topology_valid_with_warnings	118
+1	05	129100	1291	ACCEPTED	0.93064466465	0	0	0	0	0	topology_valid_with_warnings	118
+1	05	129200	1292	ACCEPTED	0.814327543246	0	0	0	0	0	topology_valid_with_warnings	118
+1	05	129300	1293	ACCEPTED	0.978731904228	0	0	0	0	0	topology_valid_with_warnings	118
+1	05	129400	1294	ACCEPTED	0.98271623697	0	0	0	0	0	topology_valid_with_warnings	118
+1	05	129500	1295	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	129600	1296	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	119
+1	05	129700	1297	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	129800	1298	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	120
+1	05	129900	1299	ACCEPTED	0.886059859694	0	0	0	0	0	topology_valid_with_warnings	120
+1	05	130000	1300	ACCEPTED	0.932340162378	0	0	0	0	0	topology_valid_with_warnings	120
+1	05	130100	1301	ACCEPTED	0.768153515507	0	0	0	0	0	topology_valid_with_warnings	120
+1	05	130200	1302	ACCEPTED	0.892526773887	0	0	0	0	0	topology_valid_with_warnings	120
+1	05	130300	1303	ACCEPTED	0.89208465238	0	0	0	0	0	topology_valid_with_warnings	120
+1	05	130400	1304	ACCEPTED	0.70141241651	0	0	0	0	0	topology_valid_with_warnings	120
+1	05	130500	1305	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	130600	1306	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	121
+1	05	130700	1307	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	130800	1308	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	130900	1309	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	122
+1	05	131000	1310	ACCEPTED	0.7955808952	0	0	0	0	0	topology_valid_with_warnings	122
+1	05	131100	1311	ACCEPTED	0.602622909732	0	0	0	0	0	topology_valid_with_warnings	122
+1	05	131200	1312	ACCEPTED	0.771464055745	0	0	0	0	0	topology_valid_with_warnings	122
+1	05	131300	1313	ACCEPTED	0.77390499597	0	0	0	0	0	topology_valid_with_warnings	122
+1	05	131400	1314	ACCEPTED	0.871565637344	0	0	0	0	0	topology_valid_with_warnings	122
+1	05	131500	1315	ACCEPTED	0.874601764601	0	0	0	0	0	topology_valid_with_warnings	122
+1	05	131600	1316	ACCEPTED	0.975767286725	0	0	0	0	0	topology_valid_with_warnings	122
+1	05	131700	1317	ACCEPTED	0.769896326926	0	0	0	0	0	topology_valid_with_warnings	122
+1	05	131800	1318	ACCEPTED	0.780336567426	0	0	0	0	0	topology_valid_with_warnings	122
+1	05	131900	1319	ACCEPTED	0.937874819307	0	0	0	0	0	topology_valid_with_warnings	122
+1	05	132000	1320	ACCEPTED	0.978595313208	0	0	0	0	0	topology_valid_with_warnings	122
+1	05	132100	1321	ACCEPTED	0.85987041767	0	0	0	0	0	topology_valid_with_warnings	122
+1	05	132200	1322	ACCEPTED	0.672862803368	0	0	0	0	0	topology_valid_with_warnings	122
+1	05	132300	1323	ACCEPTED	0.685579024078	0	0	0	0	0	topology_valid_with_warnings	122
+1	05	132400	1324	ACCEPTED	0.896396542335	0	0	0	0	0	topology_valid_with_warnings	122
+1	05	132500	1325	ACCEPTED	0.787892908322	0	0	0	0	0	topology_valid_with_warnings	122
+1	05	132600	1326	ACCEPTED	0.970728654572	0	0	0	0	0	topology_valid_with_warnings	122
+1	05	132700	1327	ACCEPTED	0.728899827229	0	0	0	0	0	topology_valid_with_warnings	122
+1	05	132800	1328	ACCEPTED	0.839292179017	0	0	0	0	0	topology_valid_with_warnings	122
+1	05	132900	1329	ACCEPTED	0.979251668544	0	0	0	0	0	topology_valid_with_warnings	122
+1	05	133000	1330	ACCEPTED	0.982839149331	0	0	0	0	0	topology_valid_with_warnings	122
+1	05	133100	1331	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	133200	1332	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	123
+1	05	133300	1333	ACCEPTED	0.889827354955	0	0	0	0	0	topology_valid_with_warnings	123
+1	05	133400	1334	ACCEPTED	0.769751643705	0	0	0	0	0	topology_valid_with_warnings	123
+1	05	133500	1335	ACCEPTED	0.835200982902	0	0	0	0	0	topology_valid_with_warnings	123
+1	05	133600	1336	ACCEPTED	0.834057198095	0	0	0	0	0	topology_valid_with_warnings	123
+1	05	133700	1337	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	133800	1338	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	133900	1339	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	134000	1340	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	134100	1341	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	124
+1	05	134200	1342	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	134300	1343	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	134400	1344	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	134500	1345	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	134600	1346	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	134700	1347	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	125
+1	05	134800	1348	ACCEPTED	0.986314076954	0	0	0	0	0	topology_valid_with_warnings	125
+1	05	134900	1349	ACCEPTED	0.924793178201	0	0	0	0	0	topology_valid_with_warnings	125
+1	05	135000	1350	ACCEPTED	0.80657347307	0	0	0	0	0	topology_valid_with_warnings	125
+1	05	135100	1351	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	135200	1352	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	126
+1	05	135300	1353	ACCEPTED	0.81945755855	0	0	0	0	0	topology_valid_with_warnings	126
+1	05	135400	1354	ACCEPTED	0.894288537746	0	0	0	0	0	topology_valid_with_warnings	126
+1	05	135500	1355	ACCEPTED	0.787095163408	0	0	0	0	0	topology_valid_with_warnings	126
+1	05	135600	1356	ACCEPTED	0.917237792948	0	0	0	0	0	topology_valid_with_warnings	126
+1	05	135700	1357	ACCEPTED	0.830435356999	0	0	0	0	0	topology_valid_with_warnings	126
+1	05	135800	1358	ACCEPTED	0.935120025706	0	0	0	0	0	topology_valid_with_warnings	126
+1	05	135900	1359	ACCEPTED	0.98039102353	0	0	0	0	0	topology_valid_with_warnings	126
+1	05	136000	1360	ACCEPTED	0.938923533431	0	0	0	0	0	topology_valid_with_warnings	126
+1	05	136100	1361	ACCEPTED	0.976897594899	0	0	0	0	0	topology_valid_with_warnings	126
+1	05	136200	1362	ACCEPTED	0.888318698764	0	0	0	0	0	topology_valid_with_warnings	126
+1	05	136300	1363	ACCEPTED	0.823837862358	0	0	0	0	0	topology_valid_with_warnings	126
+1	05	136400	1364	ACCEPTED	0.977662753611	0	0	0	0	0	topology_valid_with_warnings	126
+1	05	136500	1365	ACCEPTED	0.873315984849	0	0	0	0	0	topology_valid_with_warnings	126
+1	05	136600	1366	ACCEPTED	0.815569310344	0	0	0	0	0	topology_valid_with_warnings	126
+1	05	136700	1367	ACCEPTED	0.845755916827	0	0	0	0	0	topology_valid_with_warnings	126
+1	05	136800	1368	ACCEPTED	0.976117013591	0	0	0	0	0	topology_valid_with_warnings	126
+1	05	136900	1369	ACCEPTED	0.973376817815	0	0	0	0	0	topology_valid_with_warnings	126
+1	05	137000	1370	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	137100	1371	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	137200	1372	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	137300	1373	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	127
+1	05	137400	1374	ACCEPTED	0.92174550252	0	0	0	0	0	topology_valid_with_warnings	127
+1	05	137500	1375	ACCEPTED	0.853270393066	0	0	0	0	0	topology_valid_with_warnings	127
+1	05	137600	1376	ACCEPTED	0.849485386849	0	0	0	0	0	topology_valid_with_warnings	127
+1	05	137700	1377	ACCEPTED	0.804693894262	0	0	0	0	0	topology_valid_with_warnings	127
+1	05	137800	1378	ACCEPTED	0.987273571118	0	0	0	0	0	topology_valid_with_warnings	127
+1	05	137900	1379	ACCEPTED	0.926397560575	0	0	0	0	0	topology_valid_with_warnings	127
+1	05	138000	1380	ACCEPTED	0.930407049556	0	0	0	0	0	topology_valid_with_warnings	127
+1	05	138100	1381	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	138200	1382	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	128
+1	05	138300	1383	ACCEPTED	0.987468779817	0	0	0	0	0	topology_valid_with_warnings	128
+1	05	138400	1384	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	138500	1385	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	138600	1386	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	129
+1	05	138700	1387	ACCEPTED	0.983200166513	0	0	0	0	0	topology_valid_with_warnings	129
+1	05	138800	1388	ACCEPTED	0.839182597914	0	0	0	0	0	topology_valid_with_warnings	129
+1	05	138900	1389	ACCEPTED	0.97780962276	0	0	0	0	0	topology_valid_with_warnings	129
+1	05	139000	1390	ACCEPTED	0.821613926384	0	0	0	0	0	topology_valid_with_warnings	129
+1	05	139100	1391	ACCEPTED	0.880261683985	0	0	0	0	0	topology_valid_with_warnings	129
+1	05	139200	1392	ACCEPTED	0.819708836236	0	0	0	0	0	topology_valid_with_warnings	129
+1	05	139300	1393	ACCEPTED	0.750501824803	0	0	0	0	0	topology_valid_with_warnings	129
+1	05	139400	1394	ACCEPTED	0.985577710482	0	0	0	0	0	topology_valid_with_warnings	129
+1	05	139500	1395	ACCEPTED	0.979384034326	0	0	0	0	0	topology_valid_with_warnings	129
+1	05	139600	1396	ACCEPTED	0.929712117702	0	0	0	0	0	topology_valid_with_warnings	129
+1	05	139700	1397	ACCEPTED	0.786380404977	0	0	0	0	0	topology_valid_with_warnings	129
+1	05	139800	1398	ACCEPTED	0.815132919771	0	0	0	0	0	topology_valid_with_warnings	129
+1	05	139900	1399	ACCEPTED	0.784502035853	0	0	0	0	0	topology_valid_with_warnings	129
+1	05	140000	1400	ACCEPTED	0.939573848726	0	0	0	0	0	topology_valid_with_warnings	129
+1	05	140100	1401	ACCEPTED	0.981418938885	0	0	0	0	0	topology_valid_with_warnings	129
+1	05	140200	1402	ACCEPTED	0.831093308924	0	0	0	0	0	topology_valid_with_warnings	129
+1	05	140300	1403	ACCEPTED	0.799199748267	0	0	0	0	0	topology_valid_with_warnings	129
+1	05	140400	1404	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	140500	1405	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	140600	1406	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	130
+1	05	140700	1407	ACCEPTED	0.788566891166	0	0	0	0	0	topology_valid_with_warnings	130
+1	05	140800	1408	ACCEPTED	0.979688220527	0	0	0	0	0	topology_valid_with_warnings	130
+1	05	140900	1409	ACCEPTED	0.87971052086	0	0	0	0	0	topology_valid_with_warnings	130
+1	05	141000	1410	ACCEPTED	0.782406470021	0	0	0	0	0	topology_valid_with_warnings	130
+1	05	141100	1411	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	141200	1412	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	141300	1413	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	141400	1414	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	141500	1415	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	141600	1416	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	141700	1417	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	141800	1418	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	141900	1419	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	142000	1420	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	142100	1421	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	142200	1422	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	142300	1423	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	142400	1424	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	142500	1425	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	142600	1426	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	142700	1427	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	142800	1428	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	142900	1429	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	143000	1430	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	143100	1431	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	143200	1432	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	131
+1	05	143300	1433	NON_FOUR_STATE		0	3	0	3	0	topology_valid_with_warnings	-1
+1	05	143400	1434	NON_FOUR_STATE		0	0	2	0	2	topology_valid_with_warnings	-1
+1	05	143500	1435	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	143600	1436	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	143700	1437	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	143800	1438	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	143900	1439	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	144000	1440	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	144100	1441	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	144200	1442	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	132
+1	05	144300	1443	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	144400	1444	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	133
+1	05	144500	1445	ACCEPTED	0.901214814323	0	0	0	0	0	topology_valid_with_warnings	133
+1	05	144600	1446	ACCEPTED	0.985364267833	0	0	0	0	0	topology_valid_with_warnings	133
+1	05	144700	1447	ACCEPTED	0.932941764422	0	0	0	0	0	topology_valid_with_warnings	133
+1	05	144800	1448	ACCEPTED	0.896537785409	0	0	0	0	0	topology_valid_with_warnings	133
+1	05	144900	1449	ACCEPTED	0.932549613454	0	0	0	0	0	topology_valid_with_warnings	133
+1	05	145000	1450	ACCEPTED	0.763167462115	0	0	0	0	0	topology_valid_with_warnings	133
+1	05	145100	1451	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	145200	1452	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	145300	1453	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	134
+1	05	145400	1454	ACCEPTED	0.984654749807	0	0	0	0	0	topology_valid_with_warnings	134
+1	05	145500	1455	ACCEPTED	0.980410689316	0	0	0	0	0	topology_valid_with_warnings	134
+1	05	145600	1456	ACCEPTED	0.863545703852	0	0	0	0	0	topology_valid_with_warnings	134
+1	05	145700	1457	ACCEPTED	0.768480039585	0	0	0	0	0	topology_valid_with_warnings	134
+1	05	145800	1458	ACCEPTED	0.979239343438	0	0	0	0	0	topology_valid_with_warnings	134
+1	05	145900	1459	ACCEPTED	0.924579732623	0	0	0	0	0	topology_valid_with_warnings	134
+1	05	146000	1460	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	146100	1461	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	135
+1	05	146200	1462	ACCEPTED	0.977351781319	0	0	0	0	0	topology_valid_with_warnings	135
+1	05	146300	1463	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	146400	1464	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	146500	1465	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	146600	1466	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	136
+1	05	146700	1467	ACCEPTED	0.851184306927	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	146800	1468	ACCEPTED	0.784454814358	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	146900	1469	ACCEPTED	0.810207397463	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	147000	1470	ACCEPTED	0.982505395758	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	147100	1471	ACCEPTED	0.935101713868	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	147200	1472	ACCEPTED	0.928785757421	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	147300	1473	ACCEPTED	0.927595757358	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	147400	1474	ACCEPTED	0.706140267277	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	147500	1475	ACCEPTED	0.808865168124	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	147600	1476	ACCEPTED	0.89009569788	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	147700	1477	ACCEPTED	0.933295517988	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	147800	1478	ACCEPTED	0.980295324367	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	147900	1479	ACCEPTED	0.808810165624	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	148000	1480	ACCEPTED	0.926737983712	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	148100	1481	ACCEPTED	0.975140455072	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	148200	1482	ACCEPTED	0.89264116241	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	148300	1483	ACCEPTED	0.812222526575	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	148400	1484	ACCEPTED	0.980609655367	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	148500	1485	ACCEPTED	0.98580981195	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	148600	1486	ACCEPTED	0.825952532755	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	148700	1487	ACCEPTED	0.830739344737	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	148800	1488	ACCEPTED	0.919090627422	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	148900	1489	ACCEPTED	0.738509399042	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	149000	1490	ACCEPTED	0.720366229479	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	149100	1491	ACCEPTED	0.935200292922	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	149200	1492	ACCEPTED	0.699324497605	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	149300	1493	ACCEPTED	0.876313868282	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	149400	1494	ACCEPTED	0.821556105588	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	149500	1495	ACCEPTED	0.712476757797	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	149600	1496	ACCEPTED	0.985407011598	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	149700	1497	ACCEPTED	0.793095612981	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	149800	1498	ACCEPTED	0.935167671733	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	149900	1499	ACCEPTED	0.895039623158	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	150000	1500	ACCEPTED	0.942623032428	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	150100	1501	ACCEPTED	0.940367465442	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	150200	1502	ACCEPTED	0.886608754603	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	150300	1503	ACCEPTED	0.985099502938	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	150400	1504	ACCEPTED	0.986324983592	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	150500	1505	ACCEPTED	0.855788672465	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	150600	1506	ACCEPTED	0.889208971751	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	150700	1507	ACCEPTED	0.986888552164	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	150800	1508	ACCEPTED	0.880269920126	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	150900	1509	ACCEPTED	0.81518932342	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	151000	1510	ACCEPTED	0.981212305621	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	151100	1511	ACCEPTED	0.841786375322	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	151200	1512	ACCEPTED	0.934635392537	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	151300	1513	ACCEPTED	0.882475494077	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	151400	1514	ACCEPTED	0.886517887997	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	151500	1515	ACCEPTED	0.935962558926	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	151600	1516	ACCEPTED	0.892038164657	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	151700	1517	ACCEPTED	0.978553077794	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	151800	1518	ACCEPTED	0.92794867922	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	151900	1519	ACCEPTED	0.926471145217	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	152000	1520	ACCEPTED	0.93759547716	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	152100	1521	ACCEPTED	0.986230345064	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	152200	1522	ACCEPTED	0.93515252493	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	152300	1523	ACCEPTED	0.931483870838	0	0	0	0	0	topology_valid_with_warnings	136
+1	05	152400	1524	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	152500	1525	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	137
+1	05	152600	1526	ACCEPTED	0.805860821284	0	0	0	0	0	topology_valid_with_warnings	137
+1	05	152700	1527	ACCEPTED	0.801495316796	0	0	0	0	0	topology_valid_with_warnings	137
+1	05	152800	1528	ACCEPTED	0.783344552715	0	0	0	0	0	topology_valid_with_warnings	137
+1	05	152900	1529	ACCEPTED	0.982600879568	0	0	0	0	0	topology_valid_with_warnings	137
+1	05	153000	1530	ACCEPTED	0.744315563526	0	0	0	0	0	topology_valid_with_warnings	137
+1	05	153100	1531	DISPLACEMENT_EXCEEDS_HALF_SPACING	0.678113252127	0	0	0	0	0	topology_valid_with_warnings	138
+1	05	153200	1532	DISPLACEMENT_EXCEEDS_HALF_SPACING	0.676671846714	0	0	0	0	0	topology_valid_with_warnings	139
+1	05	153300	1533	ACCEPTED	0.899147225459	0	0	0	0	0	topology_valid_with_warnings	139
+1	05	153400	1534	ACCEPTED	0.903867639312	0	0	0	0	0	topology_valid_with_warnings	139
+1	05	153500	1535	ACCEPTED	0.749871990785	0	0	0	0	0	topology_valid_with_warnings	139
+1	05	153600	1536	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	153700	1537	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	153800	1538	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	153900	1539	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	154000	1540	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	154100	1541	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	154200	1542	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	154300	1543	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	140
+1	05	154400	1544	ACCEPTED	0.976206870407	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	154500	1545	ACCEPTED	0.782122140314	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	154600	1546	ACCEPTED	0.787244025929	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	154700	1547	ACCEPTED	0.797927066371	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	154800	1548	ACCEPTED	0.975289653565	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	154900	1549	ACCEPTED	0.878532780803	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	155000	1550	ACCEPTED	0.936649416414	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	155100	1551	ACCEPTED	0.832569435735	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	155200	1552	ACCEPTED	0.873473864058	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	155300	1553	ACCEPTED	0.828457250981	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	155400	1554	ACCEPTED	0.838752738796	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	155500	1555	ACCEPTED	0.88430608733	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	155600	1556	ACCEPTED	0.981690982368	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	155700	1557	ACCEPTED	0.890899011985	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	155800	1558	ACCEPTED	0.930728397348	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	155900	1559	ACCEPTED	0.897701312844	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	156000	1560	ACCEPTED	0.846051661436	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	156100	1561	ACCEPTED	0.893265849963	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	156200	1562	ACCEPTED	0.892344776291	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	156300	1563	ACCEPTED	0.813895780151	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	156400	1564	ACCEPTED	0.874002179113	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	156500	1565	ACCEPTED	0.857915249146	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	156600	1566	ACCEPTED	0.844676905712	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	156700	1567	ACCEPTED	0.608618862625	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	156800	1568	ACCEPTED	0.75098437597	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	156900	1569	ACCEPTED	0.822120522531	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	157000	1570	ACCEPTED	0.982679274214	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	157100	1571	ACCEPTED	0.69800893712	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	157200	1572	ACCEPTED	0.735418240069	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	157300	1573	ACCEPTED	0.761565614865	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	157400	1574	ACCEPTED	0.819509975647	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	157500	1575	ACCEPTED	0.824364588201	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	157600	1576	ACCEPTED	0.746180336737	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	157700	1577	ACCEPTED	0.978622109402	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	157800	1578	ACCEPTED	0.717534939426	0	0	0	0	0	topology_valid_with_warnings	140
+1	05	157900	1579	DISPLACEMENT_EXCEEDS_HALF_SPACING	0.600571069222	0	0	0	0	0	topology_valid_with_warnings	141
+1	05	158000	1580	ACCEPTED	0.853475177893	0	0	0	0	0	topology_valid_with_warnings	141
+1	05	158100	1581	ACCEPTED	0.711910332309	0	0	0	0	0	topology_valid_with_warnings	141
+1	05	158200	1582	ACCEPTED	0.776634647999	0	0	0	0	0	topology_valid_with_warnings	141
+1	05	158300	1583	ACCEPTED	0.786732730569	0	0	0	0	0	topology_valid_with_warnings	141
+1	05	158400	1584	ACCEPTED	0.769943216822	0	0	0	0	0	topology_valid_with_warnings	141
+1	05	158500	1585	ACCEPTED	0.921240005958	0	0	0	0	0	topology_valid_with_warnings	141
+1	05	158600	1586	ACCEPTED	0.603915612362	0	0	0	0	0	topology_valid_with_warnings	141
+1	05	158700	1587	ACCEPTED	0.890915575336	0	0	0	0	0	topology_valid_with_warnings	141
+1	05	158800	1588	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	158900	1589	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	142
+1	05	159000	1590	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	159100	1591	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	143
+1	05	159200	1592	DISPLACEMENT_EXCEEDS_HALF_SPACING	0.484605524275	0	0	0	0	0	topology_valid_with_warnings	144
+1	05	159300	1593	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	159400	1594	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	159500	1595	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	145
+1	05	159600	1596	ACCEPTED	0.975772520742	0	0	0	0	0	topology_valid_with_warnings	145
+1	05	159700	1597	ACCEPTED	0.822097397792	0	0	0	0	0	topology_valid_with_warnings	145
+1	05	159800	1598	ACCEPTED	0.780535458755	0	0	0	0	0	topology_valid_with_warnings	145
+1	05	159900	1599	ACCEPTED	0.86797106907	0	0	0	0	0	topology_valid_with_warnings	145
+1	05	160000	1600	ACCEPTED	0.921778424782	0	0	0	0	0	topology_valid_with_warnings	145
+1	05	160100	1601	ACCEPTED	0.78065267388	0	0	0	0	0	topology_valid_with_warnings	145
+1	05	160200	1602	ACCEPTED	0.975647977582	0	0	0	0	0	topology_valid_with_warnings	145
+1	05	160300	1603	ACCEPTED	0.990811959481	0	0	0	0	0	topology_valid_with_warnings	145
+1	05	160400	1604	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	160500	1605	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	146
+1	05	160600	1606	ACCEPTED	0.84514450114	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	160700	1607	ACCEPTED	0.645101374348	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	160800	1608	ACCEPTED	0.976491788361	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	160900	1609	ACCEPTED	0.822256395078	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	161000	1610	ACCEPTED	0.695364281844	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	161100	1611	ACCEPTED	0.963291747516	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	161200	1612	ACCEPTED	0.703462023654	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	161300	1613	ACCEPTED	0.820472409816	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	161400	1614	ACCEPTED	0.784129153136	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	161500	1615	ACCEPTED	0.93372933762	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	161600	1616	ACCEPTED	0.925435550709	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	161700	1617	ACCEPTED	0.898189293712	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	161800	1618	ACCEPTED	0.782141397198	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	161900	1619	ACCEPTED	0.588771440009	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	162000	1620	ACCEPTED	0.688467140889	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	162100	1621	ACCEPTED	0.7252478583	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	162200	1622	ACCEPTED	0.728424660027	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	162300	1623	ACCEPTED	0.819848723983	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	162400	1624	ACCEPTED	0.865109696319	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	162500	1625	ACCEPTED	0.9718427051	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	162600	1626	ACCEPTED	0.857149196883	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	162700	1627	ACCEPTED	0.863123808045	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	162800	1628	ACCEPTED	0.803629969962	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	162900	1629	ACCEPTED	0.814078985361	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	163000	1630	ACCEPTED	0.94705357039	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	163100	1631	ACCEPTED	0.875975779397	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	163200	1632	ACCEPTED	0.928109917982	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	163300	1633	ACCEPTED	0.879107102672	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	163400	1634	ACCEPTED	0.800923564069	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	163500	1635	ACCEPTED	0.747521029546	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	163600	1636	ACCEPTED	0.981482180265	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	163700	1637	ACCEPTED	0.975462474103	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	163800	1638	ACCEPTED	0.792541900495	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	163900	1639	ACCEPTED	0.894002032814	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	164000	1640	ACCEPTED	0.989261982309	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	164100	1641	ACCEPTED	0.931462530131	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	164200	1642	ACCEPTED	0.983581171183	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	164300	1643	ACCEPTED	0.92909685923	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	164400	1644	ACCEPTED	0.97786457538	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	164500	1645	ACCEPTED	0.931503872239	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	164600	1646	ACCEPTED	0.981630401882	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	164700	1647	ACCEPTED	0.927401189679	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	164800	1648	ACCEPTED	0.982415255769	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	164900	1649	ACCEPTED	0.981826432127	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	165000	1650	ACCEPTED	0.899500714221	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	165100	1651	ACCEPTED	0.861013754779	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	165200	1652	ACCEPTED	0.983980773057	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	165300	1653	ACCEPTED	0.933135038648	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	165400	1654	ACCEPTED	0.842961362883	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	165500	1655	ACCEPTED	0.981379552134	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	165600	1656	ACCEPTED	0.844775621854	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	165700	1657	ACCEPTED	0.788084197847	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	165800	1658	ACCEPTED	0.977762155916	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	165900	1659	ACCEPTED	0.931222577623	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	166000	1660	ACCEPTED	0.983209826672	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	166100	1661	ACCEPTED	0.891509139655	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	166200	1662	ACCEPTED	0.979626298813	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	166300	1663	ACCEPTED	0.921695692136	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	166400	1664	ACCEPTED	0.872876353209	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	166500	1665	ACCEPTED	0.888424397711	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	166600	1666	ACCEPTED	0.888831121552	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	166700	1667	ACCEPTED	0.779045768486	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	166800	1668	ACCEPTED	0.774313516584	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	166900	1669	ACCEPTED	0.876335988275	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	167000	1670	ACCEPTED	0.930242866396	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	167100	1671	ACCEPTED	0.930780988294	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	167200	1672	ACCEPTED	0.896724530541	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	167300	1673	ACCEPTED	0.978551882747	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	167400	1674	ACCEPTED	0.831247619129	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	167500	1675	ACCEPTED	0.816606309543	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	167600	1676	ACCEPTED	0.93247162912	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	167700	1677	ACCEPTED	0.937755504472	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	167800	1678	ACCEPTED	0.743400757424	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	167900	1679	ACCEPTED	0.882158561245	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	168000	1680	ACCEPTED	0.885712800224	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	168100	1681	ACCEPTED	0.879606501083	0	0	0	0	0	topology_valid_with_warnings	146
+1	05	168200	1682	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	168300	1683	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	168400	1684	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	168500	1685	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	147
+1	05	168600	1686	ACCEPTED	0.739622013155	0	0	0	0	0	topology_valid_with_warnings	147
+1	05	168700	1687	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	168800	1688	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	168900	1689	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	169000	1690	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	148
+1	05	169100	1691	ACCEPTED	0.755451174656	0	0	0	0	0	topology_valid_with_warnings	148
+1	05	169200	1692	ACCEPTED	0.767676807062	0	0	0	0	0	topology_valid_with_warnings	148
+1	05	169300	1693	ACCEPTED	0.91250235197	0	0	0	0	0	topology_valid_with_warnings	148
+1	05	169400	1694	ACCEPTED	0.977277966814	0	0	0	0	0	topology_valid_with_warnings	148
+1	05	169500	1695	ACCEPTED	0.775227353378	0	0	0	0	0	topology_valid_with_warnings	148
+1	05	169600	1696	ACCEPTED	0.77109335158	0	0	0	0	0	topology_valid_with_warnings	148
+1	05	169700	1697	ACCEPTED	0.919459101478	0	0	0	0	0	topology_valid_with_warnings	148
+1	05	169800	1698	ACCEPTED	0.70754176025	0	0	0	0	0	topology_valid_with_warnings	148
+1	05	169900	1699	ACCEPTED	0.826582553031	0	0	0	0	0	topology_valid_with_warnings	148
+1	05	170000	1700	ACCEPTED	0.979667783189	0	0	0	0	0	topology_valid_with_warnings	148
+1	05	170100	1701	ACCEPTED	0.960361323674	0	0	0	0	0	topology_valid_with_warnings	148
+1	05	170200	1702	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	170300	1703	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	170400	1704	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	149
+1	05	170500	1705	ACCEPTED	0.801796189176	0	0	0	0	0	topology_valid_with_warnings	149
+1	05	170600	1706	ACCEPTED	0.871039118296	0	0	0	0	0	topology_valid_with_warnings	149
+1	05	170700	1707	ACCEPTED	0.837484961054	0	0	0	0	0	topology_valid_with_warnings	149
+1	05	170800	1708	ACCEPTED	0.920744231104	0	0	0	0	0	topology_valid_with_warnings	149
+1	05	170900	1709	ACCEPTED	0.819274567024	0	0	0	0	0	topology_valid_with_warnings	149
+1	05	171000	1710	ACCEPTED	0.922605982255	0	0	0	0	0	topology_valid_with_warnings	149
+1	05	171100	1711	ACCEPTED	0.934103365031	0	0	0	0	0	topology_valid_with_warnings	149
+1	05	171200	1712	ACCEPTED	0.974873079867	0	0	0	0	0	topology_valid_with_warnings	149
+1	05	171300	1713	ACCEPTED	0.792370997517	0	0	0	0	0	topology_valid_with_warnings	149
+1	05	171400	1714	ACCEPTED	0.883055617027	0	0	0	0	0	topology_valid_with_warnings	149
+1	05	171500	1715	ACCEPTED	0.830786314349	0	0	0	0	0	topology_valid_with_warnings	149
+1	05	171600	1716	ACCEPTED	0.725693331339	0	0	0	0	0	topology_valid_with_warnings	149
+1	05	171700	1717	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	171800	1718	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	171900	1719	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	172000	1720	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	150
+1	05	172100	1721	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	172200	1722	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	151
+1	05	172300	1723	ACCEPTED	0.771455936004	0	0	0	0	0	topology_valid_with_warnings	151
+1	05	172400	1724	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	172500	1725	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	152
+1	05	172600	1726	ACCEPTED	0.93483006602	0	0	0	0	0	topology_valid_with_warnings	152
+1	05	172700	1727	ACCEPTED	0.842747065989	0	0	0	0	0	topology_valid_with_warnings	152
+1	05	172800	1728	ACCEPTED	0.981815236436	0	0	0	0	0	topology_valid_with_warnings	152
+1	05	172900	1729	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	173000	1730	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	153
+1	05	173100	1731	ACCEPTED	0.840026975991	0	0	0	0	0	topology_valid_with_warnings	153
+1	05	173200	1732	ACCEPTED	0.890812426935	0	0	0	0	0	topology_valid_with_warnings	153
+1	05	173300	1733	ACCEPTED	0.897615824724	0	0	0	0	0	topology_valid_with_warnings	153
+1	05	173400	1734	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	173500	1735	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	173600	1736	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	154
+1	05	173700	1737	ACCEPTED	0.88776280825	0	0	0	0	0	topology_valid_with_warnings	154
+1	05	173800	1738	ACCEPTED	0.978437996169	0	0	0	0	0	topology_valid_with_warnings	154
+1	05	173900	1739	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	174000	1740	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	174100	1741	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	155
+1	05	174200	1742	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	174300	1743	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	174400	1744	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	174500	1745	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	174600	1746	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	156
+1	05	174700	1747	ACCEPTED	0.984065597542	0	0	0	0	0	topology_valid_with_warnings	156
+1	05	174800	1748	ACCEPTED	0.977415546831	0	0	0	0	0	topology_valid_with_warnings	156
+1	05	174900	1749	ACCEPTED	0.976220480861	0	0	0	0	0	topology_valid_with_warnings	156
+1	05	175000	1750	ACCEPTED	0.670337166287	0	0	0	0	0	topology_valid_with_warnings	156
+1	05	175100	1751	ACCEPTED	0.734742379183	0	0	0	0	0	topology_valid_with_warnings	156
+1	05	175200	1752	ACCEPTED	0.861075835656	0	0	0	0	0	topology_valid_with_warnings	156
+1	05	175300	1753	ACCEPTED	0.757163558751	0	0	0	0	0	topology_valid_with_warnings	156
+1	05	175400	1754	ACCEPTED	0.886876327442	0	0	0	0	0	topology_valid_with_warnings	156
+1	05	175500	1755	ACCEPTED	0.854772185342	0	0	0	0	0	topology_valid_with_warnings	156
+1	05	175600	1756	ACCEPTED	0.800600634107	0	0	0	0	0	topology_valid_with_warnings	156
+1	05	175700	1757	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	175800	1758	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	175900	1759	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	176000	1760	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	176100	1761	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	176200	1762	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	176300	1763	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	176400	1764	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	157
+1	05	176500	1765	ACCEPTED	0.868510106768	0	0	0	0	0	topology_valid_with_warnings	157
+1	05	176600	1766	ACCEPTED	0.721347735775	0	0	0	0	0	topology_valid_with_warnings	157
+1	05	176700	1767	DISPLACEMENT_EXCEEDS_HALF_SPACING	0.500157718944	0	0	0	0	0	topology_valid_with_warnings	158
+1	05	176800	1768	ACCEPTED	0.709331722499	0	0	0	0	0	topology_valid_with_warnings	158
+1	05	176900	1769	ACCEPTED	0.925186126397	0	0	0	0	0	topology_valid_with_warnings	158
+1	05	177000	1770	ACCEPTED	0.871070776654	0	0	0	0	0	topology_valid_with_warnings	158
+1	05	177100	1771	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	177200	1772	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	159
+1	05	177300	1773	ACCEPTED	0.936716390009	0	0	0	0	0	topology_valid_with_warnings	159
+1	05	177400	1774	ACCEPTED	0.989793603886	0	0	0	0	0	topology_valid_with_warnings	159
+1	05	177500	1775	ACCEPTED	0.89564259528	0	0	0	0	0	topology_valid_with_warnings	159
+1	05	177600	1776	ACCEPTED	0.764267484473	0	0	0	0	0	topology_valid_with_warnings	159
+1	05	177700	1777	ACCEPTED	0.778189140799	0	0	0	0	0	topology_valid_with_warnings	159
+1	05	177800	1778	ACCEPTED	0.932389637794	0	0	0	0	0	topology_valid_with_warnings	159
+1	05	177900	1779	ACCEPTED	0.92950400509	0	0	0	0	0	topology_valid_with_warnings	159
+1	05	178000	1780	ACCEPTED	0.897959091487	0	0	0	0	0	topology_valid_with_warnings	159
+1	05	178100	1781	ACCEPTED	0.939939461456	0	0	0	0	0	topology_valid_with_warnings	159
+1	05	178200	1782	ACCEPTED	0.840871592286	0	0	0	0	0	topology_valid_with_warnings	159
+1	05	178300	1783	ACCEPTED	0.833480178387	0	0	0	0	0	topology_valid_with_warnings	159
+1	05	178400	1784	ACCEPTED	0.749405672098	0	0	0	0	0	topology_valid_with_warnings	159
+1	05	178500	1785	ACCEPTED	0.829257241648	0	0	0	0	0	topology_valid_with_warnings	159
+1	05	178600	1786	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	178700	1787	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	178800	1788	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	178900	1789	NON_FOUR_STATE		0	0	2	0	2	topology_valid_with_warnings	160
+1	05	179000	1790	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	179100	1791	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	161
+1	05	179200	1792	ACCEPTED	0.982752210991	0	0	0	0	0	topology_valid_with_warnings	161
+1	05	179300	1793	ACCEPTED	0.987905292618	0	0	0	0	0	topology_valid_with_warnings	161
+1	05	179400	1794	ACCEPTED	0.810563720682	0	0	0	0	0	topology_valid_with_warnings	161
+1	05	179500	1795	ACCEPTED	0.897742427428	0	0	0	0	0	topology_valid_with_warnings	161
+1	05	179600	1796	ACCEPTED	0.75803721598	0	0	0	0	0	topology_valid_with_warnings	161
+1	05	179700	1797	ACCEPTED	0.93462404168	0	0	0	0	0	topology_valid_with_warnings	161
+1	05	179800	1798	ACCEPTED	0.760990881343	0	0	0	0	0	topology_valid_with_warnings	161
+1	05	179900	1799	ACCEPTED	0.723902214149	0	0	0	0	0	topology_valid_with_warnings	161
+1	05	180000	1800	ACCEPTED	0.983374392846	0	0	0	0	0	topology_valid_with_warnings	161
+1	05	180100	1801	ACCEPTED	0.722343402856	0	0	0	0	0	topology_valid_with_warnings	161
+1	05	180200	1802	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	180300	1803	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	180400	1804	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	180500	1805	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	180600	1806	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	180700	1807	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	180800	1808	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	162
+1	05	180900	1809	ACCEPTED	0.93597707914	0	0	0	0	0	topology_valid_with_warnings	162
+1	05	181000	1810	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	181100	1811	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	163
+1	05	181200	1812	ACCEPTED	0.886346029907	0	0	0	0	0	topology_valid_with_warnings	163
+1	05	181300	1813	ACCEPTED	0.841706724592	0	0	0	0	0	topology_valid_with_warnings	163
+1	05	181400	1814	ACCEPTED	0.984700195542	0	0	0	0	0	topology_valid_with_warnings	163
+1	05	181500	1815	ACCEPTED	0.835743837494	0	0	0	0	0	topology_valid_with_warnings	163
+1	05	181600	1816	ACCEPTED	0.89123031654	0	0	0	0	0	topology_valid_with_warnings	163
+1	05	181700	1817	ACCEPTED	0.884240164267	0	0	0	0	0	topology_valid_with_warnings	163
+1	05	181800	1818	ACCEPTED	0.982819290497	0	0	0	0	0	topology_valid_with_warnings	163
+1	05	181900	1819	ACCEPTED	0.842329799643	0	0	0	0	0	topology_valid_with_warnings	163
+1	05	182000	1820	ACCEPTED	0.92813709057	0	0	0	0	0	topology_valid_with_warnings	163
+1	05	182100	1821	ACCEPTED	0.852180284092	0	0	0	0	0	topology_valid_with_warnings	163
+1	05	182200	1822	ACCEPTED	0.801384090497	0	0	0	0	0	topology_valid_with_warnings	163
+1	05	182300	1823	ACCEPTED	0.92937137632	0	0	0	0	0	topology_valid_with_warnings	163
+1	05	182400	1824	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	182500	1825	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	182600	1826	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	182700	1827	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	182800	1828	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	164
+1	05	182900	1829	ACCEPTED	0.934007415911	0	0	0	0	0	topology_valid_with_warnings	164
+1	05	183000	1830	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	183100	1831	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	183200	1832	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	183300	1833	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	183400	1834	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	-1
+1	05	183500	1835	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	183600	1836	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	165
+1	05	183700	1837	ACCEPTED	0.976608756199	0	0	0	0	0	topology_valid_with_warnings	165
+1	05	183800	1838	ACCEPTED	0.943497952868	0	0	0	0	0	topology_valid_with_warnings	165
+1	05	183900	1839	ACCEPTED	0.895841201135	0	0	0	0	0	topology_valid_with_warnings	165
+1	05	184000	1840	ACCEPTED	0.755182905528	0	0	0	0	0	topology_valid_with_warnings	165
+1	05	184100	1841	ACCEPTED	0.987311632204	0	0	0	0	0	topology_valid_with_warnings	165
+1	05	184200	1842	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	184300	1843	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	166
+1	05	184400	1844	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	184500	1845	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	184600	1846	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	184700	1847	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	184800	1848	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	184900	1849	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	185000	1850	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	185100	1851	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	185200	1852	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	167
+1	05	185300	1853	ACCEPTED	0.835878585689	0	0	0	0	0	topology_valid_with_warnings	167
+1	05	185400	1854	ACCEPTED	0.937816964986	0	0	0	0	0	topology_valid_with_warnings	167
+1	05	185500	1855	ACCEPTED	0.984432524922	0	0	0	0	0	topology_valid_with_warnings	167
+1	05	185600	1856	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	185700	1857	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	185800	1858	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	168
+1	05	185900	1859	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	186000	1860	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	169
+1	05	186100	1861	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	186200	1862	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	186300	1863	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	186400	1864	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	186500	1865	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	170
+1	05	186600	1866	ACCEPTED	0.979065305374	0	0	0	0	0	topology_valid_with_warnings	170
+1	05	186700	1867	ACCEPTED	0.896553989522	0	0	0	0	0	topology_valid_with_warnings	170
+1	05	186800	1868	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	186900	1869	NON_FOUR_STATE		0	0	0	0	0	topology_valid_with_warnings	-1
+1	05	187000	1870	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	171
+1	05	187100	1871	ACCEPTED	0.704252773085	0	0	0	0	0	topology_valid_with_warnings	171
+1	05	187200	1872	DISPLACEMENT_EXCEEDS_HALF_SPACING	0.642530155165	0	0	0	0	0	topology_valid_with_warnings	172
+1	05	187300	1873	ACCEPTED	0.508585363638	0	0	0	0	0	topology_valid_with_warnings	172
+1	05	187400	1874	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	187500	1875	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	173
+1	05	187600	1876	NON_FOUR_STATE		0	1	0	1	0	topology_valid_with_warnings	-1
+1	05	187700	1877	NON_FOUR_STATE		0	0	1	0	1	topology_valid_with_warnings	174
+1	05	187800	1878	ACCEPTED	0.713858487899	0	0	0	0	0	topology_valid_with_warnings	174
+1	05	187900	1879	ACCEPTED	0.976028813174	0	0	0	0	0	topology_valid_with_warnings	174
+1	05	188000	1880	ACCEPTED	0.97677100136	0	0	0	0	0	topology_valid_with_warnings	174
+1	05	188100	1881	ACCEPTED	0.819379611671	0	0	0	0	0	topology_valid_with_warnings	174
+1	05	188200	1882	ACCEPTED	0.806207822095	0	0	0	0	0	topology_valid_with_warnings	174
+1	05	188300	1883	ACCEPTED	0.984333326541	0	0	0	0	0	topology_valid_with_warnings	174
+1	05	188400	1884	ACCEPTED	0.913200234597	0	0	0	0	0	topology_valid_with_warnings	174
+1	05	188500	1885	ACCEPTED	0.927818913053	0	0	0	0	0	topology_valid_with_warnings	174
+1	05	188600	1886	ACCEPTED	0.978089596148	0	0	0	0	0	topology_valid_with_warnings	174
+1	05	188700	1887	DISPLACEMENT_EXCEEDS_HALF_SPACING	0.644390319441	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	188800	1888	ACCEPTED	0.978354876554	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	188900	1889	ACCEPTED	0.861216741126	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	189000	1890	ACCEPTED	0.887650921057	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	189100	1891	ACCEPTED	0.987948588865	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	189200	1892	ACCEPTED	0.983833189358	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	189300	1893	ACCEPTED	0.842464666996	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	189400	1894	ACCEPTED	0.928933986379	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	189500	1895	ACCEPTED	0.929582615665	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	189600	1896	ACCEPTED	0.941926269409	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	189700	1897	ACCEPTED	0.851095527764	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	189800	1898	ACCEPTED	0.937178410296	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	189900	1899	ACCEPTED	0.714116819308	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	190000	1900	ACCEPTED	0.885771919245	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	190100	1901	ACCEPTED	0.793417431842	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	190200	1902	ACCEPTED	0.732149532678	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	190300	1903	ACCEPTED	0.773322737784	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	190400	1904	ACCEPTED	0.810485654542	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	190500	1905	ACCEPTED	0.895003599007	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	190600	1906	ACCEPTED	0.83707352225	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	190700	1907	ACCEPTED	0.832323061856	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	190800	1908	ACCEPTED	0.872632692335	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	190900	1909	ACCEPTED	0.940030777664	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	191000	1910	ACCEPTED	0.974056871272	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	191100	1911	ACCEPTED	0.889724805403	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	191200	1912	ACCEPTED	0.98556366185	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	191300	1913	ACCEPTED	0.932520085543	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	191400	1914	ACCEPTED	0.926625816977	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	191500	1915	ACCEPTED	0.937848593711	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	191600	1916	ACCEPTED	0.979518716033	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	191700	1917	ACCEPTED	0.93513142144	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	191800	1918	ACCEPTED	0.980362654304	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	191900	1919	ACCEPTED	0.880178077874	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	192000	1920	ACCEPTED	0.860547818616	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	192100	1921	ACCEPTED	0.88740300428	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	192200	1922	ACCEPTED	0.88231432454	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	192300	1923	ACCEPTED	0.932126462013	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	192400	1924	ACCEPTED	0.80852223582	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	192500	1925	ACCEPTED	0.85441973895	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	192600	1926	ACCEPTED	0.88739043889	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	192700	1927	ACCEPTED	0.79415667518	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	192800	1928	ACCEPTED	0.864535493459	0	0	0	0	0	topology_valid_with_warnings	175
+1	05	192900	1929	DISPLACEMENT_EXCEEDS_HALF_SPACING	0.59879258803	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	193000	1930	ACCEPTED	0.645173947785	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	193100	1931	ACCEPTED	0.85584499974	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	193200	1932	ACCEPTED	0.92143890247	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	193300	1933	ACCEPTED	0.796660413051	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	193400	1934	ACCEPTED	0.943107922471	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	193500	1935	ACCEPTED	0.986324291164	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	193600	1936	ACCEPTED	0.93677858051	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	193700	1937	ACCEPTED	0.852001069573	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	193800	1938	ACCEPTED	0.906831429671	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	193900	1939	ACCEPTED	0.937779574139	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	194000	1940	ACCEPTED	0.891470083114	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	194100	1941	ACCEPTED	0.934646215388	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	194200	1942	ACCEPTED	0.98238534885	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	194300	1943	ACCEPTED	0.937474614461	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	194400	1944	ACCEPTED	0.987554929643	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	194500	1945	ACCEPTED	0.985635205415	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	194600	1946	ACCEPTED	0.935687344927	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	194700	1947	ACCEPTED	0.985241511754	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	194800	1948	ACCEPTED	0.942015739407	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	194900	1949	ACCEPTED	0.886292236711	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	195000	1950	ACCEPTED	0.844352735007	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	195100	1951	ACCEPTED	0.831336088342	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	195200	1952	ACCEPTED	0.818684638944	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	195300	1953	ACCEPTED	0.873904708614	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	195400	1954	ACCEPTED	0.894623929638	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	195500	1955	ACCEPTED	0.929926366804	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	195600	1956	ACCEPTED	0.820927605425	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	195700	1957	ACCEPTED	0.823673876685	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	195800	1958	ACCEPTED	0.888277671887	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	195900	1959	ACCEPTED	0.894620125872	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	196000	1960	ACCEPTED	0.986591642012	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	196100	1961	ACCEPTED	0.898033290314	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	196200	1962	ACCEPTED	0.858431868002	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	196300	1963	ACCEPTED	0.886221719233	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	196400	1964	ACCEPTED	0.807229098239	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	196500	1965	ACCEPTED	0.882523351956	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	196600	1966	ACCEPTED	0.977729035289	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	196700	1967	ACCEPTED	0.976517434183	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	196800	1968	ACCEPTED	0.838750197052	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	196900	1969	ACCEPTED	0.940287680657	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	197000	1970	ACCEPTED	0.880188047044	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	197100	1971	ACCEPTED	0.95164430704	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	197200	1972	ACCEPTED	0.780484934032	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	197300	1973	ACCEPTED	0.89539427967	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	197400	1974	ACCEPTED	0.982743141222	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	197500	1975	ACCEPTED	0.865296236723	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	197600	1976	ACCEPTED	0.893448307302	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	197700	1977	ACCEPTED	0.976712214089	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	197800	1978	ACCEPTED	0.988062685133	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	197900	1979	ACCEPTED	0.770129915858	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	198000	1980	ACCEPTED	0.9828514434	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	198100	1981	ACCEPTED	0.881699089754	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	198200	1982	ACCEPTED	0.853544602578	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	198300	1983	ACCEPTED	0.985955249979	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	198400	1984	ACCEPTED	0.982083265108	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	198500	1985	ACCEPTED	0.981125846531	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	198600	1986	ACCEPTED	0.804861500703	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	198700	1987	ACCEPTED	0.860586786922	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	198800	1988	ACCEPTED	0.933041783145	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	198900	1989	ACCEPTED	0.752472585449	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	199000	1990	ACCEPTED	0.844832837089	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	199100	1991	ACCEPTED	0.817002657372	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	199200	1992	ACCEPTED	0.987041113039	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	199300	1993	ACCEPTED	0.940371940564	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	199400	1994	ACCEPTED	0.983521003994	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	199500	1995	ACCEPTED	0.901846389665	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	199600	1996	ACCEPTED	0.889000116376	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	199700	1997	ACCEPTED	0.97829613516	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	199800	1998	ACCEPTED	0.81134565701	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	199900	1999	ACCEPTED	0.943230203299	0	0	0	0	0	topology_valid_with_warnings	176
+1	05	200000	2000	ACCEPTED	0.977700355719	0	0	0	0	0	topology_valid_with_warnings	176
