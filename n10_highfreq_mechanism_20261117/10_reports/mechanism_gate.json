@@ -1,0 +1,36 @@
+{
+  "status": "STOP_NO_VALIDATED_VELOCITY_WINDOW",
+  "tested_lag_time": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50,
+    100,
+    200,
+    500,
+    1000
+  ],
+  "tracking_match_gap": 0.2,
+  "tracking_displacement_rule": "less than half nearest same-sign spacing at both ends",
+  "support_diagnostic": "sum of face barycenter-to-vertex angular extents; geometric support, not calibrated position error",
+  "polarity_stability_diagnostic": "endpoint maximum parallel-transported polarity turn below pi/4; diagnostic only, detector and identity rules unchanged",
+  "n_support_resolved_continuous_stable_intervals": 0,
+  "coefficients_fitted": false,
+  "heldout_prediction_issued": false,
+  "steady_angle_prediction_issued": false,
+  "train_branches": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "test_branches": [
+    7,
+    8
+  ],
+  "interpretation": "Insufficient resolution for requested instantaneous active/elastic separation; not a physical rejection of active pairing or of all Frank models."
+}
