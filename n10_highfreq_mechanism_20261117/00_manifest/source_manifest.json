@@ -1,0 +1,70 @@
+[
+  {
+    "path": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\pairing_field_support\\reproducibility\\core\\sphere_nematic_parallel.py",
+    "sha256": "007a55f94230b59ce66a0a0aef1fb75e5ea5aac3698c73964bb893c4c8d8b439"
+  },
+  {
+    "path": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\F_0_passed\\polymer.data",
+    "sha256": "6a35368ce37676930b24deae4f85cedd4cce8ea57b47b2267699e9150dde3a77"
+  },
+  {
+    "path": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\F_0_passed\\bd.in",
+    "sha256": "b3df02d1517dc4a05a244fa66ac0ba612bd10fe4ce9f88acc602dc030c2689cf"
+  },
+  {
+    "path": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\F_0_passed\\defect_out\\defect_out-0100000000.xyz",
+    "sha256": "0325a4b0de9b0a9596b2dbaa2e6117c1bec50e4b68b8c45f5b82d295c97a2f22"
+  },
+  {
+    "path": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\F_0.55_passed\\polymer.data",
+    "sha256": "6a35368ce37676930b24deae4f85cedd4cce8ea57b47b2267699e9150dde3a77"
+  },
+  {
+    "path": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\F_0.55_passed\\bd.in",
+    "sha256": "b158ee04ac63cb68408bbe518dfb055ed37a6486b2446f33d56c01409624da88"
+  },
+  {
+    "path": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\F_0.55_passed\\defect_out\\defect_out-0100000000.xyz",
+    "sha256": "781ac428c9bd80d94efe92905d771403cc192432e5e93457fcede76bb3ff9bea"
+  },
+  {
+    "path": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\F_1_passed\\polymer.data",
+    "sha256": "6a35368ce37676930b24deae4f85cedd4cce8ea57b47b2267699e9150dde3a77"
+  },
+  {
+    "path": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\F_1_passed\\bd.in",
+    "sha256": "e8f3934a2bcb2f682e20295cc4ea2a58ff183cf20b1ad53c9e1e29093493ed72"
+  },
+  {
+    "path": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\F_1_passed\\defect_out\\defect_out-0100000000.xyz",
+    "sha256": "d05dc7f3983f3e1b7f5f5b0a0a8d4f704d6f15838aaf950b313aa822b4c8131c"
+  },
+  {
+    "path": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\F_8_passed\\polymer.data",
+    "sha256": "6a35368ce37676930b24deae4f85cedd4cce8ea57b47b2267699e9150dde3a77"
+  },
+  {
+    "path": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\F_8_passed\\bd.in",
+    "sha256": "f76520f21d4df8827575bff49956790a10e05ac9c589eb7506a551860244daa6"
+  },
+  {
+    "path": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\F_8_passed\\defect_out\\defect_out-0100000000.xyz",
+    "sha256": "79ea41dd6c812ca63e893b9239d33637cdc79e9ec93fd67a54599c34201e26ad"
+  },
+  {
+    "path": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\fix_source\\fix_bd_sphere.cpp",
+    "sha256": "ac54bdf7b532f124e2c8c1d7dc1155a18c33cd736e8be5d634ec580745fa0269"
+  },
+  {
+    "path": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\fix_source\\fix_bd_sphere.h",
+    "sha256": "fb1fab64769bfa155c9784799d9498bc01ddce3ae129f4caafbc2734f29115b5"
+  },
+  {
+    "path": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\fix_source\\fix_bd_sphere_kokkos.cpp",
+    "sha256": "f4e0f5fbb3cff6d568ba4ea467ced2782e81fe9e14f07a4924f26d095557b192"
+  },
+  {
+    "path": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\fix_source\\fix_bd_sphere_kokkos.h",
+    "sha256": "9ff957d31bf5b66759446ac6764d95c8730ff9d047f9609f39d006f8d239023d"
+  }
+]

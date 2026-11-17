@@ -1,0 +1,30 @@
+units           lj
+dimension       3
+boundary        p p p
+atom_style      molecular
+atom_modify map array
+read_data polymer.data
+neighbor        0.5 bin
+neigh_modify    every 1 delay 0 check yes
+special_bonds   fene
+comm_modify     cutoff 3.0
+group           all type 1
+pair_style      lj/cut 1.1224620483093729814335330496792
+pair_coeff      1 1 1.0 1.0 1.1224620483093729814335330496792
+pair_modify     shift yes
+bond_style      fene
+bond_coeff      1 30.0 1.5 1.0 1.0
+angle_style     cosine
+angle_coeff     1 30.0
+timestep        0.01
+thermo_style custom step atoms bonds angles temp ke pe etotal press
+thermo 1000
+fix bd all bd/sphere 1000.0 1.0 0 17110708 mchain 30
+run 700000
+reset_timestep 0
+write_data production_start.data
+dump trajectory all custom 100 trajectory.lammpstrj id type x y z
+dump_modify trajectory sort id format float %.17g
+run 200000
+write_data final.data
+write_restart final.restart

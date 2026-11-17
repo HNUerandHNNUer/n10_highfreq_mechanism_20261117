@@ -1,0 +1,22 @@
+[
+  {
+    "server": "CPU2",
+    "output": "b41ead1b6dc23ff237c222b694e91f0ee18f7c24170ec7b03a916ea35f63b202  /home/user/soft/lammps-22Jul2025/build/lmp\nac54bdf7b532f124e2c8c1d7dc1155a18c33cd736e8be5d634ec580745fa0269  /home/user/soft/lammps-22Jul2025/src/fix_bd_sphere.cpp\nfb1fab64769bfa155c9784799d9498bc01ddce3ae129f4caafbc2734f29115b5  /home/user/soft/lammps-22Jul2025/src/fix_bd_sphere.h\n2839702 bash -c sha256sum /home/user/soft/lammps-22Jul2025/build/lmp /home/user/soft/lammps-22Jul2025/src/fix_bd_sphere.cpp /home/user/soft/lammps-22Jul2025/src/fix_bd_sphere.h; pgrep -af \"n10_highfreq_mechanism_20261117/production\" || true\n",
+    "error": ""
+  },
+  {
+    "server": "CPU6",
+    "output": "8b90de8f89bcf6a25ddbc6b6acde8bd41226121bb55f118d17b13f8dd5cd5dda  /home/user/soft/lammps-22Jul2025/build/lmp\nac54bdf7b532f124e2c8c1d7dc1155a18c33cd736e8be5d634ec580745fa0269  /home/user/soft/lammps-22Jul2025/src/fix_bd_sphere.cpp\nfb1fab64769bfa155c9784799d9498bc01ddce3ae129f4caafbc2734f29115b5  /home/user/soft/lammps-22Jul2025/src/fix_bd_sphere.h\n3237511 bash -c sha256sum /home/user/soft/lammps-22Jul2025/build/lmp /home/user/soft/lammps-22Jul2025/src/fix_bd_sphere.cpp /home/user/soft/lammps-22Jul2025/src/fix_bd_sphere.h; pgrep -af \"n10_highfreq_mechanism_20261117/production\" || true\n",
+    "error": ""
+  },
+  {
+    "server": "GPU3",
+    "output": "1f9a4ec079ca29f2e8fa3c044ddfc77c3c70e3a5e22124118ef54356524b9d78  /home/user/soft/lammps/lammps-22Jul2025/build/lmp\nac54bdf7b532f124e2c8c1d7dc1155a18c33cd736e8be5d634ec580745fa0269  /home/user/soft/lammps/lammps-22Jul2025/src/fix_bd_sphere.cpp\nfb1fab64769bfa155c9784799d9498bc01ddce3ae129f4caafbc2734f29115b5  /home/user/soft/lammps/lammps-22Jul2025/src/fix_bd_sphere.h\n1281654 bash -c sha256sum /home/user/soft/lammps/lammps-22Jul2025/build/lmp /home/user/soft/lammps/lammps-22Jul2025/src/fix_bd_sphere.cpp /home/user/soft/lammps/lammps-22Jul2025/src/fix_bd_sphere.h; pgrep -af \"n10_highfreq_mechanism_20261117/production\" || true\n",
+    "error": ""
+  },
+  {
+    "server": "GPU5",
+    "output": "434b552862b7b687468c280417048ffb2b250778231d1beab8545ec0a80d9936  /home/user/soft/lammps-22Jul2025/build/lmp\nac54bdf7b532f124e2c8c1d7dc1155a18c33cd736e8be5d634ec580745fa0269  /home/user/soft/lammps-22Jul2025/src/fix_bd_sphere.cpp\nfb1fab64769bfa155c9784799d9498bc01ddce3ae129f4caafbc2734f29115b5  /home/user/soft/lammps-22Jul2025/src/fix_bd_sphere.h\n1971947 bash -c sha256sum /home/user/soft/lammps-22Jul2025/build/lmp /home/user/soft/lammps-22Jul2025/src/fix_bd_sphere.cpp /home/user/soft/lammps-22Jul2025/src/fix_bd_sphere.h; pgrep -af \"n10_highfreq_mechanism_20261117/production\" || true\n",
+    "error": ""
+  }
+]

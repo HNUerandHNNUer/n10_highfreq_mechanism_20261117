@@ -1,0 +1,9 @@
+{
+  "status": "PILOT_RUNTIME_AND_DETECTOR_PASS",
+  "production_output_interval": 100,
+  "reason": "Preserve default interval 100: 10/20/50 do not establish motion exceeding discrete face support. Keep high-frequency samples for larger-lag analysis; no instantaneous-speed claim.",
+  "localization_measure": "Sum of angular radii from defect face barycenter to its three vertices at both endpoints. Geometric support scale, not calibrated error or proof of true core motion.",
+  "velocity_fit_gate": "Evaluate displacement versus face support jointly with matching, path continuity and polarity persistence on production data. No inference from matching alone.",
+  "budget_pilot_used": 60000,
+  "budget_production_authorized": 20800000
+}

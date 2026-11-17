@@ -1,0 +1,192 @@
+LAMMPS (22 Jul 2025 - Update 1)
+LAMMPS (22 Jul 2025 - Update 1)
+LAMMPS (22 Jul 2025 - Update 1)
+LAMMPS (22 Jul 2025 - Update 1)
+  using 1 OpenMP thread(s) per MPI task
+  using 1 OpenMP thread(s) per MPI task
+  using 1 OpenMP thread(s) per MPI task
+  using 1 OpenMP thread(s) per MPI task
+Reading data file ...
+Reading data file ...
+Reading data file ...
+Reading data file ...
+  orthogonal box = (-7.675492 -7.675492 -7.675492) to (7.675492 7.675492 7.675492)
+  orthogonal box = (-7.675492 -7.675492 -7.675492) to (7.675492 7.675492 7.675492)
+  orthogonal box = (-7.675492 -7.675492 -7.675492) to (7.675492 7.675492 7.675492)
+  1 by 1 by 1 MPI processor grid
+  1 by 1 by 1 MPI processor grid
+  reading atoms ...
+  1 by 1 by 1 MPI processor grid
+  reading atoms ...
+  reading atoms ...
+  orthogonal box = (-7.675492 -7.675492 -7.675492) to (7.675492 7.675492 7.675492)
+  1 by 1 by 1 MPI processor grid
+  reading atoms ...
+  300 atoms
+  scanning bonds ...
+  300 atoms
+  300 atoms
+  scanning bonds ...
+  scanning bonds ...
+  300 atoms
+  scanning bonds ...
+  1 = max bonds/atom
+  scanning angles ...
+  1 = max bonds/atom
+  scanning angles ...
+  1 = max bonds/atom
+  scanning angles ...
+  1 = max bonds/atom
+  scanning angles ...
+  1 = max angles/atom
+  1 = max angles/atom
+  1 = max angles/atom
+  1 = max angles/atom
+  orthogonal box = (-7.675492 -7.675492 -7.675492) to (7.675492 7.675492 7.675492)
+  1 by 1 by 1 MPI processor grid
+  reading bonds ...
+  orthogonal box = (-7.675492 -7.675492 -7.675492) to (7.675492 7.675492 7.675492)
+  1 by 1 by 1 MPI processor grid
+  reading bonds ...
+  orthogonal box = (-7.675492 -7.675492 -7.675492) to (7.675492 7.675492 7.675492)
+  1 by 1 by 1 MPI processor grid
+  reading bonds ...
+  orthogonal box = (-7.675492 -7.675492 -7.675492) to (7.675492 7.675492 7.675492)
+  1 by 1 by 1 MPI processor grid
+  reading bonds ...
+  290 bonds
+  reading angles ...
+  290 bonds
+  reading angles ...
+  290 bonds
+  reading angles ...
+  290 bonds
+  reading angles ...
+  280 angles
+Finding 1-2 1-3 1-4 neighbors ...
+  special bond factors lj:    0        0        0       
+  special bond factors coul:  0        0        0       
+     2 = max # of 1-2 neighbors
+  280 angles
+     2 = max # of 1-3 neighbors
+Finding 1-2 1-3 1-4 neighbors ...
+  special bond factors lj:    0        0        0       
+  special bond factors coul:  0        0        0       
+     4 = max # of 1-4 neighbors
+  280 angles
+Finding 1-2 1-3 1-4 neighbors ...
+  special bond factors lj:    0        0        0       
+  special bond factors coul:  0        0        0       
+     2 = max # of 1-2 neighbors
+     2 = max # of 1-3 neighbors
+     6 = max # of special neighbors
+     4 = max # of 1-4 neighbors
+     2 = max # of 1-2 neighbors
+     2 = max # of 1-3 neighbors
+     4 = max # of 1-4 neighbors
+  280 angles
+Finding 1-2 1-3 1-4 neighbors ...
+  special bond factors lj:    0        0        0       
+  special bond factors coul:  0        0        0       
+  special bonds CPU = 0.000 seconds
+  read_data CPU = 0.004 seconds
+     6 = max # of special neighbors
+     2 = max # of 1-2 neighbors
+     6 = max # of special neighbors
+Finding 1-2 1-3 1-4 neighbors ...
+  special bond factors lj:    0        1        1       
+  special bond factors coul:  0        1        1       
+     2 = max # of 1-3 neighbors
+     2 = max # of 1-2 neighbors
+  special bonds CPU = 0.000 seconds
+  read_data CPU = 0.004 seconds
+     4 = max # of 1-4 neighbors
+     6 = max # of special neighbors
+Finding 1-2 1-3 1-4 neighbors ...
+  special bond factors lj:    0        1        1       
+  special bond factors coul:  0        1        1       
+  special bonds CPU = 0.000 seconds
+  read_data CPU = 0.004 seconds
+  special bonds CPU = 0.000 seconds
+     6 = max # of special neighbors
+     2 = max # of 1-2 neighbors
+300 atoms in group all
+     6 = max # of special neighbors
+Finding 1-2 1-3 1-4 neighbors ...
+  special bond factors lj:    0        1        1       
+  special bond factors coul:  0        1        1       
+  special bonds CPU = 0.000 seconds
+  read_data CPU = 0.004 seconds
+     2 = max # of 1-2 neighbors
+  special bonds CPU = 0.000 seconds
+300 atoms in group all
+     6 = max # of special neighbors
+Finding 1-2 1-3 1-4 neighbors ...
+  special bond factors lj:    0        1        1       
+  special bond factors coul:  0        1        1       
+  special bonds CPU = 0.000 seconds
+System init for write_data ...
+Generated 0 of 0 mixed pair_coeff terms from geometric mixing rule
+300 atoms in group all
+     2 = max # of 1-2 neighbors
+System init for write_data ...
+     6 = max # of special neighbors
+Generated 0 of 0 mixed pair_coeff terms from geometric mixing rule
+  special bonds CPU = 0.000 seconds
+System init for write_data ...
+300 atoms in group all
+Generated 0 of 0 mixed pair_coeff terms from geometric mixing rule
+Neighbor list info ...
+  update: every = 1 steps, delay = 0 steps, check = yes
+  max neighbors/atom: 2000, page size: 100000
+  master list distance cutoff = 1.622462
+  ghost atom cutoff = 3
+  binsize = 0.81123102, bins = 19 19 19
+  1 neighbor lists, perpetual/occasional/extra = 1 0 0
+  (1) pair lj/cut, perpetual
+      attributes: half, newton on
+      pair build: half/bin/newton
+      stencil: half/bin/3d
+      bin: standard
+System init for write_data ...
+Neighbor list info ...
+  update: every = 1 steps, delay = 0 steps, check = yes
+  max neighbors/atom: 2000, page size: 100000
+  master list distance cutoff = 1.622462
+  ghost atom cutoff = 3
+  binsize = 0.81123102, bins = 19 19 19
+  1 neighbor lists, perpetual/occasional/extra = 1 0 0
+  (1) pair lj/cut, perpetual
+      attributes: half, newton on
+      pair build: half/bin/newton
+      stencil: half/bin/3d
+      bin: standard
+Generated 0 of 0 mixed pair_coeff terms from geometric mixing rule
+Neighbor list info ...
+  update: every = 1 steps, delay = 0 steps, check = yes
+  max neighbors/atom: 2000, page size: 100000
+  master list distance cutoff = 1.622462
+  ghost atom cutoff = 3
+  binsize = 0.81123102, bins = 19 19 19
+  1 neighbor lists, perpetual/occasional/extra = 1 0 0
+  (1) pair lj/cut, perpetual
+      attributes: half, newton on
+      pair build: half/bin/newton
+      stencil: half/bin/3d
+      bin: standard
+Neighbor list info ...
+  update: every = 1 steps, delay = 0 steps, check = yes
+  max neighbors/atom: 2000, page size: 100000
+  master list distance cutoff = 1.622462
+  ghost atom cutoff = 3
+  binsize = 0.81123102, bins = 19 19 19
+  1 neighbor lists, perpetual/occasional/extra = 1 0 0
+  (1) pair lj/cut, perpetual
+      attributes: half, newton on
+      pair build: half/bin/newton
+      stencil: half/bin/3d
+      bin: standard
+Total wall time: 0:00:00
+Total wall time: 0:00:00
+Total wall time: 0:00:00
+Total wall time: 0:00:00

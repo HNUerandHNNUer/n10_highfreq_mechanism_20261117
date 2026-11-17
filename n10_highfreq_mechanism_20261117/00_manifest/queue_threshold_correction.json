@@ -1,0 +1,6 @@
+{
+  "previous_pid": 1969952,
+  "new_pid": 1970016,
+  "reason": "4 allocated free logical CPUs; threshold corrected from 4.5 to 3.9 CPU-equivalents",
+  "no_branch_started_before_restart": true
+}

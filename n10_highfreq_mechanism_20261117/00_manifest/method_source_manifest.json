@@ -1,0 +1,37 @@
+[
+  {
+    "source": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\pairing_geometry_dynamics.py",
+    "snapshot": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\00_manifest\\method_sources\\pairing_geometry_dynamics.py",
+    "sha256": "786ca206c5bddf2d79d1681416c474cd95a00620e56e218f4f284acce2cac890"
+  },
+  {
+    "source": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\pairing_field_mechanism.py",
+    "snapshot": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\00_manifest\\method_sources\\pairing_field_mechanism.py",
+    "sha256": "a63d381e06e5322b507d1e82f28b8ef25e72e9528d8a290340eb13aed47efd45"
+  },
+  {
+    "source": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\sphere_collective_correlation.py",
+    "snapshot": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\00_manifest\\method_sources\\sphere_collective_correlation.py",
+    "sha256": "8ac81b48c477c2230adcbd757255ebb3cdbd6aaabc65000b876bca7089aebf95"
+  },
+  {
+    "source": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\sphere_spectral_effective.py",
+    "snapshot": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\00_manifest\\method_sources\\sphere_spectral_effective.py",
+    "sha256": "5b7a1c97249dad0450a79926da10d492d9ca6c136fa84f8b04c901607f42aff4"
+  },
+  {
+    "source": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\anisotropic_frank_validation_20261117\\final_decision.json",
+    "snapshot": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\00_manifest\\method_sources\\anisotropic_frank_validation_20261117__final_decision.json",
+    "sha256": "23ebd553de6504a4e441886cb7ea2747c67e93e7ec0d761def6633ad46398ffc"
+  },
+  {
+    "source": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\anisotropic_restoring_projection_20261117\\projection_summary.txt",
+    "snapshot": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\00_manifest\\method_sources\\anisotropic_restoring_projection_20261117__projection_summary.txt",
+    "sha256": "d95e563d1685c11e0ba06252b41b7381d84c12847127b70d2e972edbf752173d"
+  },
+  {
+    "source": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\anisotropic_restoring_projection_20261117\\final_decision.json",
+    "snapshot": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\00_manifest\\method_sources\\anisotropic_restoring_projection_20261117__final_decision.json",
+    "sha256": "2341512c3b5cc1d2cbd04e4d70534552e3a6f290b1cde3ba6e35d31a8efee2ee"
+  }
+]

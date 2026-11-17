@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-17",
+  "scientific_objective": "Test whether splay/bend anisotropy supplies a predictive passive basis for nchain10 defect pairing.",
+  "P0": "PASS_CONDITIONAL: correct leading-order FDT, finite-dt and executable-attribution caveats retained",
+  "P1": "INITIAL_FIXED_CORE_MODEL_NOT_PASSED: mean geometry improved but held-out pair-angle width remains too broad",
+  "P2": "NOT_ENTERED_P1_DISTRIBUTION_GATE_NOT_PASSED",
+  "P3": "NOT_ENTERED",
+  "active_speed_fitted": false,
+  "active_prediction_issued": false,
+  "eta": 1.8,
+  "kappa_bar": 45.64848379805273,
+  "eta_meaning": "Calibration of anisotropy magnitude; eta and 1/eta equivalent after 90-degree director rotation with Kbar normalization",
+  "core_angle": 0.1,
+  "L": 7,
+  "training_frames": 362,
+  "heldout_frames": 361,
+  "reference_configurations": 2048,
+  "prediction": {
+    "theta_mean": 87.74327819776634,
+    "theta_SD": 7.4918527098164525
+  },
+  "heldout": {
+    "theta_mean": 87.04857918853264,
+    "theta_SD": 4.835419289964756
+  },
+  "joint_conditional_95_SD_residual": [
+    -3.4441563145516203,
+    -1.7136899572563904
+  ],
+  "boundary": "This is not a rejection of all anisotropic Frank models or a demonstration of measured K1/K3. Core sensitivity was limited, not fully refitted.",
+  "next_action": "Stop this simplified model before active fitting; do not add free core potentials or arbitrary attraction to force agreement."
+}

@@ -1,0 +1,166 @@
+[
+  {
+    "F": "0",
+    "source": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\F_0_passed\\defect_out\\defect_out-0100000000.xyz",
+    "rejected_incomplete_later_frames": [],
+    "position_errors": {
+      "2": 6.280369834735101e-16,
+      "3": 0.0
+    },
+    "diagnostics": {
+      "status": "topology_valid_with_warnings",
+      "physical_accuracy_certified": false,
+      "field_definition": "unsmoothed_directors",
+      "n_vertices": 300,
+      "n_edges": 894,
+      "n_faces": 596,
+      "euler_characteristic": 2,
+      "radius": 5.174885477100739,
+      "max_relative_radial_deviation": 0.006544887648224806,
+      "sum_solid_angle": 12.566370614359172,
+      "edge_rotation_cancellation": -8.881784197001252e-16,
+      "max_quantization_residual": 5.742668174864683e-17,
+      "net_charge_raw": 2.0,
+      "net_charge": 2.0,
+      "charged_faces": 4,
+      "max_edge_angle_rad": 0.43087735912134084,
+      "minimum_branch_margin_rad": 0.02418258379752869,
+      "near_branch_edges": 1,
+      "minimum_order": 1.0,
+      "mean_order": 1.0,
+      "order_definition": "unit-director placeholder; NOT a measured local nematic order",
+      "low_order_vertices": 0,
+      "warnings": [
+        "Near-90-degree edges: indices may change under small director perturbations"
+      ],
+      "charge_counts": {
+        "1": 4
+      },
+      "charge_counts_key": "twice the physical charge; e.g. 1 means +1/2",
+      "location_definition": "normalized spherical face barycenter, not a fitted defect-core position"
+    },
+    "status": "PASS"
+  },
+  {
+    "F": "0.55",
+    "source": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\F_0.55_passed\\defect_out\\defect_out-0100000000.xyz",
+    "rejected_incomplete_later_frames": [],
+    "position_errors": {
+      "2": 6.280369834735101e-16,
+      "3": 0.0
+    },
+    "diagnostics": {
+      "status": "topology_valid",
+      "physical_accuracy_certified": false,
+      "field_definition": "unsmoothed_directors",
+      "n_vertices": 300,
+      "n_edges": 894,
+      "n_faces": 596,
+      "euler_characteristic": 2,
+      "radius": 5.1755359999355095,
+      "max_relative_radial_deviation": 0.00782940505462415,
+      "sum_solid_angle": 12.566370614359172,
+      "edge_rotation_cancellation": 1.3322676295501878e-15,
+      "max_quantization_residual": 1.1102230246251565e-16,
+      "net_charge_raw": 2.0,
+      "net_charge": 2.0,
+      "charged_faces": 4,
+      "max_edge_angle_rad": 0.40580481535880547,
+      "minimum_branch_margin_rad": 0.05553375317892795,
+      "near_branch_edges": 0,
+      "minimum_order": 1.0,
+      "mean_order": 1.0,
+      "order_definition": "unit-director placeholder; NOT a measured local nematic order",
+      "low_order_vertices": 0,
+      "warnings": [],
+      "charge_counts": {
+        "1": 4
+      },
+      "charge_counts_key": "twice the physical charge; e.g. 1 means +1/2",
+      "location_definition": "normalized spherical face barycenter, not a fitted defect-core position"
+    },
+    "status": "PASS"
+  },
+  {
+    "F": "1",
+    "source": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\F_1_passed\\defect_out\\defect_out-0100000000.xyz",
+    "rejected_incomplete_later_frames": [],
+    "position_errors": {
+      "2": 6.280369834735101e-16,
+      "3": 0.0
+    },
+    "diagnostics": {
+      "status": "topology_valid_with_warnings",
+      "physical_accuracy_certified": false,
+      "field_definition": "unsmoothed_directors",
+      "n_vertices": 300,
+      "n_edges": 894,
+      "n_faces": 596,
+      "euler_characteristic": 2,
+      "radius": 5.176344532585228,
+      "max_relative_radial_deviation": 0.0064618213091867105,
+      "sum_solid_angle": 12.566370614359172,
+      "edge_rotation_cancellation": 4.440892098500626e-16,
+      "max_quantization_residual": 1.1102230246251565e-16,
+      "net_charge_raw": 2.0,
+      "net_charge": 2.0,
+      "charged_faces": 4,
+      "max_edge_angle_rad": 0.6994067241587036,
+      "minimum_branch_margin_rad": 0.055015368244566654,
+      "near_branch_edges": 0,
+      "minimum_order": 1.0,
+      "mean_order": 1.0,
+      "order_definition": "unit-director placeholder; NOT a measured local nematic order",
+      "low_order_vertices": 0,
+      "warnings": [
+        "Sparse angular sampling: max edge exceeds 0.5 rad; not a radius failure"
+      ],
+      "charge_counts": {
+        "1": 4
+      },
+      "charge_counts_key": "twice the physical charge; e.g. 1 means +1/2",
+      "location_definition": "normalized spherical face barycenter, not a fitted defect-core position"
+    },
+    "status": "PASS"
+  },
+  {
+    "F": "8",
+    "source": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\F_8_passed\\defect_out\\defect_out-0100000000.xyz",
+    "rejected_incomplete_later_frames": [],
+    "position_errors": {
+      "2": 4.440892098500626e-16,
+      "3": 0.0
+    },
+    "diagnostics": {
+      "status": "topology_valid",
+      "physical_accuracy_certified": false,
+      "field_definition": "unsmoothed_directors",
+      "n_vertices": 300,
+      "n_edges": 894,
+      "n_faces": 596,
+      "euler_characteristic": 2,
+      "radius": 5.176097315625148,
+      "max_relative_radial_deviation": 0.00676027265472956,
+      "sum_solid_angle": 12.566370614359172,
+      "edge_rotation_cancellation": 1.7763568394002505e-15,
+      "max_quantization_residual": 1.1102230246251565e-16,
+      "net_charge_raw": 2.0,
+      "net_charge": 2.0,
+      "charged_faces": 4,
+      "max_edge_angle_rad": 0.4854259103099045,
+      "minimum_branch_margin_rad": 0.05481315937809761,
+      "near_branch_edges": 0,
+      "minimum_order": 1.0,
+      "mean_order": 1.0,
+      "order_definition": "unit-director placeholder; NOT a measured local nematic order",
+      "low_order_vertices": 0,
+      "warnings": [],
+      "charge_counts": {
+        "1": 4
+      },
+      "charge_counts_key": "twice the physical charge; e.g. 1 means +1/2",
+      "location_definition": "normalized spherical face barycenter, not a fitted defect-core position"
+    },
+    "status": "PASS"
+  }
+]

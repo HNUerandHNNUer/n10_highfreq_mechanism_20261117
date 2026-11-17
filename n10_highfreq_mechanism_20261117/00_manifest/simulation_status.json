@@ -1,0 +1,410 @@
+{
+  "stage": "SIMULATION_AND_POSTPROCESSING_COMPLETE_MECHANISM_GATE_STOP",
+  "pilot_budget": 60000,
+  "production_budget": 20800000,
+  "submitted_steps": 20860000,
+  "branches": [
+    {
+      "F": "0",
+      "branch_id": "00",
+      "stage": "pilot",
+      "seed": 17110001,
+      "relaxation_steps": 5000,
+      "production_steps": 10000,
+      "output_interval": 10,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "0",
+      "branch_id": "01",
+      "stage": "production",
+      "seed": 17110102,
+      "relaxation_steps": 100000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "0",
+      "branch_id": "02",
+      "stage": "production",
+      "seed": 17110203,
+      "relaxation_steps": 200000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "0",
+      "branch_id": "03",
+      "stage": "production",
+      "seed": 17110304,
+      "relaxation_steps": 300000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "0",
+      "branch_id": "04",
+      "stage": "production",
+      "seed": 17110405,
+      "relaxation_steps": 400000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "0",
+      "branch_id": "05",
+      "stage": "production",
+      "seed": 17110506,
+      "relaxation_steps": 500000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "0",
+      "branch_id": "06",
+      "stage": "production",
+      "seed": 17110607,
+      "relaxation_steps": 600000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "0",
+      "branch_id": "07",
+      "stage": "production",
+      "seed": 17110708,
+      "relaxation_steps": 700000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "0",
+      "branch_id": "08",
+      "stage": "production",
+      "seed": 17110809,
+      "relaxation_steps": 800000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "0.55",
+      "branch_id": "00",
+      "stage": "pilot",
+      "seed": 17120001,
+      "relaxation_steps": 5000,
+      "production_steps": 10000,
+      "output_interval": 10,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "0.55",
+      "branch_id": "01",
+      "stage": "production",
+      "seed": 17120102,
+      "relaxation_steps": 100000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "0.55",
+      "branch_id": "02",
+      "stage": "production",
+      "seed": 17120203,
+      "relaxation_steps": 200000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "0.55",
+      "branch_id": "03",
+      "stage": "production",
+      "seed": 17120304,
+      "relaxation_steps": 300000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "0.55",
+      "branch_id": "04",
+      "stage": "production",
+      "seed": 17120405,
+      "relaxation_steps": 400000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "0.55",
+      "branch_id": "05",
+      "stage": "production",
+      "seed": 17120506,
+      "relaxation_steps": 500000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "0.55",
+      "branch_id": "06",
+      "stage": "production",
+      "seed": 17120607,
+      "relaxation_steps": 600000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "0.55",
+      "branch_id": "07",
+      "stage": "production",
+      "seed": 17120708,
+      "relaxation_steps": 700000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "0.55",
+      "branch_id": "08",
+      "stage": "production",
+      "seed": 17120809,
+      "relaxation_steps": 800000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "1",
+      "branch_id": "00",
+      "stage": "pilot",
+      "seed": 17130001,
+      "relaxation_steps": 5000,
+      "production_steps": 10000,
+      "output_interval": 10,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "1",
+      "branch_id": "01",
+      "stage": "production",
+      "seed": 17130102,
+      "relaxation_steps": 100000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "1",
+      "branch_id": "02",
+      "stage": "production",
+      "seed": 17130203,
+      "relaxation_steps": 200000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "1",
+      "branch_id": "03",
+      "stage": "production",
+      "seed": 17130304,
+      "relaxation_steps": 300000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "1",
+      "branch_id": "04",
+      "stage": "production",
+      "seed": 17130405,
+      "relaxation_steps": 400000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "1",
+      "branch_id": "05",
+      "stage": "production",
+      "seed": 17130506,
+      "relaxation_steps": 500000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "1",
+      "branch_id": "06",
+      "stage": "production",
+      "seed": 17130607,
+      "relaxation_steps": 600000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "1",
+      "branch_id": "07",
+      "stage": "production",
+      "seed": 17130708,
+      "relaxation_steps": 700000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "1",
+      "branch_id": "08",
+      "stage": "production",
+      "seed": 17130809,
+      "relaxation_steps": 800000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "8",
+      "branch_id": "00",
+      "stage": "pilot",
+      "seed": 17140001,
+      "relaxation_steps": 5000,
+      "production_steps": 10000,
+      "output_interval": 10,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "8",
+      "branch_id": "01",
+      "stage": "production",
+      "seed": 17140102,
+      "relaxation_steps": 100000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "8",
+      "branch_id": "02",
+      "stage": "production",
+      "seed": 17140203,
+      "relaxation_steps": 200000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "8",
+      "branch_id": "03",
+      "stage": "production",
+      "seed": 17140304,
+      "relaxation_steps": 300000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "8",
+      "branch_id": "04",
+      "stage": "production",
+      "seed": 17140405,
+      "relaxation_steps": 400000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "8",
+      "branch_id": "05",
+      "stage": "production",
+      "seed": 17140506,
+      "relaxation_steps": 500000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "8",
+      "branch_id": "06",
+      "stage": "production",
+      "seed": 17140607,
+      "relaxation_steps": 600000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "8",
+      "branch_id": "07",
+      "stage": "production",
+      "seed": 17140708,
+      "relaxation_steps": 700000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    },
+    {
+      "F": "8",
+      "branch_id": "08",
+      "stage": "production",
+      "seed": 17140809,
+      "relaxation_steps": 800000,
+      "production_steps": 200000,
+      "output_interval": 100,
+      "status": "COMPLETED_EXIT_0_VALIDATED"
+    }
+  ],
+  "pilot_completed_steps": 60000,
+  "production_submitted_steps": 20800000,
+  "production_completed_steps": 20800000,
+  "production_frames": 64032,
+  "mechanism": {
+    "status": "STOP_NO_VALIDATED_VELOCITY_WINDOW",
+    "tested_lag_time": [
+      1,
+      2,
+      5,
+      10,
+      20,
+      50,
+      100,
+      200,
+      500,
+      1000
+    ],
+    "tracking_match_gap": 0.2,
+    "tracking_displacement_rule": "less than half nearest same-sign spacing at both ends",
+    "support_diagnostic": "sum of face barycenter-to-vertex angular extents; geometric support, not calibrated position error",
+    "polarity_stability_diagnostic": "endpoint maximum parallel-transported polarity turn below pi/4; diagnostic only, detector and identity rules unchanged",
+    "n_support_resolved_continuous_stable_intervals": 0,
+    "coefficients_fitted": false,
+    "heldout_prediction_issued": false,
+    "steady_angle_prediction_issued": false,
+    "train_branches": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "test_branches": [
+      7,
+      8
+    ],
+    "interpretation": "Insufficient resolution for requested instantaneous active/elastic separation; not a physical rejection of active pairing or of all Frank models."
+  },
+  "completed_steps": 20860000,
+  "delivery_validation": "PASS"
+}

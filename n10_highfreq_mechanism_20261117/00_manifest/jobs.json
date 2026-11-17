@@ -1,0 +1,842 @@
+[
+  {
+    "F": "0",
+    "branch_id": "00",
+    "stage": "readback",
+    "server": "CPU2",
+    "job_id": "CPU2:readback:F_0:branch_00",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/readback/F_0/branch_00",
+    "cpus": [
+      16,
+      18,
+      20,
+      22
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "b41ead1b6dc23ff237c222b694e91f0ee18f7c24170ec7b03a916ea35f63b202",
+    "status": "READBACK_REJECTED_MPI_LAUNCHER_MISMATCH",
+    "status_query": "COMPLETED\n2834172 bash -c cd /home/user/n10_highfreq_mechanism_20261117/readback/F_0/branch_00; cat status.txt 2>/dev/null; pgrep -af 'bash submit.sh' || true\n",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\01_initial_states\\readback\\F_0\\branch_00",
+    "observed_mpi_world_size": 1,
+    "launched_instances": 4,
+    "integration_steps": 0
+  },
+  {
+    "F": "0.55",
+    "branch_id": "00",
+    "stage": "readback",
+    "server": "CPU6",
+    "job_id": "CPU6:readback:F_0.55:branch_00",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/readback/F_0.55/branch_00",
+    "cpus": [
+      16,
+      18,
+      26,
+      30
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "8b90de8f89bcf6a25ddbc6b6acde8bd41226121bb55f118d17b13f8dd5cd5dda",
+    "status": "READBACK_REJECTED_MPI_LAUNCHER_MISMATCH",
+    "status_query": "COMPLETED\n3231823 bash -c cd /home/user/n10_highfreq_mechanism_20261117/readback/F_0.55/branch_00; cat status.txt 2>/dev/null; pgrep -af 'bash submit.sh' || true\n",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\01_initial_states\\readback\\F_0.55\\branch_00",
+    "observed_mpi_world_size": 1,
+    "launched_instances": 4,
+    "integration_steps": 0
+  },
+  {
+    "F": "1",
+    "branch_id": "00",
+    "stage": "readback",
+    "server": "GPU3",
+    "job_id": "GPU3:readback:F_1:branch_00",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/readback/F_1/branch_00",
+    "cpus": [
+      6,
+      8,
+      10,
+      11
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "1f9a4ec079ca29f2e8fa3c044ddfc77c3c70e3a5e22124118ef54356524b9d78",
+    "status": "COMPLETED",
+    "status_query": "COMPLETED\n1277668 bash -c cd /home/user/n10_highfreq_mechanism_20261117/readback/F_1/branch_00; cat status.txt 2>/dev/null; pgrep -af 'bash submit.sh' || true\n",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\01_initial_states\\readback\\F_1\\branch_00"
+  },
+  {
+    "F": "8",
+    "branch_id": "00",
+    "stage": "readback",
+    "server": "GPU5",
+    "job_id": "GPU5:readback:F_8:branch_00",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/readback/F_8/branch_00",
+    "cpus": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "434b552862b7b687468c280417048ffb2b250778231d1beab8545ec0a80d9936",
+    "status": "COMPLETED",
+    "status_query": "COMPLETED\n1967408 bash -c cd /home/user/n10_highfreq_mechanism_20261117/readback/F_8/branch_00; cat status.txt 2>/dev/null; pgrep -af 'bash submit.sh' || true\n",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\01_initial_states\\readback\\F_8\\branch_00"
+  },
+  {
+    "F": "0",
+    "branch_id": "00",
+    "stage": "readback_mpi",
+    "server": "CPU2",
+    "job_id": "CPU2:readback_mpi:F_0:branch_00",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/readback_mpi/F_0/branch_00",
+    "cpus": [
+      16,
+      18,
+      20,
+      22
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "b41ead1b6dc23ff237c222b694e91f0ee18f7c24170ec7b03a916ea35f63b202",
+    "status": "COMPLETED",
+    "status_query": "COMPLETED\n2834893 bash -c cd /home/user/n10_highfreq_mechanism_20261117/readback_mpi/F_0/branch_00; cat status.txt 2>/dev/null; pgrep -af 'bash submit.sh' || true\n",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\01_initial_states\\readback_mpi\\F_0\\branch_00"
+  },
+  {
+    "F": "0.55",
+    "branch_id": "00",
+    "stage": "readback_mpi",
+    "server": "CPU6",
+    "job_id": "CPU6:readback_mpi:F_0.55:branch_00",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/readback_mpi/F_0.55/branch_00",
+    "cpus": [
+      16,
+      18,
+      26,
+      30
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "8b90de8f89bcf6a25ddbc6b6acde8bd41226121bb55f118d17b13f8dd5cd5dda",
+    "status": "COMPLETED",
+    "status_query": "COMPLETED\n3232539 bash -c cd /home/user/n10_highfreq_mechanism_20261117/readback_mpi/F_0.55/branch_00; cat status.txt 2>/dev/null; pgrep -af 'bash submit.sh' || true\n",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\01_initial_states\\readback_mpi\\F_0.55\\branch_00"
+  },
+  {
+    "F": "0",
+    "branch_id": "00",
+    "stage": "pilot",
+    "server": "CPU2",
+    "job_id": "CPU2:pilot:F_0:branch_00",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/pilot/F_0/branch_00",
+    "cpus": [
+      16,
+      18,
+      20,
+      22
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "b41ead1b6dc23ff237c222b694e91f0ee18f7c24170ec7b03a916ea35f63b202",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "status_query": "COMPLETED\n2835548 bash -c cd /home/user/n10_highfreq_mechanism_20261117/pilot/F_0/branch_00; cat status.txt 2>/dev/null; pgrep -af 'bash submit.sh' || true\n",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\04_pilot\\raw\\F_0\\branch_00",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "0.55",
+    "branch_id": "00",
+    "stage": "pilot",
+    "server": "CPU6",
+    "job_id": "CPU6:pilot:F_0.55:branch_00",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/pilot/F_0.55/branch_00",
+    "cpus": [
+      16,
+      18,
+      26,
+      30
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "8b90de8f89bcf6a25ddbc6b6acde8bd41226121bb55f118d17b13f8dd5cd5dda",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "status_query": "COMPLETED\n3233252 bash -c cd /home/user/n10_highfreq_mechanism_20261117/pilot/F_0.55/branch_00; cat status.txt 2>/dev/null; pgrep -af 'bash submit.sh' || true\n",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\04_pilot\\raw\\F_0.55\\branch_00",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "1",
+    "branch_id": "00",
+    "stage": "pilot",
+    "server": "GPU3",
+    "job_id": "GPU3:pilot:F_1:branch_00",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/pilot/F_1/branch_00",
+    "cpus": [
+      6,
+      8,
+      10,
+      11
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "1f9a4ec079ca29f2e8fa3c044ddfc77c3c70e3a5e22124118ef54356524b9d78",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "status_query": "COMPLETED\n1278526 bash -c cd /home/user/n10_highfreq_mechanism_20261117/pilot/F_1/branch_00; cat status.txt 2>/dev/null; pgrep -af 'bash submit.sh' || true\n",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\04_pilot\\raw\\F_1\\branch_00",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "8",
+    "branch_id": "00",
+    "stage": "pilot",
+    "server": "GPU5",
+    "job_id": "GPU5:pilot:F_8:branch_00",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/pilot/F_8/branch_00",
+    "cpus": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "434b552862b7b687468c280417048ffb2b250778231d1beab8545ec0a80d9936",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "status_query": "COMPLETED\n1968249 bash -c cd /home/user/n10_highfreq_mechanism_20261117/pilot/F_8/branch_00; cat status.txt 2>/dev/null; pgrep -af 'bash submit.sh' || true\n",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\04_pilot\\raw\\F_8\\branch_00",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "0",
+    "branch_id": "01",
+    "stage": "production",
+    "server": "CPU2",
+    "job_id": "CPU2:production:F_0:branch_01",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_0/branch_01",
+    "cpus": [
+      16,
+      18,
+      20,
+      22
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "b41ead1b6dc23ff237c222b694e91f0ee18f7c24170ec7b03a916ea35f63b202",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "2837526",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_0\\branch_01",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "0",
+    "branch_id": "02",
+    "stage": "production",
+    "server": "CPU2",
+    "job_id": "CPU2:production:F_0:branch_02",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_0/branch_02",
+    "cpus": [
+      16,
+      18,
+      20,
+      22
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "b41ead1b6dc23ff237c222b694e91f0ee18f7c24170ec7b03a916ea35f63b202",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "2837526",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_0\\branch_02",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "0",
+    "branch_id": "03",
+    "stage": "production",
+    "server": "CPU2",
+    "job_id": "CPU2:production:F_0:branch_03",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_0/branch_03",
+    "cpus": [
+      16,
+      18,
+      20,
+      22
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "b41ead1b6dc23ff237c222b694e91f0ee18f7c24170ec7b03a916ea35f63b202",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "2837526",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_0\\branch_03",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "0",
+    "branch_id": "04",
+    "stage": "production",
+    "server": "CPU2",
+    "job_id": "CPU2:production:F_0:branch_04",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_0/branch_04",
+    "cpus": [
+      16,
+      18,
+      20,
+      22
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "b41ead1b6dc23ff237c222b694e91f0ee18f7c24170ec7b03a916ea35f63b202",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "2837526",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_0\\branch_04",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "0",
+    "branch_id": "05",
+    "stage": "production",
+    "server": "CPU2",
+    "job_id": "CPU2:production:F_0:branch_05",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_0/branch_05",
+    "cpus": [
+      16,
+      18,
+      20,
+      22
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "b41ead1b6dc23ff237c222b694e91f0ee18f7c24170ec7b03a916ea35f63b202",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "2837526",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_0\\branch_05",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "0",
+    "branch_id": "06",
+    "stage": "production",
+    "server": "CPU2",
+    "job_id": "CPU2:production:F_0:branch_06",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_0/branch_06",
+    "cpus": [
+      16,
+      18,
+      20,
+      22
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "b41ead1b6dc23ff237c222b694e91f0ee18f7c24170ec7b03a916ea35f63b202",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "2837526",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_0\\branch_06",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "0",
+    "branch_id": "07",
+    "stage": "production",
+    "server": "CPU2",
+    "job_id": "CPU2:production:F_0:branch_07",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_0/branch_07",
+    "cpus": [
+      16,
+      18,
+      20,
+      22
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "b41ead1b6dc23ff237c222b694e91f0ee18f7c24170ec7b03a916ea35f63b202",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "2837526",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_0\\branch_07",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "0",
+    "branch_id": "08",
+    "stage": "production",
+    "server": "CPU2",
+    "job_id": "CPU2:production:F_0:branch_08",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_0/branch_08",
+    "cpus": [
+      16,
+      18,
+      20,
+      22
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "b41ead1b6dc23ff237c222b694e91f0ee18f7c24170ec7b03a916ea35f63b202",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "2837526",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_0\\branch_08",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "0.55",
+    "branch_id": "01",
+    "stage": "production",
+    "server": "CPU6",
+    "job_id": "CPU6:production:F_0.55:branch_01",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_0.55/branch_01",
+    "cpus": [
+      16,
+      18,
+      26,
+      30
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "8b90de8f89bcf6a25ddbc6b6acde8bd41226121bb55f118d17b13f8dd5cd5dda",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "3235216",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_0.55\\branch_01",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "0.55",
+    "branch_id": "02",
+    "stage": "production",
+    "server": "CPU6",
+    "job_id": "CPU6:production:F_0.55:branch_02",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_0.55/branch_02",
+    "cpus": [
+      16,
+      18,
+      26,
+      30
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "8b90de8f89bcf6a25ddbc6b6acde8bd41226121bb55f118d17b13f8dd5cd5dda",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "3235216",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_0.55\\branch_02",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "0.55",
+    "branch_id": "03",
+    "stage": "production",
+    "server": "CPU6",
+    "job_id": "CPU6:production:F_0.55:branch_03",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_0.55/branch_03",
+    "cpus": [
+      16,
+      18,
+      26,
+      30
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "8b90de8f89bcf6a25ddbc6b6acde8bd41226121bb55f118d17b13f8dd5cd5dda",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "3235216",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_0.55\\branch_03",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "0.55",
+    "branch_id": "04",
+    "stage": "production",
+    "server": "CPU6",
+    "job_id": "CPU6:production:F_0.55:branch_04",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_0.55/branch_04",
+    "cpus": [
+      16,
+      18,
+      26,
+      30
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "8b90de8f89bcf6a25ddbc6b6acde8bd41226121bb55f118d17b13f8dd5cd5dda",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "3235216",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_0.55\\branch_04",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "0.55",
+    "branch_id": "05",
+    "stage": "production",
+    "server": "CPU6",
+    "job_id": "CPU6:production:F_0.55:branch_05",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_0.55/branch_05",
+    "cpus": [
+      16,
+      18,
+      26,
+      30
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "8b90de8f89bcf6a25ddbc6b6acde8bd41226121bb55f118d17b13f8dd5cd5dda",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "3235216",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_0.55\\branch_05",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "0.55",
+    "branch_id": "06",
+    "stage": "production",
+    "server": "CPU6",
+    "job_id": "CPU6:production:F_0.55:branch_06",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_0.55/branch_06",
+    "cpus": [
+      16,
+      18,
+      26,
+      30
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "8b90de8f89bcf6a25ddbc6b6acde8bd41226121bb55f118d17b13f8dd5cd5dda",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "3235216",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_0.55\\branch_06",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "0.55",
+    "branch_id": "07",
+    "stage": "production",
+    "server": "CPU6",
+    "job_id": "CPU6:production:F_0.55:branch_07",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_0.55/branch_07",
+    "cpus": [
+      16,
+      18,
+      26,
+      30
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "8b90de8f89bcf6a25ddbc6b6acde8bd41226121bb55f118d17b13f8dd5cd5dda",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "3235216",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_0.55\\branch_07",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "0.55",
+    "branch_id": "08",
+    "stage": "production",
+    "server": "CPU6",
+    "job_id": "CPU6:production:F_0.55:branch_08",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_0.55/branch_08",
+    "cpus": [
+      16,
+      18,
+      26,
+      30
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "8b90de8f89bcf6a25ddbc6b6acde8bd41226121bb55f118d17b13f8dd5cd5dda",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "3235216",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_0.55\\branch_08",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "1",
+    "branch_id": "01",
+    "stage": "production",
+    "server": "GPU3",
+    "job_id": "GPU3:production:F_1:branch_01",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_1/branch_01",
+    "cpus": [
+      6,
+      8,
+      10,
+      11
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "1f9a4ec079ca29f2e8fa3c044ddfc77c3c70e3a5e22124118ef54356524b9d78",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "1280043",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_1\\branch_01",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "1",
+    "branch_id": "02",
+    "stage": "production",
+    "server": "GPU3",
+    "job_id": "GPU3:production:F_1:branch_02",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_1/branch_02",
+    "cpus": [
+      6,
+      8,
+      10,
+      11
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "1f9a4ec079ca29f2e8fa3c044ddfc77c3c70e3a5e22124118ef54356524b9d78",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "1280043",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_1\\branch_02",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "1",
+    "branch_id": "03",
+    "stage": "production",
+    "server": "GPU3",
+    "job_id": "GPU3:production:F_1:branch_03",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_1/branch_03",
+    "cpus": [
+      6,
+      8,
+      10,
+      11
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "1f9a4ec079ca29f2e8fa3c044ddfc77c3c70e3a5e22124118ef54356524b9d78",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "1280043",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_1\\branch_03",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "1",
+    "branch_id": "04",
+    "stage": "production",
+    "server": "GPU3",
+    "job_id": "GPU3:production:F_1:branch_04",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_1/branch_04",
+    "cpus": [
+      6,
+      8,
+      10,
+      11
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "1f9a4ec079ca29f2e8fa3c044ddfc77c3c70e3a5e22124118ef54356524b9d78",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "1280043",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_1\\branch_04",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "1",
+    "branch_id": "05",
+    "stage": "production",
+    "server": "GPU3",
+    "job_id": "GPU3:production:F_1:branch_05",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_1/branch_05",
+    "cpus": [
+      6,
+      8,
+      10,
+      11
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "1f9a4ec079ca29f2e8fa3c044ddfc77c3c70e3a5e22124118ef54356524b9d78",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "1280043",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_1\\branch_05",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "1",
+    "branch_id": "06",
+    "stage": "production",
+    "server": "GPU3",
+    "job_id": "GPU3:production:F_1:branch_06",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_1/branch_06",
+    "cpus": [
+      6,
+      8,
+      10,
+      11
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "1f9a4ec079ca29f2e8fa3c044ddfc77c3c70e3a5e22124118ef54356524b9d78",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "1280043",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_1\\branch_06",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "1",
+    "branch_id": "07",
+    "stage": "production",
+    "server": "GPU3",
+    "job_id": "GPU3:production:F_1:branch_07",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_1/branch_07",
+    "cpus": [
+      6,
+      8,
+      10,
+      11
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "1f9a4ec079ca29f2e8fa3c044ddfc77c3c70e3a5e22124118ef54356524b9d78",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "1280043",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_1\\branch_07",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "1",
+    "branch_id": "08",
+    "stage": "production",
+    "server": "GPU3",
+    "job_id": "GPU3:production:F_1:branch_08",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_1/branch_08",
+    "cpus": [
+      6,
+      8,
+      10,
+      11
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "1f9a4ec079ca29f2e8fa3c044ddfc77c3c70e3a5e22124118ef54356524b9d78",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "1280043",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_1\\branch_08",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "8",
+    "branch_id": "01",
+    "stage": "production",
+    "server": "GPU5",
+    "job_id": "GPU5:production:F_8:branch_01",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_8/branch_01",
+    "cpus": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "434b552862b7b687468c280417048ffb2b250778231d1beab8545ec0a80d9936",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "1970016",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_8\\branch_01",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "8",
+    "branch_id": "02",
+    "stage": "production",
+    "server": "GPU5",
+    "job_id": "GPU5:production:F_8:branch_02",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_8/branch_02",
+    "cpus": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "434b552862b7b687468c280417048ffb2b250778231d1beab8545ec0a80d9936",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "1970016",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_8\\branch_02",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "8",
+    "branch_id": "03",
+    "stage": "production",
+    "server": "GPU5",
+    "job_id": "GPU5:production:F_8:branch_03",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_8/branch_03",
+    "cpus": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "434b552862b7b687468c280417048ffb2b250778231d1beab8545ec0a80d9936",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "1970016",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_8\\branch_03",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "8",
+    "branch_id": "04",
+    "stage": "production",
+    "server": "GPU5",
+    "job_id": "GPU5:production:F_8:branch_04",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_8/branch_04",
+    "cpus": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "434b552862b7b687468c280417048ffb2b250778231d1beab8545ec0a80d9936",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "1970016",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_8\\branch_04",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "8",
+    "branch_id": "05",
+    "stage": "production",
+    "server": "GPU5",
+    "job_id": "GPU5:production:F_8:branch_05",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_8/branch_05",
+    "cpus": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "434b552862b7b687468c280417048ffb2b250778231d1beab8545ec0a80d9936",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "1970016",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_8\\branch_05",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "8",
+    "branch_id": "06",
+    "stage": "production",
+    "server": "GPU5",
+    "job_id": "GPU5:production:F_8:branch_06",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_8/branch_06",
+    "cpus": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "434b552862b7b687468c280417048ffb2b250778231d1beab8545ec0a80d9936",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "1970016",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_8\\branch_06",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "8",
+    "branch_id": "07",
+    "stage": "production",
+    "server": "GPU5",
+    "job_id": "GPU5:production:F_8:branch_07",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_8/branch_07",
+    "cpus": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "434b552862b7b687468c280417048ffb2b250778231d1beab8545ec0a80d9936",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "1970016",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_8\\branch_07",
+    "observed_mpi_world_size": 4
+  },
+  {
+    "F": "8",
+    "branch_id": "08",
+    "stage": "production",
+    "server": "GPU5",
+    "job_id": "GPU5:production:F_8:branch_08",
+    "remote": "/home/user/n10_highfreq_mechanism_20261117/production/F_8/branch_08",
+    "cpus": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "mpi_ranks": 4,
+    "executable_SHA256": "434b552862b7b687468c280417048ffb2b250778231d1beab8545ec0a80d9936",
+    "status": "COMPLETED_EXIT_0_VALIDATED",
+    "queue_pid": "1970016",
+    "downloaded": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\05_production\\raw\\F_8\\branch_08",
+    "observed_mpi_world_size": 4
+  }
+]

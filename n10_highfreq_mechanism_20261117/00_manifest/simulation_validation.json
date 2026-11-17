@@ -1,0 +1,15 @@
+{
+  "time_utc": "2026-11-17T11:33:34.628133+00:00",
+  "status": "PASS",
+  "validated_production_branches": 32,
+  "validated_pilots": 4,
+  "production_integrated_steps": 20800000,
+  "pilot_integrated_steps": 60000,
+  "all_original_source_hashes_unchanged": true,
+  "production_start_equals_dump0": true,
+  "production_start_differs_from_restored_input": true,
+  "one_continuous_bd_fix_per_job": true,
+  "mpi_ranks": 4,
+  "readback_initial_mpi_mismatch": "CPU2/CPU6 initial read-only attempts used incorrect launcher; corrected and revalidated before any integration",
+  "new_directory_only": true
+}

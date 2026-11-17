@@ -1,0 +1,70 @@
+LAMMPS (22 Jul 2025 - Update 1)
+  using 1 OpenMP thread(s) per MPI task
+units           lj
+dimension       3
+boundary        p p p
+atom_style      molecular
+atom_modify map array
+read_data polymer.data
+Reading data file ...
+  orthogonal box = (-7.675492 -7.675492 -7.675492) to (7.675492 7.675492 7.675492)
+  1 by 2 by 2 MPI processor grid
+  reading atoms ...
+  300 atoms
+  scanning bonds ...
+  1 = max bonds/atom
+  scanning angles ...
+  1 = max angles/atom
+  orthogonal box = (-7.675492 -7.675492 -7.675492) to (7.675492 7.675492 7.675492)
+  1 by 2 by 2 MPI processor grid
+  reading bonds ...
+  290 bonds
+  reading angles ...
+  280 angles
+Finding 1-2 1-3 1-4 neighbors ...
+  special bond factors lj:    0        0        0       
+  special bond factors coul:  0        0        0       
+     2 = max # of 1-2 neighbors
+     2 = max # of 1-3 neighbors
+     4 = max # of 1-4 neighbors
+     6 = max # of special neighbors
+  special bonds CPU = 0.000 seconds
+  read_data CPU = 0.004 seconds
+neighbor        0.5 bin
+neigh_modify    every 1 delay 0 check yes
+special_bonds   fene
+Finding 1-2 1-3 1-4 neighbors ...
+  special bond factors lj:    0        1        1       
+  special bond factors coul:  0        1        1       
+     2 = max # of 1-2 neighbors
+     6 = max # of special neighbors
+  special bonds CPU = 0.000 seconds
+comm_modify     cutoff 3.0
+group           all type 1
+300 atoms in group all
+pair_style      lj/cut 1.1224620483093729814335330496792
+pair_coeff      1 1 1.0 1.0 1.1224620483093729814335330496792
+pair_modify     shift yes
+bond_style      fene
+bond_coeff      1 30.0 1.5 1.0 1.0
+angle_style     cosine
+angle_coeff     1 30.0
+timestep        0.01
+thermo_style custom step atoms bonds angles temp ke pe etotal press
+thermo 1000
+write_data readback.data
+System init for write_data ...
+Generated 0 of 0 mixed pair_coeff terms from geometric mixing rule
+Neighbor list info ...
+  update: every = 1 steps, delay = 0 steps, check = yes
+  max neighbors/atom: 2000, page size: 100000
+  master list distance cutoff = 1.622462
+  ghost atom cutoff = 3
+  binsize = 0.81123102, bins = 19 19 19
+  1 neighbor lists, perpetual/occasional/extra = 1 0 0
+  (1) pair lj/cut, perpetual
+      attributes: half, newton on
+      pair build: half/bin/newton
+      stencil: half/bin/3d
+      bin: standard
+Total wall time: 0:00:00

@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "validated_utc": "2026-11-17T11:41:18.526242+00:00",
+  "production_frames": 64032,
+  "four_defect_frames": 55832,
+  "tracked_four_state_defects": 223328,
+  "polarity_records": 223328,
+  "net_charge_values": [
+    2.0
+  ],
+  "detection_failures": 0,
+  "original_sources_unchanged": true,
+  "plots_png_and_pdf": [
+    "01_pair_angle_timeseries.png",
+    "02_tracking_resolution.png",
+    "03_polarity_partner_displacement.png",
+    "04_branch_dependence.png"
+  ],
+  "mechanism_status": "STOP_NO_VALIDATED_VELOCITY_WINDOW",
+  "scientific_scope": "Simulation/postprocessing complete; velocity identifiability not established; no coefficients or predictions claimed."
+}

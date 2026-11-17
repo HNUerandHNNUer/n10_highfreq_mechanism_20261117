@@ -1,0 +1,42 @@
+[
+  {
+    "F": "0",
+    "mpi_ranks": 4,
+    "atoms": 300,
+    "bonds": 290,
+    "angles": 280,
+    "max_coordinate_error": 0.0,
+    "status": "PASS",
+    "log": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\01_initial_states\\readback_mpi\\F_0\\branch_00\\stdout.log"
+  },
+  {
+    "F": "0.55",
+    "mpi_ranks": 4,
+    "atoms": 300,
+    "bonds": 290,
+    "angles": 280,
+    "max_coordinate_error": 0.0,
+    "status": "PASS",
+    "log": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\01_initial_states\\readback_mpi\\F_0.55\\branch_00\\stdout.log"
+  },
+  {
+    "F": "1",
+    "mpi_ranks": 4,
+    "atoms": 300,
+    "bonds": 290,
+    "angles": 280,
+    "max_coordinate_error": 0.0,
+    "status": "PASS",
+    "log": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\01_initial_states\\readback\\F_1\\branch_00\\stdout.log"
+  },
+  {
+    "F": "8",
+    "mpi_ranks": 4,
+    "atoms": 300,
+    "bonds": 290,
+    "angles": 280,
+    "max_coordinate_error": 0.0,
+    "status": "PASS",
+    "log": "E:\\1\\7.9.2025\\3000\\phi_0.7\\number of defects\\new\\nchain10\\again\\n10_highfreq_mechanism_20261117\\01_initial_states\\readback\\F_8\\branch_00\\stdout.log"
+  }
+]
