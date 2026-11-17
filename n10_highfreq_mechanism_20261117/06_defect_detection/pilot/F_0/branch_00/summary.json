@@ -1,0 +1,11 @@
+{
+  "stage": "pilot",
+  "F": "0",
+  "branch": 0,
+  "frames": 1001,
+  "valid": 1001,
+  "four_defect": 975,
+  "seconds": 22.419597625732422,
+  "detector_sha256": "007a55f94230b59ce66a0a0aef1fb75e5ea5aac3698c73964bb893c4c8d8b439",
+  "workers": 4
+}
